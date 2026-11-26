@@ -240,6 +240,7 @@ python outils/maj.py publier --version AAAA.MM.JJ
 |15/11/2026|**Actualisation du 15/11 terminée chez Hermès** (9 candidats + synthèse, sans échec, 07:05 → 11:10) ; 10 livrables rapatriés dans docs/hermes/rapports/, non encore vérifiés ni saisis ; outils/hermes_rapports.py passe par le client OpenSSH de Windows (clé SSH désormais protégée par une phrase de passe, chargée dans ssh-agent)|10127bd|
 |26/11/2026|**Livrables d'Hermès rapatriés** : veille du 18/11 (réforme des retraites de Le Pen présentée le 17/11, sources de presse ; site de Riner toujours inaccessible) et relevés hebdomadaires du 21/11 (Arthaud, Asselineau, Dupont-Aignan, Philippot, Riner), non encore vérifiés ni saisis. Ruffin en échec côté agent le 21/11 09:45 (« database is locked »), sans livrable ; flux pqv arrêté et file GLM en pause : Tondelier, Le Pen, Zemmour, Attal (21/11) et la veille du 23/11 restent en attente|—|
 |26/11/2026|**Ruffin relancé** (tâche 289cadc28738, en tête de file, livrable 2026-11-21_positions-ruffin.md) et **flux pqv repris** ; la file GLM reste en pause générale (autres flux arrêtés : biographies, romans)|—|
+|26/11/2026|**File GLM remise en marche** à la demande de l'éditeur (seul le flux pqv est actif) : Ruffin lancé à 19:02, puis Tondelier, Le Pen, Zemmour, Attal et la veille du 23/11|—|
 |—|**Prochaine étape : lot 7** — tests utilisateur du pack de test ; relecture des rapports de veille d'Hermès (18/11, 23/11) puis mise à jour des positions de Le Pen, Zemmour et Riner. Premier pack réel le 15/01/2027.||
 
 \---
