@@ -14,7 +14,9 @@ RACINE = Path(__file__).resolve().parent.parent
 VALEURS = {-1, 0, 0.5, 1}
 TYPES_SOURCE = {"site_officiel", "programme_pdf", "presse", "interview", "vote"}
 # Paires où un candidat a la même valeur, examinées et conservées (docs/regles_saisie_positions.md, R4)
-PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "jus6")}
+PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "jus6"),
+                    # Actualisation du 15/11/2026, examinées le 26/11/2026
+                    ("lisnard", "eco7"), ("philippe", "jus6"), ("melenchon", "eu1")}
 
 
 def valider(pack):

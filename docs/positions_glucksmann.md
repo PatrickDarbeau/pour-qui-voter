@@ -2,13 +2,13 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_glucksmann.py`. Sources consultées le 2026-11-12.*
 
-**50 positions renseignées sur 172 mesures** (21 soutient, 16 en partie, 13 s'oppose) ; les 122 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
+**60 positions renseignées sur 172 mesures** (26 soutient, 18 en partie, 16 s'oppose) ; les 112 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **Soutient en partie** ⚠ | « Notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines […] rapportera 50 milliards d'euros » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
+| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **Soutient en partie** | « notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
@@ -18,9 +18,9 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient en partie** ⚠ | « notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** | « notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
 
 ## 👷 Travail et emploi
@@ -63,14 +63,14 @@
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
-| Supprimer les franchises médicales restant à la charge des patients | **Soutient** ⚠ | « Place publique s'oppose avec force à ce type de mesures [hausse des franchises médicales] » ([source](https://place-publique.eu/posts/5alHI42mxxIp7GNFA9ImFX/franchises-medicales-s-lecornu-envoie-la-facture-du-deficit-aux-malades)) |
+| Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « Place publique s'oppose avec force à ce type de mesures injustes et inefficaces » ([source](https://place-publique.eu/posts/5alHI42mxxIp7GNFA9ImFX/franchises-medicales-s-lecornu-envoie-la-facture-du-deficit-aux-malades)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Bloquer les prix des carburants en période de forte inflation | · | — |
-| Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
+| Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | **Soutient** | « nous verserons un chèque énergie de 500 euros pour six millions de familles » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | · | — |
 | Conditionner le RSA à 15 heures d'activité par semaine | · | — |
 | Verser le RSA sans obligation d'activité | · | — |
@@ -83,7 +83,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Limiter les classes à 24 élèves en primaire | · | — |
+| Limiter les classes à 24 élèves en primaire | **Soutient en partie** | « Réduire le nombre d'élèves par enseignant en primaire et l'expérimenter dans le second degré » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Augmenter le salaire des enseignants de 15 % | **Soutient en partie** | « Revaloriser le salaire de tous les enseignants de manière continue et planifiée sur 5 ans » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient en partie** ⚠ | « Repenser en profondeur Parcoursup à travers une concertation » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
@@ -112,7 +112,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Sortir progressivement du nucléaire | **S'oppose** | « Le mix s'appuiera sur un déploiement massif des énergies renouvelables et la pérennisation de l'énergie nucléaire » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
-| Construire de nouveaux réacteurs nucléaires | · | — |
+| Construire de nouveaux réacteurs nucléaires | **Soutient** | « Conforter le rôle du nucléaire, énergie pilotable et décarbonée, en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | **Soutient** | « Étendre l'interdiction des vols intérieurs avec alternative ferroviaire viable » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Taxer le kérosène des vols | **Soutient** | « Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
@@ -133,7 +133,7 @@
 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | **Soutient** | « Garantir le revenu des agriculteurs par la mise en place de prix planchers rémunérateurs » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient** | « S'opposer aux traités comme le Mercosur » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | **S'oppose** | « S'opposer aux traités comme le Mercosur » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
-| Imposer 50 % de produits bio et locaux dans la restauration collective publique | **Soutient en partie** ⚠ | « Faire de la cantine le lieu d'accès universel à une alimentation saine, locale et bio » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Imposer 50 % de produits bio et locaux dans la restauration collective publique | **Soutient en partie** | « Faire de la cantine le lieu d'accès universel à une alimentation saine, locale et bio » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Interdire la création de nouveaux élevages industriels intensifs | · | — |
 | Faciliter la construction de réserves d'eau pour l'irrigation | **S'oppose** | « Refuser les méga-bassines au profit de solutions locales réfléchies avec les agriculteurs » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | **Soutient** | « Refuser les méga-bassines » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
@@ -156,10 +156,10 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | **Soutient en partie** ⚠ | « Plafonner les prix des biens de première nécessité et des produits essentiels » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | **Soutient en partie** | « Plafonner les prix des biens de première nécessité et des produits essentiels » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | · | — |
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
-| Supprimer l'octroi de mer | **S'oppose** ⚠ | « Flécher une part des revenus de l'octroi de mer vers des projets d'investissements locaux » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Supprimer l'octroi de mer | **S'oppose** | « Flécher une part des revenus de l'octroi de mer vers des projets d'investissements locaux » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **Soutient** ⚠ | « Flécher une part des revenus de l'octroi de mer vers des projets d'investissements locaux » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | · | — |
 | Supprimer le droit du sol à Mayotte | · | — |
@@ -176,7 +176,7 @@
 | Interdire la reconnaissance faciale dans l'espace public | · | — |
 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | · | — |
 | Augmenter la taxe sur les grandes entreprises du numérique | **Soutient** | « Une hausse ciblée de la taxe GAFAM » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
-| Privilégier les logiciels libres dans les administrations | **Soutient en partie** ⚠ | « Un plan national d'investissement dans les infrastructures algorithmiques d'intérêt général : logiciels libres » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Privilégier les logiciels libres dans les administrations | **Soutient en partie** | « plan national d'investissement dans les infrastructures algorithmiques d'intérêt général : logiciels libres, données ouvertes, IA souveraine » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Interdire l'usage du téléphone portable au collège et au lycée | · | — |
 | Héberger les données publiques sensibles uniquement chez des prestataires européens | · | — |
 
@@ -191,7 +191,7 @@
 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | **Soutient** | « Faire renaître une police de proximité moderne, ancrée localement » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
-| Légaliser le cannabis avec une production et une vente encadrées par l'État | **Soutient en partie** ⚠ | « Organiser une convention citoyenne sur la politique vis-à-vis des drogues, notamment la question de la légalisation du cannabis » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
 | Durcir les sanctions contre la consommation de stupéfiants | · | — |
 | Dépénaliser l'usage personnel de toutes les drogues | · | — |
 | Maintenir l'usage de drogues comme un délit | · | — |
@@ -222,29 +222,29 @@
 | Durcir les conditions du regroupement familial | · | — |
 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | · | — |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | · | — |
-| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** ⚠ | « Mettre fin au système de la politique du chiffre sur les OQTF, et appliquer celles délivrées » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** | « Mettre fin au système de la politique du chiffre sur les OQTF, et appliquer celles délivrées » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 
 ## 🇪🇺 Europe et international
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Renforcer l'intégration européenne | **Soutient** | « Prendre la tête de l'effort commun pour construire une puissance européenne digne de ce nom » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
-| Rendre des compétences aux États membres de l'Union européenne | **S'oppose** ⚠ | « Construire une puissance européenne digne de ce nom » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Rendre des compétences aux États membres de l'Union européenne | **S'oppose** | « attribuer à l'Union des ressources propres nouvelles » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
 | Porter le budget de la défense à 3 % du PIB | · | — |
-| Rétablir un service militaire obligatoire | **S'oppose** ⚠ | « Recréer un rite de passage républicain et universel autour de la majorité pour remplacer le service militaire » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
+| Rétablir un service militaire obligatoire | **S'oppose** | « Travailler à recréer un rite de passage républicain et universel autour de la majorité pour remplacer le service militaire » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « Augmenter drastiquement l'aide militaire à l'Ukraine qui est notre première ligne de défense » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Sortir de la zone euro et revenir à une monnaie nationale | **S'oppose** ⚠ | « nous assumerons un bond en avant de la construction politique européenne » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Rester dans la zone euro | **Soutient** ⚠ | « un grand emprunt pour le financement de la transition écologique au niveau européen » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
 
 ## 🏛️ Institutions et démocratie
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient en partie** ⚠ | « Instaurer un droit d'initiative citoyenne, permettant de déclencher […] des référendums à l'échelle locale et nationale » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient en partie** | « Instaurer un droit d'initiative citoyenne, permettant de déclencher des séquences démocratiques avec des référendums à l'échelle locale et nationale » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Introduire une dose de proportionnelle aux élections législatives | **Soutient** | « Instaurer immédiatement la proportionnelle » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | · | — |
 | Compter le vote blanc à part, sans effet sur le résultat | · | — |
@@ -253,10 +253,10 @@
 | Rendre inéligible à vie un élu condamné pour corruption ou enrichissement personnel | · | — |
 | Maintenir des peines d'inéligibilité limitées dans le temps, fixées par le juge | · | — |
 | Rendre publiques les rémunérations des hauts fonctionnaires | · | — |
-| Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | **Soutient en partie** ⚠ | « Agir contre le pantouflage » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | **Soutient en partie** | « Agir contre le pantouflage, renforcer la transparence comme la lutte contre la corruption » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
 | Supprimer l'article 49.3 de la Constitution | **Soutient** | « Instaurer la motion de censure « constructive » […] ce qui permettra de mettre fin au 49.3 » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Supprimer le Sénat | · | — |
 | Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Changer de Constitution pour fonder une VIe République | **Soutient** | « Lancer en parallèle une grande convention citoyenne qui jettera les bases d'une assemblée constituante pour changer la Constitution » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **S'oppose** ⚠ | « une régénération constitutionnelle ensuite » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |

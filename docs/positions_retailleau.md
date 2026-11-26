@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_retailleau.py`. Sources consultées le 2026-11-12.*
 
-**44 positions renseignées sur 172 mesures** (13 soutient, 12 en partie, 19 s'oppose) ; les 128 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
+**56 positions renseignées sur 172 mesures** (20 soutient, 13 en partie, 23 s'oppose) ; les 116 autres valent « ne se prononce pas » (aucun passage trouvé). 12 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,10 +18,10 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « Gérard Larcher et Bruno Retailleau se sont tous les deux prononcés contre la taxe Zucman » ([source](https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** | « la commande publique sera plus mobilisée comme levier industriel, en s'appuyant sur des critères mieux adaptés » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** | « tout en restant compatibles avec le droit européen. Nous ferons ce que font nos voisins, ni plus ni moins » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 
 ## 👷 Travail et emploi
 
@@ -72,7 +72,7 @@
 | Bloquer les prix des carburants en période de forte inflation | · | — |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | · | — |
-| Conditionner le RSA à 15 heures d'activité par semaine | **Soutient en partie** ⚠ | « Si elle s'investit dans une formation ou une recherche active d'emploi, justifiant d'au moins quinze heures d'activité hebdomadaires, son RIA est complété » ([source](https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf)) |
+| Conditionner le RSA à 15 heures d'activité par semaine | **Soutient en partie** | « justifiant d'au moins quinze heures d'activité hebdomadaires » ([source](https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf)) |
 | Verser le RSA sans obligation d'activité | · | — |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
@@ -86,8 +86,8 @@
 | Limiter les classes à 24 élèves en primaire | · | — |
 | Augmenter le salaire des enseignants de 15 % | **Soutient en partie** | « 135 euros nets de plus par mois en début de carrière, jusqu'à 300 euros en milieu » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
-| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **S'oppose** ⚠ | « Rétablir l'évaluation qui dit la vérité et la sélection au mérite » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
-| Renforcer la sélection à l'entrée de l'université | **Soutient** ⚠ | « Rétablir l'évaluation qui dit la vérité et la sélection au mérite » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
+| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **S'oppose** | « Parcoursup refondé en outil d'information et de sélection » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
+| Renforcer la sélection à l'entrée de l'université | **Soutient** | « Les universités seront autorisées à choisir leurs étudiants sur des critères transparents » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
 | Rendre le service national universel obligatoire | · | — |
 | Réduire le financement public des écoles privées sous contrat | · | — |
 | Maintenir le financement public de l'enseignement privé sous contrat | · | — |
@@ -128,10 +128,10 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Interdire le glyphosate en France | **S'oppose** ⚠ | « Même marché, même règles : interdiction des sur-transpositions » ([source](https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)) |
+| Interdire le glyphosate en France | **S'oppose** | « interdictions de principe et d'objectifs arbitraires » ([source](https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)) |
 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | **Soutient** | « Aligner nos règles sur l'Europe, pas au-delà » ([source](https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)) |
 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | · | — |
-| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient en partie** ⚠ | « La France portera au niveau européen l'imposition systématique de clauses de réciprocité dans tous les accords commerciaux » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
+| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient en partie** | « l'imposition systématique de clauses de réciprocité dans tous les accords commerciaux » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | · | — |
 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
 | Interdire la création de nouveaux élevages industriels intensifs | · | — |
@@ -174,7 +174,7 @@
 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
 | Garantir le droit à l'anonymat en ligne | · | — |
 | Interdire la reconnaissance faciale dans l'espace public | **S'oppose** ⚠ | « Refuser a priori ces technologies quand nos voisins les utilisent, c'est a[ccepter un retard] » ([source](https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf)) |
-| Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | **Soutient en partie** ⚠ | « Garanties […] interdiction de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse » ([source](https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf)) |
+| Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | **Soutient en partie** | « nous autoriserons, dans un cadre légal et contrôlé, l'usage de la vision par ordinateur pour certains objectifs de sécurité » ([source](https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf)) |
 | Augmenter la taxe sur les grandes entreprises du numérique | · | — |
 | Privilégier les logiciels libres dans les administrations | · | — |
 | Interdire l'usage du téléphone portable au collège et au lycée | · | — |
@@ -192,15 +192,15 @@
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
-| Durcir les sanctions contre la consommation de stupéfiants | · | — |
-| Dépénaliser l'usage personnel de toutes les drogues | · | — |
-| Maintenir l'usage de drogues comme un délit | · | — |
+| Durcir les sanctions contre la consommation de stupéfiants | **Soutient** ⚠ | « Il faut que chacun soit responsabilisé » ([source](https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse)) |
+| Dépénaliser l'usage personnel de toutes les drogues | **S'oppose** ⚠ | « Il n'y a pas d'offre quand il n'y a pas de demande. Il faut sortir de cette consommation dite récréative » ([source](https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse)) |
+| Maintenir l'usage de drogues comme un délit | **Soutient** ⚠ | « Je veux vous dire qu'au bout d'un joint, au bout d'un rail de coke, il y a des trafiquants, des proxénètes, des criminels » ([source](https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse)) |
 
 ## ⚖️ Justice
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Instaurer des peines planchers | · | — |
+| Instaurer des peines planchers | **Soutient** | « si aujourd'hui les peines minimales existent, leur application dépend du juge. Je veux qu'elles soient désormais obligatoires » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 | Développer les peines alternatives à la prison | · | — |
 | Calculer le montant des amendes routières en fonction des revenus | · | — |
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
@@ -214,15 +214,15 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Organiser un référendum sur l'immigration | **Soutient en partie** ⚠ | « Le peuple français doit pouvoir décider, par référendum, de toute question législative […] la politique migratoire » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
-| Supprimer le droit du sol sur l'ensemble du territoire | · | — |
-| Maintenir le droit du sol dans les conditions actuelles | · | — |
+| Organiser un référendum sur l'immigration | **Soutient en partie** | « il y a des questions interdites aux Français : la politique pénale, la politique migratoire » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
+| Supprimer le droit du sol sur l'ensemble du territoire | **Soutient** | « abolir le droit du sol et revenir à l'assimilation pour qu'il n'y ait plus de naturalisations automatiques » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
+| Maintenir le droit du sol dans les conditions actuelles | **S'oppose** ⚠ | « abolir le droit du sol » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 | Régulariser les travailleurs sans papiers dans les métiers en tension | · | — |
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | · | — |
 | Durcir les conditions du regroupement familial | · | — |
-| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** ⚠ | « Pour en bénéficier, les nouveaux venus devront justifier de cinq ans d'activité » ([source](https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/)) |
+| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** | « la fin des aides sociales automatiques pour les étrangers » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** ⚠ | « La fin des aides sociales automatiques pour les étrangers […] serait appliquée aujourd'hui » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
-| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | · | — |
+| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient** | « Expulser tous ceux qui n'ont rien à faire en France » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 
 ## 🇪🇺 Europe et international
 
@@ -244,7 +244,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient en partie** ⚠ | « Alléger les contraintes nécessaires à l'organisation d'un référendum d'initiative partagée : plutôt que 5 millions de signatures, il en faudrait moitié moins » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
+| Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient en partie** | « plutôt que 5 millions de signatures, il en faudrait moitié moins » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 | Introduire une dose de proportionnelle aux élections législatives | · | — |
 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | · | — |
 | Compter le vote blanc à part, sans effet sur le résultat | · | — |
@@ -258,5 +258,5 @@
 | Supprimer l'article 49.3 de la Constitution | · | — |
 | Supprimer le Sénat | · | — |
 | Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « restaurer le régime fondé par le général de Gaulle, qui a été profondément dénaturé » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** | « Les institutions de la Ve République sont bonnes, c'est leur dévoiement qui a conduit à cette situation » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |

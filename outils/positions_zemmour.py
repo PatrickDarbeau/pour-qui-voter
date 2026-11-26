@@ -29,3 +29,16 @@ P = {
     "eco2": (-1, PR, "La fin des droits de succession et de l'impôt sur la fortune", True),
     "soli3": (0.5, PR, "40 centimes de baisse de taxes sur les carburants", True),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-zemmour.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.ericzemmour.fr/priorites', "la fin des droits de succession et de l'impôt sur la fortune", True, 'site_officiel', '2026-11-15'),
+    'eco12': (1, 'https://www.ericzemmour.fr/priorites', "la fin des droits de succession et de l'impôt sur la fortune", True, 'site_officiel', '2026-11-15'),
+    'ecl11': (1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", False, 'site_officiel', '2026-11-15'),
+    'ecl12': (-1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", True, 'site_officiel', '2026-11-15'),
+})

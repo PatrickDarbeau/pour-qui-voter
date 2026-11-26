@@ -56,3 +56,37 @@ P = {
     "eu7": (-1, DEF, "Édouard Philippe mise d'abord sur l'engagement […] service militaire volontaire de 3 000 à 50 000 places", True),
     "eu8": (1, DEF, "Un soutien plein à l'Ukraine", False),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-philippe.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.edouardphilippe.fr/programme/comptes-publics', 'Ne créer aucun nouvel impôt pendant cinq ans.', False, 'site_officiel', '2026-11-15'),
+    'eco12': (1, 'https://www.edouardphilippe.fr/programme/comptes-publics', 'Ne créer aucun nouvel impôt pendant cinq ans.', False, 'site_officiel', '2026-11-15'),
+    'eco13': (-1, 'https://www.edouardphilippe.fr/programme/entreprises', "supprimer le code français des marchés publics dès l'entrée en vigueur du futur règlement européen, sans y ajouter de règles nationales", False, 'site_officiel', '2026-11-15'),
+    'eco14': (1, 'https://www.edouardphilippe.fr/programme/entreprises', "une préférence européenne massive dans l'industrie", False, 'site_officiel', '2026-11-15'),
+    'sec10': (-1, 'https://www.edouardphilippe.fr/programme/securite', "La saisie de l'argent des trafiquants et des amendes plus fortes pour les consommateurs.", False, 'site_officiel', '2026-11-15'),
+    'sec11': (1, 'https://www.edouardphilippe.fr/programme/securite', "La saisie de l'argent des trafiquants et des amendes plus fortes pour les consommateurs.", False, 'site_officiel', '2026-11-15'),
+    'ins16': (1, 'https://www.edouardphilippe.fr/programme/comptes-publics', 'Inscrire dans la Constitution une "règle d\'or" budgétaire adoptée par référendum dès le début du quinquennat.', True, 'site_officiel', '2026-11-15'),
+    # Corrections de valeur
+    'jus7': (0.5, 'https://www.edouardphilippe.fr/programme/justice', 'établissements de réinsertion et de soin pour les mineurs condamnés', True, 'site_officiel', '2026-11-15'),
+    'eu7': (0.5, 'https://www.edouardphilippe.fr/programme/defense', 'Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire', False, 'site_officiel', '2026-11-26'),
+    'jus5': (1, 'https://www.edouardphilippe.fr/programme/justice', "Construire 30 000 places de prison pour les peines courtes avec une loi d'accélération des prisons", False, 'site_officiel', '2026-11-26'),
+    # « À confirmer » levé : source officielle trouvée
+    'eco1': (-1, 'https://www.edouardphilippe.fr/programme/comptes-publics', 'Ne créer aucun nouvel impôt pendant cinq ans.', False, 'site_officiel', '2026-11-15'),
+    'edu1': (0.5, 'https://www.edouardphilippe.fr/programme/ecole', 'Diminuer la taille des classes en maternelle et en primaire.', False, 'site_officiel', '2026-11-15'),
+    'jus6': (0.5, 'https://www.edouardphilippe.fr/programme/justice', "Pour le trafic de drogue, oui. Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic et créer la comparution immédiate des mineurs pour ces infractions.", False, 'site_officiel', '2026-11-15'),
+    'imm4': (-1, 'https://www.edouardphilippe.fr/programme/immigration', 'Pas de régularisation massive.', False, 'site_officiel', '2026-11-15'),
+    'imm5': (1, 'https://www.edouardphilippe.fr/programme/immigration', "aucun État européen ne pourrait engager seul une régularisation massive au-delà d'un seuil défini ensemble", False, 'site_officiel', '2026-11-15'),
+    'imm7': (0.5, 'https://www.edouardphilippe.fr/programme/immigration', 'aligner les aides sociales versées aux étrangers sur la moyenne européenne', False, 'site_officiel', '2026-11-15'),
+    'eco10': (-1, 'https://www.edouardphilippe.fr/programme/comptes-publics', "C'est une règle inscrite dans la Constitution qui contraindra les décideurs publics à suivre une trajectoire de rétablissement des comptes publics", False, 'site_officiel', '2026-11-26'),
+    # Citation mise à jour (source modifiée), valeur inchangée
+    'eco9': (1, 'https://www.edouardphilippe.fr/programme/comptes-publics', 'Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat', False, 'site_officiel', '2026-11-26'),
+    'trav8': (1, 'https://www.edouardphilippe.fr/programme/travail', "Les heures travaillées au-delà de 35 heures seront exonérées d'impôt et de cotisations salariales", False, 'site_officiel', '2026-11-26'),
+    'om5': (0.5, 'https://www.edouardphilippe.fr/programme/outre-mer', 'Édouard Philippe reconnaît les avantages de cet impôt ancien […] Mais il manque de transparence', False, 'site_officiel', '2026-11-26'),
+    'num5': (0.5, 'https://www.edouardphilippe.fr/programme/securite', "Édouard Philippe l'envisage dans le cadre de l'état d'urgence contre le narcotrafic et en cas d'émeutes", False, 'site_officiel', '2026-11-26'),
+    'eu8': (1, 'https://www.edouardphilippe.fr/programme/defense', "Soutenir pleinement l'Ukraine qui a vocation à intégrer l'OTAN", False, 'site_officiel', '2026-11-26'),
+})

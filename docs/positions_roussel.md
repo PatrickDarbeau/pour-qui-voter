@@ -2,25 +2,25 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_roussel.py`. Sources consultées le 2026-11-12.*
 
-**27 positions renseignées sur 172 mesures** (12 soutient, 7 en partie, 8 s'oppose) ; les 145 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
+**50 positions renseignées sur 172 mesures** (24 soutient, 10 en partie, 16 s'oppose) ; les 122 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | · | — |
-| Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
+| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **Soutient** | « le retour de l'ISF » ([source](https://www.pcf.fr/arrachons_des_victoires_2025)) |
+| Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | **S'oppose** ⚠ | « le retour de l'ISF » ([source](https://www.pcf.fr/arrachons_des_victoires_2025)) |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
 | Baisser les impôts de production des entreprises | · | — |
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
-| Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | **Soutient** ⚠ | « Des centaines de milliards d'argent public […] sont donnés sans contrepartie aux grandes entreprises » ([source](https://www.fabienroussel2027.fr)) |
+| Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | **Soutient** | « conditionner ces aides à des conditions précises effectives de création d'emplois et de développement des territoires » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient** | « faire gagner la baisse de la CSG, le retour de l'ISF, la taxe Zucman » ([source](https://www.pcf.fr/arrachons_des_victoires_2025)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** ⚠ | « Cette taxe c'est une bonne proposition que nous soutenons » ([source](https://www.franceinfo.fr/economie/budget/taxe-zucman-bernard-arnault-est-un-extreme-financier-c-est-le-champion-de-l-optimisation-fiscale-denonce-fabien-roussel_7505566.html)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « Fabien Roussel veut booster l'emploi et l'industrie par la commande publique » ([source](https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-au-salon-du-made-in-france-fabien-roussel-veut-booster-lemploi-et-lindustrie-par-la-commande-publique)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
 
 ## 👷 Travail et emploi
@@ -41,15 +41,15 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient** ⚠ | « La retraite à 60 ans, un impératif ! » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
+| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient** | « nous sommes pour la retraite de droit à 60 ans » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | **S'oppose** ⚠ | « La retraite à 60 ans, un impératif ! » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | **Soutient** | « La retraite à 60 ans, un impératif ! » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
-| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** ⚠ | « La retraite à 60 ans, un impératif ! » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
+| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « l'exigence d'abrogation de la réforme des retraites ne faiblit pas » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Introduire une part de capitalisation dans le financement des retraites | **S'oppose** | « La capitalisation « système cannibale » » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
-| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **Soutient** ⚠ | « Développer les cotisations sociales, contre la fiscalisation » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
-| Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
-| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | **Soutient en partie** ⚠ | « Les carrières longues et la pénibilité doivent être pris en compte pour l'âge de départ » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
-| Créer un régime de retraite universel par points | · | — |
+| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **Soutient** | « Développer les cotisations sociales, contre la fiscalisation » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
+| Porter le minimum de pension au niveau du SMIC net pour une carrière complète | **Soutient** | « Aucune pension inférieure au SMIC » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
+| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | **Soutient en partie** | « Reconnaissance de la pénibilité et des longues carrières pour des départs à la retraite anticipés » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
+| Créer un régime de retraite universel par points | **S'oppose** | « Nous sommes opposés à toute évolution vers la capitalisation et la retraite à points » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 
 ## 🩺 Santé
 
@@ -58,18 +58,18 @@
 | Recruter 20 000 soignants à l'hôpital public | · | — |
 | Réguler l'installation des médecins dans les zones déjà bien dotées | · | — |
 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | · | — |
-| Rembourser intégralement les soins dentaires et optiques | **Soutient en partie** ⚠ | « Le 100 % passe par le développement des services publics » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
+| Rembourser intégralement les soins dentaires et optiques | **Soutient** | « la prise en charge à 100% des dépenses de santé par la Sécurité Sociale » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
-| Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « la fin des franchises médicales » ([source](https://www.pcf.fr/arrachons_des_victoires_2025)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Bloquer les prix des carburants en période de forte inflation | **Soutient** ⚠ | « Affiche Blocage des prix » ([source](https://www.fabienroussel2027.fr/materiel)) |
+| Bloquer les prix des carburants en période de forte inflation | **Soutient** | « Blocage des prix » ([source](https://www.fabienroussel2027.fr/affiche_blocage_des_prix)) |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | · | — |
 | Conditionner le RSA à 15 heures d'activité par semaine | · | — |
@@ -77,14 +77,14 @@
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
 | Encadrer les prix d'un panier de produits alimentaires de base | · | — |
-| Verser les allocations familiales dès le premier enfant | · | — |
+| Verser les allocations familiales dès le premier enfant | **Soutient** | « Le PCF demande depuis longtemps le versement d'une allocation familiale dès le 1er enfant » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 
 ## 🎓 Éducation et jeunesse
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Limiter les classes à 24 élèves en primaire | **Soutient** | « Les classes compteront 2 à 4 élèves de moins, soit 18 à 19 élèves au primaire » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
-| Augmenter le salaire des enseignants de 15 % | **Soutient en partie** ⚠ | « Ces recrutements s'accompagneront de la fin du gel du point d'indice, ainsi que d'une hausse des salaires » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
+| Augmenter le salaire des enseignants de 15 % | **Soutient en partie** | « dégel du point d'indice, rattrapage salariale et revalorisation des grilles tout au long de leur carrière » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient** | « Parcoursup et MonMaster seront supprimés et la sélection à l'entrée de l'université prendra fin » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
 | Renforcer la sélection à l'entrée de l'université | **S'oppose** | « Parcoursup et MonMaster seront supprimés et la sélection à l'entrée de l'université prendra fin » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
@@ -113,16 +113,16 @@
 |---|---|---|
 | Sortir progressivement du nucléaire | · | — |
 | Construire de nouveaux réacteurs nucléaires | · | — |
-| Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
+| Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | **Soutient en partie** ⚠ | « Il faut réduire l'usage de l'avion pour celles et ceux qui sont amenés à beaucoup le prendre » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
 | Taxer le kérosène des vols | **Soutient** | « L'absence de taxation sur le kérosène, aberration économique et écologique » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | · | — |
-| Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | **Soutient en partie** ⚠ | « Affiche L'énergie est notre avenir, nationalisons-la » ([source](https://www.fabienroussel2027.fr/materiel)) |
+| Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | **Soutient en partie** | « L'énergie est notre avenir, nationalisons-la » ([source](https://www.fabienroussel2027.fr/affiche_l_energie_est_notre_avenir_nationalisons_la)) |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **Soutient en partie** ⚠ | « Le développement de l'électrique ne doit ni se faire à marche forcée ni mettre de côté la production de modèles thermiques » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
+| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **S'oppose** ⚠ | « la production de voitures thermiques peu polluantes doit être développée, à travers un score environnemental renforcé » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -185,10 +185,10 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Recruter 10 000 policiers et gendarmes | · | — |
-| Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
+| Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | **Soutient en partie** | « une institution indépendante doit permettre les recours contre tout abus » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **S'oppose** | « Non à la loi de présomption de légitime défense » ([source](https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense)) |
+| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **Soutient** ⚠ | « Non à la loi de présomption de légitime défense » ([source](https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense)) |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
@@ -228,24 +228,24 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Renforcer l'intégration européenne | · | — |
-| Rendre des compétences aux États membres de l'Union européenne | · | — |
+| Renforcer l'intégration européenne | **S'oppose** ⚠ | « Les institutions européennes s'engagent dans une nouvelle étape de fédéralisation au détriment de la souveraineté des peuples » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
+| Rendre des compétences aux États membres de l'Union européenne | **Soutient en partie** ⚠ | « la remise en cause des traités européens et de la logique capitaliste de la construction de l'UE » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
-| Sortir du commandement intégré de l'OTAN | **Soutient en partie** ⚠ | « La réintégration de la France dans le commandement intégré de l'OTAN en 2007 [citée parmi les reculs] » ([source](https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf)) |
-| Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | **S'oppose** ⚠ | « 3,5 Md€ passent du budget de la défense à celui de l'école » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
+| Sortir du commandement intégré de l'OTAN | **Soutient** | « la sortie du commandement intégré de l'OTAN et la dénonciation de l'article 5 » ([source](https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf)) |
+| Maintenir la pleine participation de la France à l'OTAN | **S'oppose** ⚠ | « la sortie immédiate de l'OTAN, première étape vers sa dissolution » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
+| Porter le budget de la défense à 3 % du PIB | **S'oppose** | « 3,5 Md€ passent du budget de la défense à celui de l'école » ([source](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf)) |
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient en partie** ⚠ | « Nous dénonçons le refus de l'UE et de la France de prendre la moindre initiative de paix » ([source](https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Rester dans la zone euro | **Soutient** ⚠ | « la création d'un Fonds européen pour le co-développement avec le Sud, à partir d'une création monétaire en euros » ([source](https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf)) |
 
 ## 🏛️ Institutions et démocratie
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Instaurer le référendum d'initiative citoyenne (RIC) | · | — |
-| Introduire une dose de proportionnelle aux élections législatives | · | — |
+| Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient** | « référendum d'initiative citoyenne encadré et droit de pétition effectif » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
+| Introduire une dose de proportionnelle aux élections législatives | **Soutient** | « L'instauration d'une proportionnelle réelle, assurant à tous les courants une représentation correspondant à leur influence électorale » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | · | — |
 | Compter le vote blanc à part, sans effet sur le résultat | · | — |
 | Permettre de révoquer le président de la République par référendum d'initiative citoyenne | · | — |
@@ -258,5 +258,5 @@
 | Supprimer l'article 49.3 de la Constitution | · | — |
 | Supprimer le Sénat | · | — |
 | Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Changer de Constitution pour fonder une VIe République | **Soutient** | « Il est temps d'ouvrir le chantier d'une nouvelle République. Rompre avec le présidentialisme signifie refonder l'État » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **S'oppose** | « La Ve République s'est progressivement enfermée dans un présidentialisme qui marginalise le Parlement » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |

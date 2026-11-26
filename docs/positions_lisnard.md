@@ -2,24 +2,24 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lisnard.py`. Sources consultées le 2026-11-12.*
 
-**45 positions renseignées sur 172 mesures** (17 soutient, 10 en partie, 18 s'oppose) ; les 127 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
+**55 positions renseignées sur 172 mesures** (20 soutient, 11 en partie, 24 s'oppose) ; les 117 autres valent « ne se prononce pas » (aucun passage trouvé). 10 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | · | — |
+| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **S'oppose** ⚠ | « L'ISF en a été la démonstration : chaque euro collecté détruisait davantage de richesse » ([source](https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101)) |
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
 | Baisser les impôts de production des entreprises | **Soutient** | « La baisse de la fiscalité de production doit être intensifiée » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
-| Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
-| Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
-| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient en partie** ⚠ | « Pour un plan de réduction des déficits et de la dette publics » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
-| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « Cette « règle d'or » s'appliquerait aux dépenses de fonctionnement mais pas à l'investissement » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
+| Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | **S'oppose** ⚠ | « nous cesserons de subventionner les entreprises pour compenser les charges » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises)) |
+| Simplifier les aides aux entreprises sans leur ajouter de conditions | **S'oppose** ⚠ | « nous cesserons de subventionner les entreprises pour compenser les charges » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises)) |
+| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient en partie** | « la France doit désormais s'astreindre à une règle institutionnelle de limitation des déficits publics » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
+| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** | « la France doit désormais s'astreindre à une règle institutionnelle de limitation des déficits publics » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « le vrai problème est le principe : en s'attaquant à la propriété, elle coûterait plus qu'elle ne rapporterait » ([source](https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « On ne souffre pas d'un manque mais d'un excès d'impôts et d'un État inefficace » ([source](https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
 
@@ -28,7 +28,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Augmenter le SMIC de 10 % | · | — |
-| Réduire la durée légale du travail à 32 heures par semaine | **S'oppose** ⚠ | « Les incitations à travailler davantage doivent stimuler la capacité de croissance française » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
+| Réduire la durée légale du travail à 32 heures par semaine | **S'oppose** | « les incitations à travailler davantage doivent stimuler la capacité de croissance française » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | **Soutient en partie** ⚠ | « La simplification et l'assouplissement des règles du code du Travail » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | · | — |
 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | · | — |
@@ -44,7 +44,7 @@
 | Abaisser l'âge légal de départ à la retraite à 62 ans | **S'oppose** | « La norme de l'âge légal de 65 ans est un impératif national urgent » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | **Soutient** | « La norme de l'âge légal de 65 ans est un impératif national urgent » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | **S'oppose** | « La norme de l'âge légal de 65 ans est un impératif national urgent » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
-| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** ⚠ | « La norme de l'âge légal de 65 ans est un impératif national urgent » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
+| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « la norme de l'âge légal de 65 ans est un impératif national urgent » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Introduire une part de capitalisation dans le financement des retraites | **Soutient** | « Faire évoluer tous les autres régimes vers la capitalisation » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « Faire évoluer tous les autres régimes vers la capitalisation » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
@@ -86,7 +86,7 @@
 | Limiter les classes à 24 élèves en primaire | · | — |
 | Augmenter le salaire des enseignants de 15 % | **Soutient** | « Une augmentation de 20 % des rémunérations en cinq ans, conditionnée à une réorganisation profonde » ([source](https://www.unenouvelleenergie.fr/notre-programme/education/)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
-| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient en partie** ⚠ | « Supprimer Parcoursup » ([source](https://www.unenouvelleenergie.fr/notre-programme/sante/)) |
+| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient en partie** | « doubler le nombre d'étudiants en médecine d'ici 2030, supprimer Parcoursup, simplifier la LAS/PASS » ([source](https://www.unenouvelleenergie.fr/notre-programme/sante/)) |
 | Renforcer la sélection à l'entrée de l'université | · | — |
 | Rendre le service national universel obligatoire | · | — |
 | Réduire le financement public des écoles privées sous contrat | **S'oppose** | « L'enseignement privé n'est pas le problème » ([source](https://www.unenouvelleenergie.fr/notre-programme/education/)) |
@@ -128,7 +128,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Interdire le glyphosate en France | **S'oppose** ⚠ | « L'usage raisonné des phytosanitaires sur base scientifique » ([source](https://www.unenouvelleenergie.fr/notre-programme/agriculture/)) |
+| Interdire le glyphosate en France | **S'oppose** | « l'usage raisonné des phytosanitaires sur base scientifique » ([source](https://www.unenouvelleenergie.fr/notre-programme/agriculture/)) |
 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | **Soutient** | « En finir avec les surtranspositions françaises, l'alignement réglementaire avec le marché commun » ([source](https://www.unenouvelleenergie.fr/notre-programme/agriculture/)) |
 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | · | — |
 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | · | — |
@@ -220,9 +220,9 @@
 | Régulariser les travailleurs sans papiers dans les métiers en tension | **S'oppose** | « Supprimer toute possibilité d'être régularisé après être entré clandestinement sur le territoire » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** | « Supprimer toute possibilité d'être régularisé après être entré clandestinement sur le territoire » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Durcir les conditions du regroupement familial | **Soutient** | « Conditionner le regroupement familial à des critères de ressources et des tests d'intégration » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
-| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** ⚠ | « Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement […] depuis au moins cinq ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
+| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** | « Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | · | — |
-| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** ⚠ | « Expulser systématiquement les étrangers condamnés pour délits graves et les fichés S étrangers » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
+| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** | « Le retour des "déboutés" doit être réglé par de meilleures procédures et des accords avec les pays d'origine » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 
 ## 🇪🇺 Europe et international
 
@@ -230,7 +230,7 @@
 |---|---|---|
 | Renforcer l'intégration européenne | · | — |
 | Rendre des compétences aux États membres de l'Union européenne | **Soutient** | « Redéfinir les compétences […] et les compétences qui doivent rester de niveau national ou régional » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
-| Organiser un référendum sur la sortie de l'Union européenne | **S'oppose** ⚠ | « L'Europe institutionnelle est une conquête et un outil nécessaire » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
+| Organiser un référendum sur la sortie de l'Union européenne | **S'oppose** | « Nous n'avons pas vocation à sortir de l'Europe » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
 | Porter le budget de la défense à 3 % du PIB | · | — |
@@ -244,7 +244,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Instaurer le référendum d'initiative citoyenne (RIC) | · | — |
+| Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient en partie** ⚠ | « Le référendum d'initiative populaire sera vraiment institué et rendu praticable, avec un seuil de signatures atteignable » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |
 | Introduire une dose de proportionnelle aux élections législatives | · | — |
 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | · | — |
 | Compter le vote blanc à part, sans effet sur le résultat | · | — |
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | · | — |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
 | Supprimer l'article 49.3 de la Constitution | · | — |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Supprimer le Sénat | **S'oppose** ⚠ | « Le Sénat retrouvera une mission essentielle que l'on a laissé glisser vers la Cour des comptes et les juridictions : évaluer les politiques publiques » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |
+| Conserver le Sénat | **Soutient** | « Le Sénat retrouvera une mission essentielle que l'on a laissé glisser vers la Cour des comptes et les juridictions : évaluer les politiques publiques » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |
+| Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « Pour un fonctionnement rénové des institutions de la Vème République » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** | « La Constitution doit pouvoir, à terme, être révisée directement par référendum » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |

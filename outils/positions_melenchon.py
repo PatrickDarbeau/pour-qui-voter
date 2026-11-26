@@ -125,3 +125,39 @@ P = {
     "ins11": (-1, REP + "chapitre1", "Interdire le pantouflage", False),
     "ins12": (1, REP + "chapitre1", "Abolir les procédures de « votes forcés » du Parlement comme l'article 49.3", False),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-melenchon.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (1, 'https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2', "Introduire une garantie d'impôt de 2 % sur le patrimoine des centimillionaires, dite « taxe Zucman »", False, 'site_officiel', '2026-11-15'),
+    'eco12': (-1, 'https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2', "Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) incluant un volet climatique visant à taxer les gros pollueurs", False, 'site_officiel', '2026-11-15'),
+    'eco13': (1, 'https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2', "Établir des critères de localisation de l'activité pour la commande publique nationale et locale", False, 'site_officiel', '2026-11-15'),
+    'eco14': (-1, 'https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2', "Établir des critères de localisation de l'activité pour la commande publique nationale et locale", True, 'site_officiel', '2026-11-15'),
+    'ecl11': (-1, 'https://melenchon2027.fr/programme/plans-investissement/automobile/', "c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032", True, 'site_officiel', '2026-11-15'),
+    'ecl12': (1, 'https://melenchon2027.fr/programme/plans-investissement/automobile/', "c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032", True, 'site_officiel', '2026-11-15'),
+    'sec10': (0.5, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4', "engager une politique de réduction des risques plutôt que de continuer une politique de répression des consommateurs […] Confier le pilotage de la politique de lutte contre les drogues au ministère de la Santé et non plus de l'Intérieur", True, 'site_officiel', '2026-11-15'),
+    'sec11': (-1, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4', 'engager une politique de réduction des risques plutôt que de continuer une politique de répression des consommateurs', True, 'site_officiel', '2026-11-15'),
+    'eu10': (-1, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1', "la France ne sortira ni de l'Union, ni de la zone euro", False, 'site_officiel', '2026-11-15'),
+    'eu11': (1, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1', "la France ne sortira ni de l'Union, ni de la zone euro", False, 'site_officiel', '2026-11-15'),
+    'ins13': (1, 'https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat', 'dont le programme présidentiel prévoit la suppression du Sénat', True, 'presse', '2026-11-15'),
+    'ins14': (-1, 'https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat', 'dont le programme présidentiel prévoit la suppression du Sénat', True, 'presse', '2026-11-15'),
+    'ins15': (1, 'https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1', 'Convoquer une Constituante pour passer à la 6e République', False, 'site_officiel', '2026-11-15'),
+    'ins16': (-1, 'https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1', 'La Ve République a fait son temps. […] sera soumis à référendum', False, 'site_officiel', '2026-11-15'),
+    'eco1': (1, 'https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2', "Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) incluant un volet climatique", False, 'site_officiel', '2026-11-15'),
+    'eco6': (0.5, 'https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2', 'Rendre obligatoire la publication du montant des aides publiques perçues par les plus grandes entreprises', False, 'site_officiel', '2026-11-15'),
+    'eu1': (0.5, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1', "La mise en place de règles d'harmonisation sociale, fiscale et écologique à l'intérieur de l'Union", False, 'site_officiel', '2026-11-15'),
+    'eu2': (0.5, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1', 'La souveraineté budgétaire des parlements nationaux', False, 'site_officiel', '2026-11-15'),
+    'eu3': (-1, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1', "la France ne sortira ni de l'Union, ni de la zone euro", False, 'site_officiel', '2026-11-15'),
+    'eu4': (1, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2', "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même", True, 'site_officiel', '2026-11-15'),
+    'eu5': (-1, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2', "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même", True, 'site_officiel', '2026-11-15'),
+    'eu7': (0.5, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2', "un service citoyen obligatoire avant l'âge de 25 ans […] comprend également une formation militaire initiale (avec droit d'objection de conscience)", True, 'site_officiel', '2026-11-15'),
+    'eu9': (0.5, 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2', "En Ukraine, agir pour créer un cadre diplomatique permettant d'obtenir un cessez-le-feu, le retrait des troupes russes et l'ouverture de négociations", True, 'site_officiel', '2026-11-15'),
+    'ins4': (-1, 'https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1', 'instaurer un seuil de votes exprimés pour valider une élection', True, 'site_officiel', '2026-11-15'),
+    # Corrections de valeur
+    'san2': (1, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4', "Réguler l'installation des médecins", False, 'site_officiel', '2026-11-15'),
+    'edu6': (0.5, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2', "nous proposons à la place un service citoyen obligatoire avant l'âge de 25 ans", False, 'site_officiel', '2026-11-15'),
+})

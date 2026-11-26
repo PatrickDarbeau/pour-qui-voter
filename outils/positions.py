@@ -29,17 +29,18 @@ def main():
             mod = importlib.import_module(f"positions_{c['id']}")
         except ModuleNotFoundError:
             continue
-        # Tuple (valeur, url, citation, à confirmer[, type de source]) ; DATE_SOURCE propre au module si définie
-        P = {k: (t + ("site_officiel",))[:5] for k, t in mod.P.items()}
-        # Règle R5 : une position tirée de la presse est toujours « à confirmer »
-        P = {k: (v, s, ci, co or ty == "presse", ty) for k, (v, s, ci, co, ty) in P.items()}
+        # Tuple (valeur, url, citation, à confirmer[, type de source[, date de la source]]) ;
+        # date par défaut : DATE_SOURCE propre au module si définie
         date_c = getattr(mod, "DATE_SOURCE", DATE_SOURCE)
+        P = {k: (tuple(t) + ("site_officiel", date_c)[len(t) - 4:])[:6] for k, t in mod.P.items()}
+        # Règle R5 : une position tirée de la presse est toujours « à confirmer »
+        P = {k: (v, s, ci, co or ty == "presse", ty, d) for k, (v, s, ci, co, ty, d) in P.items()}
         inconnues = set(P) - set(mesures)
         assert not inconnues, f"{c['id']} : mesures inconnues {inconnues}"
-        for mid, (v, src, cit, conf, typ) in P.items():
+        for mid, (v, src, cit, conf, typ, dat) in P.items():
             assert v in (-1, 0, 0.5, 1), (c["id"], mid, v)
             toutes.append({"candidat": c["id"], "mesure": mid, "valeur": v, "source_url": src,
-                           "source_type": typ, "source_date": date_c,
+                           "source_type": typ, "source_date": dat,
                            "citation": cit, "a_confirmer": conf})
         P = {k: t[:4] for k, t in P.items()}
         n = Counter(v for v, *_ in P.values())

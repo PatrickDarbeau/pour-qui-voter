@@ -70,3 +70,34 @@ P = {
     "jus7": (-1, ENT_JUSTICE, "Le Conseil constitutionnel a censuré un texte pourtant timide sur le durcissement de la justice des mineurs", True),
     "san7": (-1, VIDEO_FIN_VIE, "Une grande nation ne répond pas à la souffrance par la mort", False),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-retailleau.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches', 'Gérard Larcher et Bruno Retailleau se sont tous les deux prononcés contre la taxe Zucman', True, 'presse', '2026-11-15'),
+    'eco13': (0.5, 'https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf', "la commande publique sera plus mobilisée comme levier industriel, en s'appuyant sur des critères mieux adaptés", False, 'programme_pdf', '2026-11-15'),
+    'eco14': (1, 'https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf', 'tout en restant compatibles avec le droit européen. Nous ferons ce que font nos voisins, ni plus ni moins', False, 'programme_pdf', '2026-11-15'),
+    'sec10': (-1, 'https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse', "Il n'y a pas d'offre quand il n'y a pas de demande. Il faut sortir de cette consommation dite récréative", True, 'presse', '2026-11-15'),
+    'sec11': (1, 'https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse', "Je veux vous dire qu'au bout d'un joint, au bout d'un rail de coke, il y a des trafiquants, des proxénètes, des criminels", True, 'presse', '2026-11-15'),
+    'ins15': (-1, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', 'restaurer le régime fondé par le général de Gaulle, qui a été profondément dénaturé', True, 'site_officiel', '2026-11-15'),
+    'ins16': (1, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', "Les institutions de la Ve République sont bonnes, c'est leur dévoiement qui a conduit à cette situation", False, 'site_officiel', '2026-11-15'),
+    'sec9': (1, 'https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse', 'Il faut que chacun soit responsabilisé', True, 'presse', '2026-11-15'),
+    'jus1': (1, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', "si aujourd'hui les peines minimales existent, leur application dépend du juge. Je veux qu'elles soient désormais obligatoires", False, 'site_officiel', '2026-11-15'),
+    'imm2': (1, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', "abolir le droit du sol et revenir à l'assimilation pour qu'il n'y ait plus de naturalisations automatiques", False, 'site_officiel', '2026-11-15'),
+    'imm3': (-1, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', 'abolir le droit du sol', True, 'site_officiel', '2026-11-15'),
+    'imm9': (1, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', "Expulser tous ceux qui n'ont rien à faire en France", False, 'site_officiel', '2026-11-15'),
+    # « À confirmer » levé : source officielle trouvée
+    'agri1': (-1, 'https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf', "interdictions de principe et d'objectifs arbitraires", False, 'programme_pdf', '2026-11-15'),
+    'agri4': (0.5, 'https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf', "l'imposition systématique de clauses de réciprocité dans tous les accords commerciaux", False, 'programme_pdf', '2026-11-15'),
+    'edu4': (-1, 'https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf', "Parcoursup refondé en outil d'information et de sélection", False, 'programme_pdf', '2026-11-15'),
+    'edu5': (1, 'https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf', 'Les universités seront autorisées à choisir leurs étudiants sur des critères transparents', False, 'programme_pdf', '2026-11-15'),
+    'imm1': (0.5, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', 'il y a des questions interdites aux Français : la politique pénale, la politique migratoire', False, 'site_officiel', '2026-11-15'),
+    'imm7': (0.5, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', 'la fin des aides sociales automatiques pour les étrangers', False, 'site_officiel', '2026-11-15'),
+    'ins1': (0.5, 'https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/', 'plutôt que 5 millions de signatures, il en faudrait moitié moins', False, 'site_officiel', '2026-11-15'),
+    'num5': (0.5, 'https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf', "nous autoriserons, dans un cadre légal et contrôlé, l'usage de la vision par ordinateur pour certains objectifs de sécurité", False, 'programme_pdf', '2026-11-15'),
+    'soli4': (0.5, 'https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf', "justifiant d'au moins quinze heures d'activité hebdomadaires", False, 'programme_pdf', '2026-11-15'),
+})

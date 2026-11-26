@@ -2,26 +2,26 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_melenchon.py`. Sources consultées le 2026-11-12.*
 
-**111 positions renseignées sur 172 mesures** (61 soutient, 10 en partie, 40 s'oppose) ; les 61 autres valent « ne se prononce pas » (aucun passage trouvé). 10 position(s) marquée(s) « à confirmer » ⚠.
+**135 positions renseignées sur 172 mesures** (70 soutient, 16 en partie, 49 s'oppose) ; les 37 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | · | — |
+| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **Soutient** | « Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) incluant un volet climatique » ([source](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)) |
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | **Soutient** | « Instaurer un impôt universel sur les entreprises […] et sur les revenus des particuliers pour lutter contre l'évasion fiscale » ([source](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)) |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
 | Baisser les impôts de production des entreprises | **S'oppose** ⚠ | « Remplacer la CVAE par un nouvel impôt sur les entreprises, dont la progressivité sera fonction du chiffre d'affaires » ([source](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)) |
-| Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
+| Publier la liste et le montant des aides publiques reçues par chaque entreprise | **Soutient en partie** | « Rendre obligatoire la publication du montant des aides publiques perçues par les plus grandes entreprises » ([source](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)) |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | **Soutient** | « Pas d'arrosage d'aides publiques sans contreparties écologiques et sociales » ([source](https://melenchon2027.fr/programme/livre/introduction)) |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | **S'oppose** | « Pas d'arrosage d'aides publiques sans contreparties écologiques et sociales » ([source](https://melenchon2027.fr/programme/livre/introduction)) |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **S'oppose** | « La suspension pour tous des règles budgétaires des 3 % de déficit » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **Soutient** | « D'immenses investissements productifs sont nécessaires […] la droite brandit la dette pour justifier son inaction » ([source](https://melenchon2027.fr/programme/decouvrir/)) |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient** | « Introduire une garantie d'impôt de 2 % sur le patrimoine des centimillionaires, dite « taxe Zucman » » ([source](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** | « Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) incluant un volet climatique visant à taxer les gros pollueurs » ([source](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** | « Établir des critères de localisation de l'activité pour la commande publique nationale et locale » ([source](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** ⚠ | « Établir des critères de localisation de l'activité pour la commande publique nationale et locale » ([source](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2)) |
 
 ## 👷 Travail et emploi
 
@@ -56,7 +56,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Recruter 20 000 soignants à l'hôpital public | **Soutient** | « Plan de recrutement pluriannuel pour avoir 100 000 soignant·es et médecins supplémentaires à l'hôpital » ([source](https://melenchon2027.fr/programme/plans-thematiques/sante/)) |
-| Réguler l'installation des médecins dans les zones déjà bien dotées | **Soutient en partie** ⚠ | « Actionner tous les leviers contre les déserts médicaux » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |
+| Réguler l'installation des médecins dans les zones déjà bien dotées | **Soutient** | « Réguler l'installation des médecins » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |
 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | · | — |
 | Rembourser intégralement les soins dentaires et optiques | **Soutient** | « Garantir le zéro reste à charge » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **S'oppose** | « Intégrer l'aide médicale d'État (AME) au régime général de la Sécurité sociale […] et renforcer sa couverture » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
@@ -88,7 +88,7 @@
 | Rendre l'uniforme obligatoire à l'école | **S'oppose** | « Mettre fin à l'expérimentation de l'uniforme » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient** | « Garantir à tous les bacheliers l'accès sans sélection […] en démantelant le système Parcoursup » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
 | Renforcer la sélection à l'entrée de l'université | **S'oppose** | « Garantir à tous les bacheliers l'accès sans sélection à la formation de leur choix » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
-| Rendre le service national universel obligatoire | **S'oppose** | « Le service national universel (SNU) […] a été aussi coûteux qu'inutile » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
+| Rendre le service national universel obligatoire | **Soutient en partie** | « nous proposons à la place un service citoyen obligatoire avant l'âge de 25 ans » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
 | Réduire le financement public des écoles privées sous contrat | **Soutient** | « Appliquer un malus au financement public des établissements privés sous contrat » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
 | Maintenir le financement public de l'enseignement privé sous contrat | **S'oppose** | « Abolir les privilèges de l'enseignement privé » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
 | Rendre la cantine scolaire gratuite pour tous les élèves | **Soutient** | « La gratuité […] y compris de la cantine, du transport, des activités périscolaires » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** ⚠ | « Créer un pôle public de l'énergie […] en renationalisant Engie » ([source](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** | « Déployer l'éolien en mer […] pour atteindre au moins 45 gigawatts » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5)) |
 | Accélérer le développement de l'éolien et du solaire | **Soutient** | « Organiser le 100 % d'énergies renouvelables » ([source](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)) |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **S'oppose** ⚠ | « c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 » ([source](https://melenchon2027.fr/programme/plans-investissement/automobile/)) |
+| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **Soutient** ⚠ | « c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 » ([source](https://melenchon2027.fr/programme/plans-investissement/automobile/)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -193,8 +193,8 @@
 | Recréer une police de proximité | **Soutient** | « Rétablir la police de proximité comme pilier du service public » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | **Soutient** | « Légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |
 | Durcir les sanctions contre la consommation de stupéfiants | **S'oppose** | « Légaliser et encadrer par un monopole d'État […] le cannabis » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |
-| Dépénaliser l'usage personnel de toutes les drogues | · | — |
-| Maintenir l'usage de drogues comme un délit | · | — |
+| Dépénaliser l'usage personnel de toutes les drogues | **Soutient en partie** ⚠ | « engager une politique de réduction des risques plutôt que de continuer une politique de répression des consommateurs […] Confier le pilotage de la politique de lutte contre les drogues au ministère de la Santé et non plus de l'Intérieur » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |
+| Maintenir l'usage de drogues comme un délit | **S'oppose** ⚠ | « engager une politique de réduction des risques plutôt que de continuer une politique de répression des consommateurs » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |
 
 ## ⚖️ Justice
 
@@ -228,17 +228,17 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Renforcer l'intégration européenne | · | — |
-| Rendre des compétences aux États membres de l'Union européenne | · | — |
-| Organiser un référendum sur la sortie de l'Union européenne | · | — |
-| Sortir du commandement intégré de l'OTAN | · | — |
-| Maintenir la pleine participation de la France à l'OTAN | · | — |
+| Renforcer l'intégration européenne | **Soutient en partie** | « La mise en place de règles d'harmonisation sociale, fiscale et écologique à l'intérieur de l'Union » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1)) |
+| Rendre des compétences aux États membres de l'Union européenne | **Soutient en partie** | « La souveraineté budgétaire des parlements nationaux » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1)) |
+| Organiser un référendum sur la sortie de l'Union européenne | **S'oppose** | « la France ne sortira ni de l'Union, ni de la zone euro » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1)) |
+| Sortir du commandement intégré de l'OTAN | **Soutient** ⚠ | « Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2)) |
+| Maintenir la pleine participation de la France à l'OTAN | **S'oppose** ⚠ | « Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2)) |
 | Porter le budget de la défense à 3 % du PIB | · | — |
-| Rétablir un service militaire obligatoire | · | — |
+| Rétablir un service militaire obligatoire | **Soutient en partie** ⚠ | « un service citoyen obligatoire avant l'âge de 25 ans […] comprend également une formation militaire initiale (avec droit d'objection de conscience) » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)) |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
-| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient en partie** ⚠ | « En Ukraine, agir pour créer un cadre diplomatique permettant d'obtenir un cessez-le-feu, le retrait des troupes russes et l'ouverture de négociations » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2)) |
+| Sortir de la zone euro et revenir à une monnaie nationale | **S'oppose** | « la France ne sortira ni de l'Union, ni de la zone euro » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1)) |
+| Rester dans la zone euro | **Soutient** | « la France ne sortira ni de l'Union, ni de la zone euro » ([source](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -247,7 +247,7 @@
 | Instaurer le référendum d'initiative citoyenne (RIC) | **Soutient** | « Instaurer le référendum d'initiative citoyenne (RIC) » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
 | Introduire une dose de proportionnelle aux élections législatives | **Soutient** | « Élire l'Assemblée nationale au scrutin proportionnel » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | **Soutient en partie** | « Reconnaître le vote blanc […] et instaurer un seuil de votes exprimés pour valider une élection » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
-| Compter le vote blanc à part, sans effet sur le résultat | · | — |
+| Compter le vote blanc à part, sans effet sur le résultat | **S'oppose** ⚠ | « instaurer un seuil de votes exprimés pour valider une élection » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
 | Permettre de révoquer le président de la République par référendum d'initiative citoyenne | **Soutient** | « Les référendums citoyens, dont celui permettant de révoquer un élu, du conseiller municipal au président » ([source](https://melenchon2027.fr/programme/livre/introduction)) |
 | Conserver la durée fixe du mandat présidentiel, sans révocation | **S'oppose** | « Révoquer un élu, du conseiller municipal au président » ([source](https://melenchon2027.fr/programme/livre/introduction)) |
 | Rendre inéligible à vie un élu condamné pour corruption ou enrichissement personnel | · | — |
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | **Soutient** | « Interdire le pantouflage » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | **S'oppose** | « Interdire le pantouflage » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
 | Supprimer l'article 49.3 de la Constitution | **Soutient** | « Abolir les procédures de « votes forcés » du Parlement comme l'article 49.3 » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Supprimer le Sénat | **Soutient** ⚠ | « dont le programme présidentiel prévoit la suppression du Sénat » ([source](https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat)) |
+| Conserver le Sénat | **S'oppose** ⚠ | « dont le programme présidentiel prévoit la suppression du Sénat » ([source](https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat)) |
+| Changer de Constitution pour fonder une VIe République | **Soutient** | « Convoquer une Constituante pour passer à la 6e République » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **S'oppose** | « La Ve République a fait son temps. […] sera soumis à référendum » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)) |

@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_zemmour.py`. Sources consultées le 2026-11-12.*
 
-**15 positions renseignées sur 172 mesures** (7 soutient, 1 en partie, 7 s'oppose) ; les 157 autres valent « ne se prononce pas » (aucun passage trouvé). 7 position(s) marquée(s) « à confirmer » ⚠.
+**19 positions renseignées sur 172 mesures** (9 soutient, 1 en partie, 9 s'oppose) ; les 153 autres valent « ne se prononce pas » (aucun passage trouvé). 10 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,8 +18,8 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « la fin des droits de succession et de l'impôt sur la fortune » ([source](https://www.ericzemmour.fr/priorites)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « la fin des droits de succession et de l'impôt sur la fortune » ([source](https://www.ericzemmour.fr/priorites)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
 
@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **Soutient** | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
+| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **S'oppose** ⚠ | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
 
 ## 🚜 Agriculture et alimentation
 

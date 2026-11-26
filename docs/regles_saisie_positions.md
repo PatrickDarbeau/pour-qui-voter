@@ -76,3 +76,5 @@ Les règles ont été appliquées aux 16 candidats :
 | R2 | Lisnard | eco9 (déficit sous 3 %) | 1 | 0.5 | « plan de réduction des déficits », sans chiffre |
 
 Paires examinées et conservées (R4) : Zemmour eco1/eco2 (troisième option : suppression de tout impôt sur la fortune), Tondelier eco3/eco4 et Philippot jus6/jus7 (positions intermédiaires explicites).
+
+Ajoutées lors de l'actualisation du 15/11/2026 (examen du 26/11/2026) : Lisnard eco7/eco8 (troisième option : cesser de subventionner les entreprises), Philippe jus6/jus7 (excuse de minorité levée pour le seul narcotrafic, justice des mineurs maintenue) et Mélenchon eu1/eu2 (harmonisation sociale et fiscale dans l'Union et souveraineté budgétaire des parlements nationaux). Écartée : Le Pen eco11/eco12 (l'impôt sur la fortune financière n'exclut pas clairement la mesure eco12 ; seule eco11 est saisie, eco12 reste à arbitrer).

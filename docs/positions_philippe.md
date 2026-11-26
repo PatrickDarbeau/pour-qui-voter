@@ -2,13 +2,13 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_philippe.py`. Sources consultées le 2026-11-12.*
 
-**46 positions renseignées sur 172 mesures** (19 soutient, 10 en partie, 17 s'oppose) ; les 126 autres valent « ne se prononce pas » (aucun passage trouvé). 10 position(s) marquée(s) « à confirmer » ⚠.
+**53 positions renseignées sur 172 mesures** (24 soutient, 11 en partie, 18 s'oppose) ; les 119 autres valent « ne se prononce pas » (aucun passage trouvé). 3 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **S'oppose** ⚠ | « Ne créer aucun nouvel impôt pendant cinq ans » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
+| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **S'oppose** | « Ne créer aucun nouvel impôt pendant cinq ans. » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
@@ -16,12 +16,12 @@
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
-| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient** | « Ramener le déficit de plus de 5 % à 2 % de la richesse nationale à la fin du mandat » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
-| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « Une règle inscrite dans la Constitution qui interdira aux parlementaires de creuser le déficit » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient** | « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
+| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** | « C'est une règle inscrite dans la Constitution qui contraindra les décideurs publics à suivre une trajectoire de rétablissement des comptes publics » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** | « Ne créer aucun nouvel impôt pendant cinq ans. » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** | « Ne créer aucun nouvel impôt pendant cinq ans. » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **S'oppose** | « supprimer le code français des marchés publics dès l'entrée en vigueur du futur règlement européen, sans y ajouter de règles nationales » ([source](https://www.edouardphilippe.fr/programme/entreprises)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** | « une préférence européenne massive dans l'industrie » ([source](https://www.edouardphilippe.fr/programme/entreprises)) |
 
 ## 👷 Travail et emploi
 
@@ -34,7 +34,7 @@
 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | **S'oppose** | « Limiter à 12 mois l'indemnisation chômage des moins de 50 ans » ([source](https://www.edouardphilippe.fr/programme/travail)) |
 | Indexer automatiquement les salaires sur l'inflation | · | — |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | · | — |
-| Supprimer les cotisations salariales sur les heures supplémentaires | **Soutient** | « Les heures au-dessus de 35 h seront exonérées de cotisations sociales et d'impôt sur le revenu » ([source](https://www.edouardphilippe.fr/programme/travail)) |
+| Supprimer les cotisations salariales sur les heures supplémentaires | **Soutient** | « Les heures travaillées au-delà de 35 heures seront exonérées d'impôt et de cotisations salariales » ([source](https://www.edouardphilippe.fr/programme/travail)) |
 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | · | — |
 
 ## 👵 Retraites
@@ -83,7 +83,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Limiter les classes à 24 élèves en primaire | **Soutient en partie** ⚠ | « Diminuer la taille des classes en maternelle et en primaire » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
+| Limiter les classes à 24 élèves en primaire | **Soutient en partie** | « Diminuer la taille des classes en maternelle et en primaire. » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
 | Augmenter le salaire des enseignants de 15 % | **Soutient** | « Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | · | — |
@@ -160,7 +160,7 @@
 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | · | — |
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
 | Supprimer l'octroi de mer | **S'oppose** | « Édouard Philippe veut-il supprimer l'octroi de mer ? Non, il veut le moderniser » ([source](https://www.edouardphilippe.fr/programme/outre-mer)) |
-| Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **Soutient en partie** | « Il reconnaît les avantages de cet impôt ancien […] Mais il manque de transparence » ([source](https://www.edouardphilippe.fr/programme/outre-mer)) |
+| Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **Soutient en partie** | « Édouard Philippe reconnaît les avantages de cet impôt ancien […] Mais il manque de transparence » ([source](https://www.edouardphilippe.fr/programme/outre-mer)) |
 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient en partie** | « Garantir dans la durée, jusqu'en 2032, les financements de l'eau à Mayotte » ([source](https://www.edouardphilippe.fr/programme/outre-mer)) |
 | Supprimer le droit du sol à Mayotte | **Soutient en partie** | « La suspension totale du droit du sol à Mayotte pendant plusieurs années » ([source](https://www.edouardphilippe.fr/programme/outre-mer)) |
 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | **S'oppose** | « La suspension totale du droit du sol à Mayotte pendant plusieurs années » ([source](https://www.edouardphilippe.fr/programme/outre-mer)) |
@@ -174,7 +174,7 @@
 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
 | Garantir le droit à l'anonymat en ligne | · | — |
 | Interdire la reconnaissance faciale dans l'espace public | **S'oppose** | « Édouard Philippe est-il pour la reconnaissance faciale ? Oui, de façon ciblée » ([source](https://www.edouardphilippe.fr/programme/securite)) |
-| Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | **Soutient en partie** | « [Reconnaissance faciale] dans le cadre de l'état d'urgence contre le narcotrafic et en cas d'émeutes » ([source](https://www.edouardphilippe.fr/programme/securite)) |
+| Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | **Soutient en partie** | « Édouard Philippe l'envisage dans le cadre de l'état d'urgence contre le narcotrafic et en cas d'émeutes » ([source](https://www.edouardphilippe.fr/programme/securite)) |
 | Augmenter la taxe sur les grandes entreprises du numérique | · | — |
 | Privilégier les logiciels libres dans les administrations | · | — |
 | Interdire l'usage du téléphone portable au collège et au lycée | **Soutient** | « Interdire strictement le téléphone portable à l'école primaire, au collège et au lycée » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
@@ -193,8 +193,8 @@
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | **S'oppose** | « Édouard Philippe veut-il punir les consommateurs de drogue ? Oui » ([source](https://www.edouardphilippe.fr/programme/securite)) |
 | Durcir les sanctions contre la consommation de stupéfiants | **Soutient** | « Des amendes réellement payées, au besoin prélevées sur les prestations sociales » ([source](https://www.edouardphilippe.fr/programme/securite)) |
-| Dépénaliser l'usage personnel de toutes les drogues | · | — |
-| Maintenir l'usage de drogues comme un délit | · | — |
+| Dépénaliser l'usage personnel de toutes les drogues | **S'oppose** | « La saisie de l'argent des trafiquants et des amendes plus fortes pour les consommateurs. » ([source](https://www.edouardphilippe.fr/programme/securite)) |
+| Maintenir l'usage de drogues comme un délit | **Soutient** | « La saisie de l'argent des trafiquants et des amendes plus fortes pour les consommateurs. » ([source](https://www.edouardphilippe.fr/programme/securite)) |
 
 ## ⚖️ Justice
 
@@ -204,9 +204,9 @@
 | Développer les peines alternatives à la prison | · | — |
 | Calculer le montant des amendes routières en fonction des revenus | · | — |
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
-| Construire 20 000 places de prison supplémentaires | **Soutient en partie** | « Une loi d'accélération de la construction de prisons » ([source](https://www.edouardphilippe.fr/programme/justice)) |
-| Abaisser la majorité pénale à 16 ans | **Soutient en partie** ⚠ | « Lever l'excuse de minorité pour les faits liés au narcotrafic et créer la comparution immédiate des mineurs » ([source](https://www.edouardphilippe.fr/programme/justice)) |
-| Maintenir la justice spécifique des mineurs et l'excuse de minorité | **S'oppose** ⚠ | « Lever l'excuse de minorité pour les faits liés au narcotrafic » ([source](https://www.edouardphilippe.fr/programme/justice)) |
+| Construire 20 000 places de prison supplémentaires | **Soutient** | « Construire 30 000 places de prison pour les peines courtes avec une loi d'accélération des prisons » ([source](https://www.edouardphilippe.fr/programme/justice)) |
+| Abaisser la majorité pénale à 16 ans | **Soutient en partie** | « Pour le trafic de drogue, oui. Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic et créer la comparution immédiate des mineurs pour ces infractions. » ([source](https://www.edouardphilippe.fr/programme/justice)) |
+| Maintenir la justice spécifique des mineurs et l'excuse de minorité | **Soutient en partie** ⚠ | « établissements de réinsertion et de soin pour les mineurs condamnés » ([source](https://www.edouardphilippe.fr/programme/justice)) |
 | Doubler le budget de la justice sur le quinquennat | · | — |
 | Créer une peine de perpétuité réelle, sans possibilité de libération | · | — |
 
@@ -217,10 +217,10 @@
 | Organiser un référendum sur l'immigration | · | — |
 | Supprimer le droit du sol sur l'ensemble du territoire | · | — |
 | Maintenir le droit du sol dans les conditions actuelles | · | — |
-| Régulariser les travailleurs sans papiers dans les métiers en tension | **S'oppose** ⚠ | « Pas de régularisation massive […] il préfère […] des quotas pour choisir notre immigration économique » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
-| Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** ⚠ | « Pas de régularisation massive » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
+| Régulariser les travailleurs sans papiers dans les métiers en tension | **S'oppose** | « Pas de régularisation massive. » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
+| Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** | « aucun État européen ne pourrait engager seul une régularisation massive au-delà d'un seuil défini ensemble » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
 | Durcir les conditions du regroupement familial | **Soutient** | « Un moratoire sur le regroupement familial » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
-| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** ⚠ | « Aligner les aides sociales versées aux étrangers sur la moyenne européenne » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
+| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** | « aligner les aides sociales versées aux étrangers sur la moyenne européenne » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | · | — |
 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient** | « Utiliser les centres de retour […] pour que les décisions d'éloignement soient enfin exécutées » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
 
@@ -234,8 +234,8 @@
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
 | Porter le budget de la défense à 3 % du PIB | · | — |
-| Rétablir un service militaire obligatoire | **S'oppose** ⚠ | « Édouard Philippe mise d'abord sur l'engagement […] service militaire volontaire de 3 000 à 50 000 places » ([source](https://www.edouardphilippe.fr/programme/defense)) |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « Un soutien plein à l'Ukraine » ([source](https://www.edouardphilippe.fr/programme/defense)) |
+| Rétablir un service militaire obligatoire | **Soutient en partie** | « Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire » ([source](https://www.edouardphilippe.fr/programme/defense)) |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « Soutenir pleinement l'Ukraine qui a vocation à intégrer l'OTAN » ([source](https://www.edouardphilippe.fr/programme/defense)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
 | Rester dans la zone euro | · | — |
@@ -259,4 +259,4 @@
 | Supprimer le Sénat | · | — |
 | Conserver le Sénat | · | — |
 | Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** ⚠ | « Inscrire dans la Constitution une "règle d'or" budgétaire adoptée par référendum dès le début du quinquennat. » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |

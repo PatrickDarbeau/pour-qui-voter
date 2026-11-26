@@ -46,3 +46,41 @@ P = {
     "eu2": (-1, FRONT, "La défense de l'Europe repose en partie sur nos épaules", True),
     "eu6": (0.5, FRONT, "Nous avons commencé notre réarmement avec des hausses historiques en matière de défense depuis 2017", True),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-attal.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.assemblee-nationale.fr/dyn/17/scrutins/3300', "scrutin public n° 3300 sur l'amendement n° 2359 de M. Vallaud […] Contre : 60 […] M. Gabriel Attal", True, 'vote', '2026-11-15'),
+    'eco12': (1, 'https://attalpresident.fr/programme/mesures/aucune-hausse-impots', 'le redressement passe par les économies, pas par les impôts', True, 'site_officiel', '2026-11-15'),
+    'eco13': (0.5, 'https://attalpresident.fr/programme/mesures/preference-europeenne-defense', 'augmenter la part européenne des achats de défense français dès le premier budget', True, 'site_officiel', '2026-11-15'),
+    'eco14': (1, 'https://attalpresident.fr/programme/mesures/preference-europeenne-defense', "L'effort de défense profite aux industries et aux emplois européens", True, 'site_officiel', '2026-11-15'),
+    'eu10': (-1, 'https://doc.parti.re/2026/Discours_Europe.pdf', "La paix, la PAC, le marché unique, l'euro sont des réussites politiques, économiques et historiques incontestables", True, 'programme_pdf', '2026-11-15'),
+    'eu11': (1, 'https://doc.parti.re/2026/Discours_Europe.pdf', "Avec l'Euro, la monnaie unique. Ce que je vous propose aujourd'hui, c'est de faire une économie unique", True, 'programme_pdf', '2026-11-15'),
+    'ins13': (-1, 'https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une', 'ramener le nombre de députés à 350', True, 'presse', '2026-11-15'),
+    'ins14': (1, 'https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une', 'Notre Parlement est trop pléthorique pour bien fonctionner', True, 'presse', '2026-11-15'),
+    'ins15': (-1, 'https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php', 'le Président de la République doit rester notre clé de voûte', True, 'presse', '2026-11-15'),
+    'ins16': (1, 'https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php', "Cessons de croire au mythe de l'homme providentiel et acceptons de partager le pouvoir", True, 'presse', '2026-11-15'),
+    'retr9': (1, 'https://www.capital.fr/votre-retraite/pas-d-age-de-depart-la-capitalisation-gabriel-attal-presente-son-programme-pour-les-retraites-1529629', "Édouard Philippe propose de repousser l'âge de départ, je propose qu'on ait un système universel", True, 'presse', '2026-11-15'),
+    'ecl2': (1, 'https://attalpresident.fr/programme/mesures/plan-messmer-2', 'sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série', False, 'site_officiel', '2026-11-15'),
+    'ecl1': (-1, 'https://attalpresident.fr/programme/mesures/plan-messmer-2', 'un réacteur construit par an', True, 'site_officiel', '2026-11-15'),
+    'ecl10': (1, 'https://attalpresident.fr/programme/mesures/plan-messmer-2', "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi", False, 'site_officiel', '2026-11-15'),
+    'ecl9': (-1, 'https://attalpresident.fr/programme/mesures/plan-messmer-2', "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi", True, 'site_officiel', '2026-11-15'),
+    'eu8': (1, 'https://attalpresident.fr/programme/frontieres', "Nous allons continuer sans relâche à soutenir l'Ukraine", False, 'site_officiel', '2026-11-15'),
+    'eu9': (-1, 'https://attalpresident.fr/programme/frontieres', "si l'Ukraine tombe, Poutine ne s'arrêtera pas là", True, 'site_officiel', '2026-11-15'),
+    'edu1': (1, 'https://attalpresident.fr/programme/education', "moins d'élèves par classe notamment en primaire où nous devons viser moins de 20 élèves par classe", False, 'site_officiel', '2026-11-15'),
+    'log1': (-1, 'https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement', 'il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché', False, 'site_officiel', '2026-11-15'),
+    'agri2': (1, 'https://attalpresident.fr/programme/mesures/prix-planchers-agricoles', "pas d'interdiction sans solution, pas de surtransposition des normes européennes", True, 'site_officiel', '2026-11-15'),
+    'agri1': (-1, 'https://attalpresident.fr/programme/mesures/prix-planchers-agricoles', "pas d'interdiction sans solution", True, 'site_officiel', '2026-11-15'),
+    'trav3': (0.5, 'https://attalpresident.fr/programme/travail-salaires', "donner ensuite plus de liberté au dialogue social pour fixer l'organisation du travail", True, 'site_officiel', '2026-11-15'),
+    'trav2': (-1, 'https://attalpresident.fr/programme/travail-salaires', 'il faut que nous soyons plus nombreux à travailler', True, 'site_officiel', '2026-11-15'),
+    # Corrections de valeur
+    'agri3': (0.5, 'https://attalpresident.fr/programme/mesures/prix-planchers-agricoles', 'des prix planchers indexés sur les coûts réels de production pour le lait, la viande et les céréales', False, 'site_officiel', '2026-11-15'),
+    # « À confirmer » levé : source officielle trouvée
+    'eu6': (0.5, 'https://attalpresident.fr/programme/frontieres', 'poursuivre et amplifier ce réarmement', False, 'site_officiel', '2026-11-15'),
+    'soli3': (-1, 'https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes', "Une baisse de taxe générale profite d'abord aux plus aisés", False, 'site_officiel', '2026-11-15'),
+    'trav4': (1, 'https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards', 'Gabriel Attal veut la reprendre dès le début du mandat', False, 'site_officiel', '2026-11-15'),
+})

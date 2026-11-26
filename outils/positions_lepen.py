@@ -36,3 +36,38 @@ P = {
     "om5": (-1, LM, "Appelé à mettre fin à l'octroi de mer", True),
     "eco2": (-1, LM, "Remplacer l'impôt sur la fortune immobilière (IFI) par un « impôt sur la fortune financière »", True),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-lepen.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028', 'non, ni light ni hard ni rien du tout', True, 'presse', '2026-11-15'),
+    'eco13': (1, 'https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html', 'le développement de la commande publique avec une priorité nationale dans la commande publique', True, 'presse', '2026-11-15'),
+    'eco14': (-1, 'https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf', "aucune règle de la commande publique française ne permet de favoriser l'économie nationale", False, 'programme_pdf', '2026-11-15'),
+    'ecl11': (1, 'https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/', "la fin de l'interdiction de la vente de véhicules à moteur thermique neufs à partir de 2035", True, 'presse', '2026-11-15'),
+    'ecl12': (-1, 'https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667', "Ce calendrier ne sera jamais tenu, c'est une fausse promesse qui est faite", True, 'presse', '2026-11-15'),
+    'sec10': (-1, 'https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html', "L'idée que les dealers vont devenir, le jour où le cannabis va devenir légal, plâtrier ou boulanger est une aberration", True, 'presse', '2026-11-15'),
+    'sec11': (1, 'https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html', "C'est l'inverse qu'il faut lancer, un message de fermeté", True, 'presse', '2026-11-15'),
+    'eu10': (-1, 'https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cette-europe-que-veulent-marine-le-pen-et-jean-luc-melenchon-03-11-2026-UAUUVFBUDBFQPEMZOESVUYLZXA.php', "Longtemps partisane d'une sortie de l'Europe et de l'euro", True, 'presse', '2026-11-15'),
+    'eu11': (1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', 'Marine Le Pen veut que la France retrouve sa crédibilité dans la zone euro', False, 'site_officiel', '2026-11-15'),
+    'ins15': (-1, 'https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105', "L'extrême gauche réclame une VIe, mais les seuls à défendre la Ve, ce sont les députés du RN", True, 'presse', '2026-11-15'),
+    'ins16': (1, 'https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105', "Les institutions de la Ve République sont un travail d'orfèvre", True, 'presse', '2026-11-15'),
+    'eco1': (0.5, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', "remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière", False, 'site_officiel', '2026-11-15'),
+    'eco5': (1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', '20 milliards de baisse des impôts de production', False, 'site_officiel', '2026-11-15'),
+    'eco10': (-1, 'https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans', "par l'adoption d'une règle d'or qui interdit les dérives budgétaires", False, 'site_officiel', '2026-11-15'),
+    'imm1': (1, 'https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11', 'mesures que Marine Le Pen a annoncé soumettre aux Français par référendum', True, 'presse', '2026-11-15'),
+    'sec8': (-1, 'https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html', 'Marine Le Pen se dit « totalement contre » la légalisation du cannabis', True, 'presse', '2026-11-15'),
+    'sec9': (1, 'https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html', "C'est l'inverse qu'il faut lancer, un message de fermeté", True, 'presse', '2026-11-15'),
+    'eu1': (-1, 'https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne', "Ils voulaient l'Europe puissance ? Nous avons eu l'Europe impuissance.", False, 'site_officiel', '2026-11-15'),
+    'eu2': (1, 'https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne', 'Rendre le pouvoir aux nations.', False, 'site_officiel', '2026-11-15'),
+    'cult2': (1, 'https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105', "appelle à privatiser l'audiovisuel public", True, 'presse', '2026-11-15'),
+    'cult3': (-1, 'https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105', "appelle à privatiser l'audiovisuel public", True, 'presse', '2026-11-15'),
+    # « À confirmer » levé : source officielle trouvée
+    'ecl2': (1, 'https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne', 'le traité Euratom sera relancé pour que les pays européens puissent construire des réacteurs français', False, 'site_officiel', '2026-11-15'),
+    'eco2': (-1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', "remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière", False, 'site_officiel', '2026-11-15'),
+    'imm7': (1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', "Maîtriser l'immigration et instaurer la priorité nationale", False, 'site_officiel', '2026-11-15'),
+    'om4': (1, 'https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf', "La loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer est abrogée à compter du 1er janvier 2027", False, 'programme_pdf', '2026-11-15'),
+})

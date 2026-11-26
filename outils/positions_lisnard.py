@@ -55,3 +55,32 @@ P = {
     "eu2": (1, DESTIN, "Redéfinir les compétences […] et les compétences qui doivent rester de niveau national ou régional", False),
     "eu3": (-1, DESTIN, "L'Europe institutionnelle est une conquête et un outil nécessaire", True),
 }
+
+
+# --- Actualisation du 15/11/2026 -------------------------------------------------------------------------
+# Relevé d'Hermès : docs/hermes/rapports/2026-11-15_positions-lisnard.md (mode « complément »).
+# Citations vérifiées mot pour mot dans la source par Claude le 26/11/2026 ; date de la source : 2026-11-15.
+# Tuple : (valeur, URL, citation, à confirmer, type de source, date). Remplace l'entrée précédente s'il y en a une.
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101', "le vrai problème est le principe : en s'attaquant à la propriété, elle coûterait plus qu'elle ne rapporterait", True, 'presse', '2026-11-15'),
+    'eco12': (1, 'https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101', "On ne souffre pas d'un manque mais d'un excès d'impôts et d'un État inefficace", True, 'presse', '2026-11-15'),
+    'ins13': (-1, 'https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf', "Le Sénat retrouvera une mission essentielle que l'on a laissé glisser vers la Cour des comptes et les juridictions : évaluer les politiques publiques", True, 'programme_pdf', '2026-11-15'),
+    'ins14': (1, 'https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf', "Le Sénat retrouvera une mission essentielle que l'on a laissé glisser vers la Cour des comptes et les juridictions : évaluer les politiques publiques", False, 'programme_pdf', '2026-11-15'),
+    'ins15': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/', 'Pour un fonctionnement rénové des institutions de la Vème République', True, 'site_officiel', '2026-11-15'),
+    'ins16': (1, 'https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf', 'La Constitution doit pouvoir, à terme, être révisée directement par référendum', False, 'programme_pdf', '2026-11-15'),
+    'eco1': (-1, 'https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101', "L'ISF en a été la démonstration : chaque euro collecté détruisait davantage de richesse", True, 'presse', '2026-11-15'),
+    'eco7': (-1, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises', 'nous cesserons de subventionner les entreprises pour compenser les charges', True, 'site_officiel', '2026-11-15'),
+    'eco8': (-1, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises', 'nous cesserons de subventionner les entreprises pour compenser les charges', True, 'site_officiel', '2026-11-15'),
+    'ins1': (0.5, 'https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf', "Le référendum d'initiative populaire sera vraiment institué et rendu praticable, avec un seuil de signatures atteignable", True, 'programme_pdf', '2026-11-15'),
+    # « À confirmer » levé : source officielle trouvée
+    'agri1': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/agriculture/', "l'usage raisonné des phytosanitaires sur base scientifique", False, 'site_officiel', '2026-11-15'),
+    'eco9': (0.5, 'https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/', "la France doit désormais s'astreindre à une règle institutionnelle de limitation des déficits publics", False, 'site_officiel', '2026-11-15'),
+    'eco10': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/', "la France doit désormais s'astreindre à une règle institutionnelle de limitation des déficits publics", False, 'site_officiel', '2026-11-15'),
+    'edu4': (0.5, 'https://www.unenouvelleenergie.fr/notre-programme/sante/', "doubler le nombre d'étudiants en médecine d'ici 2030, supprimer Parcoursup, simplifier la LAS/PASS", False, 'site_officiel', '2026-11-15'),
+    'eu3': (-1, 'https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf', "Nous n'avons pas vocation à sortir de l'Europe", False, 'programme_pdf', '2026-11-15'),
+    'imm7': (0.5, 'https://www.unenouvelleenergie.fr/notre-programme/immigration/', 'Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans', False, 'site_officiel', '2026-11-15'),
+    'imm9': (0.5, 'https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/', 'Le retour des "déboutés" doit être réglé par de meilleures procédures et des accords avec les pays d\'origine', False, 'site_officiel', '2026-11-15'),
+    'retr4': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/', "la norme de l'âge légal de 65 ans est un impératif national urgent", False, 'site_officiel', '2026-11-15'),
+    'trav2': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/', 'les incitations à travailler davantage doivent stimuler la capacité de croissance française', False, 'site_officiel', '2026-11-15'),
+})

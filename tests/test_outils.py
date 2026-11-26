@@ -95,37 +95,50 @@ class TestCatalogue(unittest.TestCase):
 
 
 class TestPositions(unittest.TestCase):
+    def _source_ok(self, mid, src, reste, domaine):
+        """Entrée d'origine (4 éléments) : source sur le site du candidat. Entrée typée (actualisation) :
+        type de source connu, date AAAA-MM-JJ, URL en https."""
+        if not reste:
+            self.assertTrue(src.startswith(domaine), mid)
+            return
+        import valider
+        self.assertTrue(src.startswith("https://"), mid)
+        self.assertIn(reste[0], valider.TYPES_SOURCE, mid)
+        self.assertLessEqual(len(reste), 2, mid)
+        if len(reste) == 2:
+            self.assertRegex(reste[1], r"^\d{4}-\d{2}-\d{2}$", mid)
+
     def test_positions_melenchon_valides(self):
         import catalogue, positions_melenchon
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_melenchon.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_melenchon.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith("https://melenchon2027.fr/"), mid)
+            self._source_ok(mid, src, reste, "https://melenchon2027.fr/")
             self.assertTrue(cit, mid)
 
     def test_positions_lisnard_valides(self):
         import catalogue, positions_lisnard
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_lisnard.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_lisnard.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith("https://www.unenouvelleenergie.fr/"), mid)
+            self._source_ok(mid, src, reste, "https://www.unenouvelleenergie.fr/")
             self.assertTrue(cit, mid)
 
     def test_positions_retailleau_valides(self):
         import catalogue, positions_retailleau
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_retailleau.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_retailleau.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith("https://republicains.fr/"), mid)
+            self._source_ok(mid, src, reste, "https://republicains.fr/")
             self.assertTrue(cit, mid)
 
     def test_positions_glucksmann_valides(self):
         import catalogue, positions_glucksmann
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_glucksmann.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_glucksmann.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
             self.assertTrue(src.startswith(("https://glucks2027.fr/", "https://place-publique.eu/")), mid)
@@ -134,48 +147,48 @@ class TestPositions(unittest.TestCase):
     def test_positions_philippe_valides(self):
         import catalogue, positions_philippe
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_philippe.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_philippe.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith("https://www.edouardphilippe.fr/programme/"), mid)
+            self._source_ok(mid, src, reste, "https://www.edouardphilippe.fr/programme/")
             self.assertTrue(cit, mid)
 
     def test_positions_roussel_valides(self):
         import catalogue, positions_roussel
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_roussel.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_roussel.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith(("https://www.fabienroussel2027.fr", "https://assets.nationbuilder.com/pcf/")), mid)
+            self._source_ok(mid, src, reste, ("https://www.fabienroussel2027.fr", "https://assets.nationbuilder.com/pcf/"))
             self.assertTrue(cit, mid)
 
     def test_positions_attal_valides(self):
         import catalogue, positions_attal
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_attal.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_attal.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith("https://attalpresident.fr/programme"), mid)
+            self._source_ok(mid, src, reste, "https://attalpresident.fr/programme")
             self.assertTrue(cit, mid)
 
     def test_positions_lepen_valides(self):
         import catalogue, positions_lepen
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_lepen.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_lepen.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith(("https://rassemblementnational.fr/", "https://www.franceinfo.fr/", "https://www.lemonde.fr/")), mid)
+            self._source_ok(mid, src, reste, ("https://rassemblementnational.fr/", "https://www.franceinfo.fr/", "https://www.lemonde.fr/"))
             self.assertTrue(cit, mid)
-            if not src.startswith("https://rassemblementnational.fr/"):
+            if not reste and not src.startswith("https://rassemblementnational.fr/"):
                 self.assertTrue(conf, f"{mid} : source de presse → « à confirmer »")
 
     def test_positions_zemmour_valides(self):
         import catalogue, positions_zemmour
         ids = {m[0] for m in catalogue.M}
-        for mid, (v, src, cit, conf) in positions_zemmour.P.items():
+        for mid, (v, src, cit, conf, *reste) in positions_zemmour.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith("https://www.ericzemmour.fr/"), mid)
+            self._source_ok(mid, src, reste, "https://www.ericzemmour.fr/")
             self.assertTrue(cit, mid)
 
 

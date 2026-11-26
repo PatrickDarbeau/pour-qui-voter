@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_attal.py`. Sources consultées le 2026-11-12.*
 
-**27 positions renseignées sur 172 mesures** (10 soutient, 5 en partie, 12 s'oppose) ; les 145 autres valent « ne se prononce pas » (aucun passage trouvé). 13 position(s) marquée(s) « à confirmer » ⚠.
+**50 positions renseignées sur 172 mesures** (20 soutient, 8 en partie, 22 s'oppose) ; les 122 autres valent « ne se prononce pas » (aucun passage trouvé). 28 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,19 +18,19 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient** | « Ramener le déficit sous 3% avant 2032 » ([source](https://attalpresident.fr/programme)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « L'objectif est clair : zéro déficit en 10 ans maximum » ([source](https://attalpresident.fr/programme/dette-de-letat)) |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « scrutin public n° 3300 sur l'amendement n° 2359 de M. Vallaud […] Contre : 60 […] M. Gabriel Attal » ([source](https://www.assemblee-nationale.fr/dyn/17/scrutins/3300)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « le redressement passe par les économies, pas par les impôts » ([source](https://attalpresident.fr/programme/mesures/aucune-hausse-impots)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « augmenter la part européenne des achats de défense français dès le premier budget » ([source](https://attalpresident.fr/programme/mesures/preference-europeenne-defense)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** ⚠ | « L'effort de défense profite aux industries et aux emplois européens » ([source](https://attalpresident.fr/programme/mesures/preference-europeenne-defense)) |
 
 ## 👷 Travail et emploi
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Augmenter le SMIC de 10 % | **S'oppose** ⚠ | « Son programme économique tient en trois mots : débureaucratiser, désmicardiser, déverrouiller » ([source](https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi)) |
-| Réduire la durée légale du travail à 32 heures par semaine | · | — |
-| Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | · | — |
-| Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | **Soutient** ⚠ | « Je porte une réforme de l'assurance chômage qui incite au travail » ([source](https://attalpresident.fr/programme/travail-salaires)) |
+| Réduire la durée légale du travail à 32 heures par semaine | **S'oppose** ⚠ | « il faut que nous soyons plus nombreux à travailler » ([source](https://attalpresident.fr/programme/travail-salaires)) |
+| Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | **Soutient en partie** ⚠ | « donner ensuite plus de liberté au dialogue social pour fixer l'organisation du travail » ([source](https://attalpresident.fr/programme/travail-salaires)) |
+| Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | **Soutient** | « Gabriel Attal veut la reprendre dès le début du mandat » ([source](https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards)) |
 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | **S'oppose** | « Réformer l'assurance chômage et réaliser cinq milliards d'économies » ([source](https://attalpresident.fr/programme/travail-salaires)) |
 | Indexer automatiquement les salaires sur l'inflation | · | — |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | · | — |
@@ -49,7 +49,7 @@
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « La retraite par répartition ne peut plus reposer sur le seul rapport entre actifs et retraités » ([source](https://attalpresident.fr/programme/mesures/capitalisation-startups)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
-| Créer un régime de retraite universel par points | · | — |
+| Créer un régime de retraite universel par points | **Soutient** ⚠ | « Édouard Philippe propose de repousser l'âge de départ, je propose qu'on ait un système universel » ([source](https://www.capital.fr/votre-retraite/pas-d-age-de-depart-la-capitalisation-gabriel-attal-presente-son-programme-pour-les-retraites-1529629)) |
 
 ## 🩺 Santé
 
@@ -71,7 +71,7 @@
 |---|---|---|
 | Bloquer les prix des carburants en période de forte inflation | **S'oppose** ⚠ | « Des aides directes plutôt que des baisses de taxes [sur les carburants] » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | **Soutient** | « Une baisse de taxe générale profite d'abord aux plus aisés » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
-| Baisser la TVA sur l'énergie et les produits de première nécessité | **S'oppose** ⚠ | « Une baisse de taxe générale profite d'abord aux plus aisés et elle finit toujours par être payée plus tard » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
+| Baisser la TVA sur l'énergie et les produits de première nécessité | **S'oppose** | « Une baisse de taxe générale profite d'abord aux plus aisés » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
 | Conditionner le RSA à 15 heures d'activité par semaine | · | — |
 | Verser le RSA sans obligation d'activité | · | — |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
@@ -83,7 +83,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Limiter les classes à 24 élèves en primaire | · | — |
+| Limiter les classes à 24 élèves en primaire | **Soutient** | « moins d'élèves par classe notamment en primaire où nous devons viser moins de 20 élèves par classe » ([source](https://attalpresident.fr/programme/education)) |
 | Augmenter le salaire des enseignants de 15 % | **Soutient en partie** | « 200 à 500 euros nets de plus par mois pour les enseignants » ([source](https://attalpresident.fr/programme/education)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | · | — |
@@ -111,16 +111,16 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Sortir progressivement du nucléaire | · | — |
-| Construire de nouveaux réacteurs nucléaires | · | — |
+| Sortir progressivement du nucléaire | **S'oppose** ⚠ | « un réacteur construit par an » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
+| Construire de nouveaux réacteurs nucléaires | **Soutient** | « sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
 | Taxer le kérosène des vols | · | — |
 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | · | — |
 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | · | — |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
-| Instaurer un moratoire sur les nouvelles éoliennes | · | — |
-| Accélérer le développement de l'éolien et du solaire | · | — |
+| Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** ⚠ | « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
+| Accélérer le développement de l'éolien et du solaire | **Soutient** | « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
 
@@ -128,9 +128,9 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Interdire le glyphosate en France | · | — |
-| Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | · | — |
-| Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | **Soutient** | « Des prix planchers indexés sur les coûts de production » ([source](https://attalpresident.fr/programme)) |
+| Interdire le glyphosate en France | **S'oppose** ⚠ | « pas d'interdiction sans solution » ([source](https://attalpresident.fr/programme/mesures/prix-planchers-agricoles)) |
+| Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | **Soutient** ⚠ | « pas d'interdiction sans solution, pas de surtransposition des normes européennes » ([source](https://attalpresident.fr/programme/mesures/prix-planchers-agricoles)) |
+| Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | **Soutient en partie** | « des prix planchers indexés sur les coûts réels de production pour le lait, la viande et les céréales » ([source](https://attalpresident.fr/programme/mesures/prix-planchers-agricoles)) |
 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient** | « Refuser le traité Mercosur » ([source](https://attalpresident.fr/programme)) |
 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | **S'oppose** | « Refuser le traité Mercosur » ([source](https://attalpresident.fr/programme)) |
 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
@@ -142,7 +142,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Généraliser l'encadrement des loyers dans les zones tendues | · | — |
+| Généraliser l'encadrement des loyers dans les zones tendues | **S'oppose** | « il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché » ([source](https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement)) |
 | Supprimer l'encadrement des loyers | · | — |
 | Construire 150 000 logements sociaux par an | · | — |
 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
@@ -233,12 +233,12 @@
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** ⚠ | « Nous avons commencé notre réarmement avec des hausses historiques en matière de défense depuis 2017 » ([source](https://attalpresident.fr/programme/frontieres)) |
+| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** | « poursuivre et amplifier ce réarmement » ([source](https://attalpresident.fr/programme/frontieres)) |
 | Rétablir un service militaire obligatoire | · | — |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
-| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « Nous allons continuer sans relâche à soutenir l'Ukraine » ([source](https://attalpresident.fr/programme/frontieres)) |
+| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** ⚠ | « si l'Ukraine tombe, Poutine ne s'arrêtera pas là » ([source](https://attalpresident.fr/programme/frontieres)) |
+| Sortir de la zone euro et revenir à une monnaie nationale | **S'oppose** ⚠ | « La paix, la PAC, le marché unique, l'euro sont des réussites politiques, économiques et historiques incontestables » ([source](https://doc.parti.re/2026/Discours_Europe.pdf)) |
+| Rester dans la zone euro | **Soutient** ⚠ | « Avec l'Euro, la monnaie unique. Ce que je vous propose aujourd'hui, c'est de faire une économie unique » ([source](https://doc.parti.re/2026/Discours_Europe.pdf)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | · | — |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
 | Supprimer l'article 49.3 de la Constitution | · | — |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Supprimer le Sénat | **S'oppose** ⚠ | « ramener le nombre de députés à 350 » ([source](https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une)) |
+| Conserver le Sénat | **Soutient** ⚠ | « Notre Parlement est trop pléthorique pour bien fonctionner » ([source](https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une)) |
+| Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « le Président de la République doit rester notre clé de voûte » ([source](https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** ⚠ | « Cessons de croire au mythe de l'homme providentiel et acceptons de partager le pouvoir » ([source](https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php)) |

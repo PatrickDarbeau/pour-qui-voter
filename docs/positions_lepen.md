@@ -2,26 +2,26 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lepen.py`. Sources consultées le 2026-11-12.*
 
-**15 positions renseignées sur 172 mesures** (7 soutient, 1 en partie, 7 s'oppose) ; les 157 autres valent « ne se prononce pas » (aucun passage trouvé). 12 position(s) marquée(s) « à confirmer » ⚠.
+**36 positions renseignées sur 172 mesures** (17 soutient, 2 en partie, 17 s'oppose) ; les 136 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | · | — |
-| Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | **S'oppose** ⚠ | « Remplacer l'impôt sur la fortune immobilière (IFI) par un « impôt sur la fortune financière » » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
+| Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **Soutient en partie** | « remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
+| Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | **S'oppose** | « remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
-| Baisser les impôts de production des entreprises | · | — |
+| Baisser les impôts de production des entreprises | **Soutient** | « 20 milliards de baisse des impôts de production » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
-| Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
+| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** | « par l'adoption d'une règle d'or qui interdit les dérives budgétaires » ([source](https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans)) |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « non, ni light ni hard ni rien du tout » ([source](https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** ⚠ | « le développement de la commande publique avec une priorité nationale dans la commande publique » ([source](https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** | « aucune règle de la commande publique française ne permet de favoriser l'économie nationale » ([source](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf)) |
 
 ## 👷 Travail et emploi
 
@@ -98,8 +98,8 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Porter le budget de la culture à 1 % du budget de l'État | · | — |
-| Privatiser une partie de l'audiovisuel public | · | — |
-| Maintenir l'audiovisuel public entièrement public, avec un financement dédié | · | — |
+| Privatiser une partie de l'audiovisuel public | **Soutient** ⚠ | « appelle à privatiser l'audiovisuel public » ([source](https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105)) |
+| Maintenir l'audiovisuel public entièrement public, avec un financement dédié | **S'oppose** ⚠ | « appelle à privatiser l'audiovisuel public » ([source](https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105)) |
 | Limiter à un seul grand média (télévision, radio ou presse nationale) le nombre de médias détenus par une même personne | · | — |
 | Assouplir les règles anti-concentration pour renforcer les groupes de médias français | · | — |
 | Supprimer le pass Culture | · | — |
@@ -112,7 +112,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Sortir progressivement du nucléaire | **S'oppose** ⚠ | « Pour investir dans le nucléaire » ([source](https://rassemblementnational.fr/)) |
-| Construire de nouveaux réacteurs nucléaires | **Soutient** ⚠ | « Pour investir dans le nucléaire » ([source](https://rassemblementnational.fr/)) |
+| Construire de nouveaux réacteurs nucléaires | **Soutient** | « le traité Euratom sera relancé pour que les pays européens puissent construire des réacteurs français » ([source](https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne)) |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
 | Taxer le kérosène des vols | · | — |
 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **Soutient** ⚠ | « la fin de l'interdiction de la vente de véhicules à moteur thermique neufs à partir de 2035 » ([source](https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/)) |
+| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **S'oppose** ⚠ | « Ce calendrier ne sera jamais tenu, c'est une fausse promesse qui est faite » ([source](https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -159,7 +159,7 @@
 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | · | — |
 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | · | — |
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
-| Supprimer l'octroi de mer | **Soutient** ⚠ | « Appelé à mettre fin à l'octroi de mer » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
+| Supprimer l'octroi de mer | **Soutient** | « La loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer est abrogée à compter du 1er janvier 2027 » ([source](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf)) |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **S'oppose** ⚠ | « Appelé à mettre fin à l'octroi de mer » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | · | — |
 | Supprimer le droit du sol à Mayotte | · | — |
@@ -191,10 +191,10 @@
 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
-| Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
-| Durcir les sanctions contre la consommation de stupéfiants | · | — |
-| Dépénaliser l'usage personnel de toutes les drogues | · | — |
-| Maintenir l'usage de drogues comme un délit | · | — |
+| Légaliser le cannabis avec une production et une vente encadrées par l'État | **S'oppose** ⚠ | « Marine Le Pen se dit « totalement contre » la légalisation du cannabis » ([source](https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html)) |
+| Durcir les sanctions contre la consommation de stupéfiants | **Soutient** ⚠ | « C'est l'inverse qu'il faut lancer, un message de fermeté » ([source](https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html)) |
+| Dépénaliser l'usage personnel de toutes les drogues | **S'oppose** ⚠ | « L'idée que les dealers vont devenir, le jour où le cannabis va devenir légal, plâtrier ou boulanger est une aberration » ([source](https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html)) |
+| Maintenir l'usage de drogues comme un délit | **Soutient** ⚠ | « C'est l'inverse qu'il faut lancer, un message de fermeté » ([source](https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html)) |
 
 ## ⚖️ Justice
 
@@ -214,13 +214,13 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Organiser un référendum sur l'immigration | · | — |
+| Organiser un référendum sur l'immigration | **Soutient** ⚠ | « mesures que Marine Le Pen a annoncé soumettre aux Français par référendum » ([source](https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11)) |
 | Supprimer le droit du sol sur l'ensemble du territoire | · | — |
 | Maintenir le droit du sol dans les conditions actuelles | · | — |
 | Régulariser les travailleurs sans papiers dans les métiers en tension | · | — |
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | · | — |
 | Durcir les conditions du regroupement familial | · | — |
-| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient** ⚠ | « « Reprise en main de [la] politique migratoire et l'instauration de la priorité nationale » » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
+| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient** | « Maîtriser l'immigration et instaurer la priorité nationale » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** ⚠ | « L'instauration de la priorité nationale » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | · | — |
 
@@ -228,8 +228,8 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Renforcer l'intégration européenne | · | — |
-| Rendre des compétences aux États membres de l'Union européenne | · | — |
+| Renforcer l'intégration européenne | **S'oppose** | « Ils voulaient l'Europe puissance ? Nous avons eu l'Europe impuissance. » ([source](https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne)) |
+| Rendre des compétences aux États membres de l'Union européenne | **Soutient** | « Rendre le pouvoir aux nations. » ([source](https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne)) |
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
@@ -237,8 +237,8 @@
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Sortir de la zone euro et revenir à une monnaie nationale | **S'oppose** ⚠ | « Longtemps partisane d'une sortie de l'Europe et de l'euro » ([source](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cette-europe-que-veulent-marine-le-pen-et-jean-luc-melenchon-03-11-2026-UAUUVFBUDBFQPEMZOESVUYLZXA.php)) |
+| Rester dans la zone euro | **Soutient** | « Marine Le Pen veut que la France retrouve sa crédibilité dans la zone euro » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -258,5 +258,5 @@
 | Supprimer l'article 49.3 de la Constitution | · | — |
 | Supprimer le Sénat | · | — |
 | Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « L'extrême gauche réclame une VIe, mais les seuls à défendre la Ve, ce sont les députés du RN » ([source](https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** ⚠ | « Les institutions de la Ve République sont un travail d'orfèvre » ([source](https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105)) |
