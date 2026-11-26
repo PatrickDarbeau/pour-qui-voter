@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 26/11/2026 à 18:56. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 26/11/2026 à 19:00. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -13,11 +13,11 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | 2026-11-21 | dupont_aignan | relevé | `1942c2dd9be6` | ✅ livré le 21/11 08:45 (44 Ko) | `2026-11-21_positions-dupont-aignan.md` | oui | — |
 | 2026-11-21 | philippot | relevé | `7d201d985c04` | ✅ livré le 21/11 09:07 (42 Ko) | `2026-11-21_positions-philippot.md` | oui | — |
 | 2026-11-21 | riner | relevé | `72004d6d059f` | ✅ livré le 21/11 09:24 (15 Ko) | `2026-11-21_positions-riner.md` | oui | — |
-| 2026-11-21 | ruffin | relevé | `212cfd45aafe` | ⚠️ terminé (error) le 21/11 09:45, **sans livrable** | `2026-11-21_positions-ruffin.md` | non | — |
-| 2026-11-21 | tondelier | relevé | `832f3f625a24` | 🕒 en file (1ʳᵉ) | `2026-11-21_positions-tondelier.md` | non | — |
-| 2026-11-21 | lepen | complément | `f5332741bb0e` | 🕒 en file (2ᵉ) | `2026-11-21_positions-lepen.md` | non | — |
-| 2026-11-21 | zemmour | complément | `ac2223d0a067` | 🕒 en file (3ᵉ) | `2026-11-21_positions-zemmour.md` | non | — |
-| 2026-11-21 | attal | complément | `76d6ba743ab3` | 🕒 en file (4ᵉ) | `2026-11-21_positions-attal.md` | non | — |
+| 2026-11-21 | ruffin | relevé | `289cadc28738` | 🕒 en file (1ʳᵉ) | `2026-11-21_positions-ruffin.md` | non | — |
+| 2026-11-21 | tondelier | relevé | `832f3f625a24` | 🕒 en file (2ᵉ) | `2026-11-21_positions-tondelier.md` | non | — |
+| 2026-11-21 | lepen | complément | `f5332741bb0e` | 🕒 en file (3ᵉ) | `2026-11-21_positions-lepen.md` | non | — |
+| 2026-11-21 | zemmour | complément | `ac2223d0a067` | 🕒 en file (4ᵉ) | `2026-11-21_positions-zemmour.md` | non | — |
+| 2026-11-21 | attal | complément | `76d6ba743ab3` | 🕒 en file (5ᵉ) | `2026-11-21_positions-attal.md` | non | — |
 | 2026-11-14 | arthaud | relevé | `50bc66beb2f7` | ✅ livré le 14/11 00:38 (24 Ko) | `2026-11-14_positions-arthaud.md` | oui | 14/11/2026 : 33 citations vérifiées à la source ; 31 positions saisies (Mercosur agri4/agri5 retirées : renvoi dos à dos, pas une position) — note n°5 |
 | 2026-11-14 | asselineau | relevé | `526df27b9342` | ✅ livré le 14/11 01:03 (18 Ko) | `2026-11-14_positions-asselineau.md` | oui | 14/11/2026 : 23 citations vérifiées ; 23 positions saisies — note n°5 |
 | 2026-11-14 | dupont_aignan | relevé | `ffea624618ca` | ✅ livré le 14/11 01:36 (35 Ko) | `2026-11-14_positions-dupont-aignan.md` | oui | 14/11/2026 : 85 positions saisies ; 4 écartées (eco10, san7 : citation introuvable ; retr1, retr4 : Le Monde payant, non vérifiable) — note n°5 |
@@ -32,7 +32,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | Échéance | Tâche | Libellé | Mise en file | Livrable(s) | Suite donnée |
 |---|---|---|---|---|---|
 | 2026-11-18 09:00 | `ea3775d1e075` | PQV-veille-2026-11-18 | 2026-11-18 09:00 | `2026-11-18_veille-lepen-riner.md` | — |
-| 2026-11-23 09:00 | `1bb4f9f59174` | PQV-veille-2026-11-23 | 2026-11-23 09:00 | 🕒 en file (5ᵉ) | — |
+| 2026-11-23 09:00 | `1bb4f9f59174` | PQV-veille-2026-11-23 | 2026-11-23 09:00 | 🕒 en file (6ᵉ) | — |
 | 2026-11-15 07:00 | `ab0d6ebc3c32` | PQV-actualisation-2026-11-15-lepen | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | — |
 | 2026-11-15 07:00 | `7efe6ab510c7` | PQV-actualisation-2026-11-15-zemmour | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | — |
 | 2026-11-15 07:00 | `db1afd1406fe` | PQV-actualisation-2026-11-15-attal | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | — |
