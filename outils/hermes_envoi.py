@@ -18,6 +18,11 @@ from pathlib import Path
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
+# Sous Windows, client OpenSSH du système : il utilise l'agent ssh-agent de Windows (clé protégée par une phrase
+# de passe), que le ssh de Git Bash ne voit pas (même réglage que outils/hermes_rapports.py).
+_OPENSSH = Path(r"C:\Windows\System32\OpenSSH")
+SSH = str(_OPENSSH / "ssh.exe") if (_OPENSSH / "ssh.exe").exists() else "ssh"
+SCP = str(_OPENSSH / "scp.exe") if (_OPENSSH / "scp.exe").exists() else "scp"
 RACINE = Path(__file__).resolve().parent.parent
 H = RACINE / "docs" / "hermes"
 DISTANT = "/home/patrick/workspace/Projets/pour-qui-voter"
@@ -56,9 +61,9 @@ def main():
     scripts = [H / "pqv_hebdo.sh", H / "pqv_echeances.sh"]
     try:
         for liste, cible in ((vers_dossier, DISTANT + "/"), (scripts, ".hermes/scripts/")):
-            subprocess.run(["scp", "-q", "-o", "ConnectTimeout=10", *map(str, liste), "hermes:" + cible], check=True, timeout=120)
+            subprocess.run([SCP, "-q", "-o", "ConnectTimeout=10", *map(str, liste), "hermes:" + cible], check=True, timeout=120)
         # fins de ligne Unix et droits d'exécution sur la VM
-        subprocess.run(["ssh", "-o", "ConnectTimeout=10", "hermes",
+        subprocess.run([SSH, "-o", "ConnectTimeout=10", "hermes",
                         f"sed -i 's/\\r$//' {DISTANT}/candidats_*.txt ~/.hermes/scripts/pqv_*.sh && chmod +x ~/.hermes/scripts/pqv_*.sh "
                         "&& bash -n ~/.hermes/scripts/pqv_hebdo.sh && bash -n ~/.hermes/scripts/pqv_echeances.sh"], check=True, timeout=60)
     except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:

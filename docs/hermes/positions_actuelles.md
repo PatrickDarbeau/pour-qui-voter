@@ -1,6 +1,6 @@
 # Positions déjà saisies dans le comparateur
 
-*Généré par `python outils/hermes_envoi.py` le 14/11/2026 (données 2026.11.14-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
+*Généré par `python outils/hermes_envoi.py` le 26/11/2026 (données 2026.11.26-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
 ## arthaud — Nathalie Arthaud (29 positions sur 172 mesures)
 
@@ -64,36 +64,59 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | en partie |  | https://upr.fr/le-frexit |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://upr.fr/le-frexit |
 
-## attal — Gabriel Attal (27 positions sur 172 mesures)
+## attal — Gabriel Attal (50 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
-| agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | soutient |  | https://attalpresident.fr/programme |
+| agri1 | Interdire le glyphosate en France | s'oppose | oui | https://attalpresident.fr/programme/mesures/prix-planchers-agricoles |
+| agri2 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | soutient | oui | https://attalpresident.fr/programme/mesures/prix-planchers-agricoles |
+| agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | en partie |  | https://attalpresident.fr/programme/mesures/prix-planchers-agricoles |
 | agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | soutient |  | https://attalpresident.fr/programme |
 | agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | s'oppose |  | https://attalpresident.fr/programme |
+| ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
+| ecl10 | Accélérer le développement de l'éolien et du solaire | soutient |  | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
+| ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
+| ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | s'oppose | oui | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose |  | https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale |
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://attalpresident.fr/programme/dette-de-letat |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.assemblee-nationale.fr/dyn/17/scrutins/3300 |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://attalpresident.fr/programme/mesures/aucune-hausse-impots |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://attalpresident.fr/programme/mesures/preference-europeenne-defense |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | soutient | oui | https://attalpresident.fr/programme/mesures/preference-europeenne-defense |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale |
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | soutient |  | https://attalpresident.fr/programme |
+| edu1 | Limiter les classes à 24 élèves en primaire | soutient |  | https://attalpresident.fr/programme/education |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://attalpresident.fr/programme/education |
 | eu1 | Renforcer l'intégration européenne | soutient | oui | https://attalpresident.fr/programme/frontieres |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | s'oppose | oui | https://doc.parti.re/2026/Discours_Europe.pdf |
+| eu11 | Rester dans la zone euro | soutient | oui | https://doc.parti.re/2026/Discours_Europe.pdf |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | s'oppose | oui | https://attalpresident.fr/programme/frontieres |
-| eu6 | Porter le budget de la défense à 3 % du PIB | en partie | oui | https://attalpresident.fr/programme/frontieres |
+| eu6 | Porter le budget de la défense à 3 % du PIB | en partie |  | https://attalpresident.fr/programme/frontieres |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient |  | https://attalpresident.fr/programme/frontieres |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | s'oppose | oui | https://attalpresident.fr/programme/frontieres |
 | imm6 | Durcir les conditions du regroupement familial | soutient |  | https://attalpresident.fr/programme/mesures/durcir-regroupement-familial |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie | oui | https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle |
+| ins13 | Supprimer le Sénat | s'oppose | oui | https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une |
+| ins14 | Conserver le Sénat | soutient | oui | https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une |
+| ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php |
 | jus6 | Abaisser la majorité pénale à 16 ans | en partie | oui | https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs |
 | jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose | oui | https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs |
 | jus9 | Créer une peine de perpétuité réelle, sans possibilité de libération | en partie |  | https://attalpresident.fr/programme |
+| log1 | Généraliser l'encadrement des loyers dans les zones tendues | s'oppose |  | https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement |
 | num1 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | soutient |  | https://attalpresident.fr/programme/education |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose | oui | https://attalpresident.fr/programme/mesures/aucune-hausse-impots |
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://attalpresident.fr/programme |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://attalpresident.fr/programme/mesures/capitalisation-startups |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://attalpresident.fr/programme/mesures/capitalisation-startups |
+| retr9 | Créer un régime de retraite universel par points | soutient | oui | https://www.capital.fr/votre-retraite/pas-d-age-de-depart-la-capitalisation-gabriel-attal-presente-son-programme-pour-les-retraites-1529629 |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | s'oppose | oui | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
 | soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | soutient |  | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
-| soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | s'oppose | oui | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
+| soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | s'oppose |  | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
 | trav1 | Augmenter le SMIC de 10 % | s'oppose | oui | https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi |
-| trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient | oui | https://attalpresident.fr/programme/travail-salaires |
+| trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose | oui | https://attalpresident.fr/programme/travail-salaires |
+| trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://attalpresident.fr/programme/travail-salaires |
+| trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient |  | https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://attalpresident.fr/programme/travail-salaires |
 
 ## dupont_aignan — Nicolas Dupont-Aignan (85 positions sur 172 mesures)
@@ -186,7 +209,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 
-## glucksmann — Raphaël Glucksmann (50 positions sur 172 mesures)
+## glucksmann — Raphaël Glucksmann (60 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -195,7 +218,7 @@
 | agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| agri6 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| agri6 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | agri9 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | cult6 | Supprimer le pass Culture | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
@@ -203,21 +226,31 @@
 | cult9 | Créer un régime de protection sociale propre aux artistes-auteurs | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | soutient |  | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
+| ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | ecl4 | Taxer le kérosène des vols | soutient |  | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
-| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie | oui | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | en partie | oui | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose |  | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
 | eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| edu1 | Limiter les classes à 24 élèves en primaire | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | eu1 | Renforcer l'intégration européenne | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| eu2 | Rendre des compétences aux États membres de l'Union européenne | s'oppose | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| eu7 | Rétablir un service militaire obligatoire | s'oppose | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | s'oppose | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| eu11 | Rester dans la zone euro | soutient | oui | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
+| eu2 | Rendre des compétences aux États membres de l'Union européenne | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| eu7 | Rétablir un service militaire obligatoire | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| ins10 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| ins10 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | ins12 | Supprimer l'article 49.3 de la Constitution | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| ins15 | Changer de Constitution pour fonder une VIe République | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | s'oppose | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | ins2 | Introduire une dose de proportionnelle aux élections législatives | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | jus2 | Développer les peines alternatives à la prison | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | log1 | Généraliser l'encadrement des loyers dans les zones tendues | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
@@ -225,33 +258,50 @@
 | log3 | Construire 150 000 logements sociaux par an | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | num1 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | num6 | Augmenter la taxe sur les grandes entreprises du numérique | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| num7 | Privilégier les logiciels libres dans les administrations | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| om1 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| om4 | Supprimer l'octroi de mer | s'oppose | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| num7 | Privilégier les logiciels libres dans les administrations | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| om1 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| om4 | Supprimer l'octroi de mer | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | om5 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | soutient | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| san9 | Supprimer les franchises médicales restant à la charge des patients | soutient | oui | https://place-publique.eu/posts/5alHI42mxxIp7GNFA9ImFX/franchises-medicales-s-lecornu-envoie-la-facture-du-deficit-aux-malades |
+| san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://place-publique.eu/posts/5alHI42mxxIp7GNFA9ImFX/franchises-medicales-s-lecornu-envoie-la-facture-du-deficit-aux-malades |
 | sec7 | Recréer une police de proximité | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
-| sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
+| soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | soutient |  | https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf |
 | trav1 | Augmenter le SMIC de 10 % | en partie | oui | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | soutient |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 
-## lepen — Marine Le Pen (15 positions sur 172 mesures)
+## lepen — Marine Le Pen (36 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
+| cult2 | Privatiser une partie de l'audiovisuel public | soutient | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
+| cult3 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | s'oppose | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://rassemblementnational.fr/ |
-| ecl2 | Construire de nouveaux réacteurs nucléaires | soutient | oui | https://rassemblementnational.fr/ |
-| eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
-| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | soutient | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
+| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | soutient | oui | https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/ |
+| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | s'oppose | oui | https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667 |
+| ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
+| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose |  | https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028 |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient | oui | https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose |  | https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf |
+| eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
+| eco5 | Baisser les impôts de production des entreprises | soutient |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
+| eu1 | Renforcer l'intégration européenne | s'oppose |  | https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | s'oppose | oui | https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cette-europe-que-veulent-marine-le-pen-et-jean-luc-melenchon-03-11-2026-UAUUVFBUDBFQPEMZOESVUYLZXA.php |
+| eu11 | Rester dans la zone euro | soutient |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
+| eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne |
+| imm1 | Organiser un référendum sur l'immigration | soutient | oui | https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11 |
+| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | soutient |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
 | imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://rassemblementnational.fr/ |
-| om4 | Supprimer l'octroi de mer | soutient | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
+| ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
+| om4 | Supprimer l'octroi de mer | soutient |  | https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf |
 | om5 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | soutient | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
@@ -259,36 +309,50 @@
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
+| sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
+| sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
+| sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
+| sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | soutient |  | https://rassemblementnational.fr/ |
 
-## lisnard — David Lisnard (45 positions sur 172 mesures)
+## lisnard — David Lisnard (55 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
-| agri1 | Interdire le glyphosate en France | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
+| agri1 | Interdire le glyphosate en France | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | agri2 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | agri9 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/ |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/ |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/ |
-| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose | oui | https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101 |
+| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101 |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101 |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
-| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | en partie | oui | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
+| eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | s'oppose | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises |
+| eco8 | Simplifier les aides aux entreprises sans leur ajouter de conditions | s'oppose | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises |
+| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
 | edu2 | Augmenter le salaire des enseignants de 15 % | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/education/ |
-| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | en partie | oui | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
+| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | edu7 | Réduire le financement public des écoles privées sous contrat | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/education/ |
 | edu8 | Maintenir le financement public de l'enseignement privé sous contrat | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/education/ |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
-| eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
+| eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose |  | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
 | imm1 | Organiser un référendum sur l'immigration | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | imm2 | Supprimer le droit du sol sur l'ensemble du territoire | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | imm3 | Maintenir le droit du sol dans les conditions actuelles | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | imm6 | Durcir les conditions du regroupement familial | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
-| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie | oui | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
-| imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | en partie | oui | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
+| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
+| imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie | oui | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
+| ins13 | Supprimer le Sénat | s'oppose | oui | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
+| ins14 | Conserver le Sénat | soutient |  | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
+| ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient |  | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
 | jus1 | Instaurer des peines planchers | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/securite/ |
 | jus2 | Développer les peines alternatives à la prison | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | jus5 | Construire 20 000 places de prison supplémentaires | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
@@ -300,7 +364,7 @@
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
-| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | san2 | Réguler l'installation des médecins dans les zones déjà bien dotées | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
@@ -308,10 +372,10 @@
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | sec1 | Recruter 10 000 policiers et gendarmes | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
-| trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose | oui | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 
-## melenchon — Jean-Luc Mélenchon (111 positions sur 172 mesures)
+## melenchon — Jean-Luc Mélenchon (135 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -334,6 +398,8 @@
 | cult9 | Créer un régime de protection sociale propre aux artistes-auteurs | en partie |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3 |
 | ecl1 | Sortir progressivement du nucléaire | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
+| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | s'oppose | oui | https://melenchon2027.fr/programme/plans-investissement/automobile/ |
+| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | soutient | oui | https://melenchon2027.fr/programme/plans-investissement/automobile/ |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | s'oppose |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl4 | Taxer le kérosène des vols | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2 |
@@ -342,9 +408,15 @@
 | ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | en partie |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | s'oppose | oui | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | s'oppose |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5 |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | soutient |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | soutient |  | https://melenchon2027.fr/programme/decouvrir/ |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | soutient |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2 |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose | oui | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2 |
 | eco3 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | soutient |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
 | eco5 | Baisser les impôts de production des entreprises | s'oppose | oui | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
+| eco6 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | en partie |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
 | eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://melenchon2027.fr/programme/livre/introduction |
 | eco8 | Simplifier les aides aux entreprises sans leur ajouter de conditions | s'oppose |  | https://melenchon2027.fr/programme/livre/introduction |
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | s'oppose |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1 |
@@ -353,10 +425,19 @@
 | edu3 | Rendre l'uniforme obligatoire à l'école | s'oppose |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
 | edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | soutient |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
 | edu5 | Renforcer la sélection à l'entrée de l'université | s'oppose |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
-| edu6 | Rendre le service national universel obligatoire | s'oppose |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
+| edu6 | Rendre le service national universel obligatoire | en partie |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
 | edu7 | Réduire le financement public des écoles privées sous contrat | soutient |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
 | edu8 | Maintenir le financement public de l'enseignement privé sous contrat | s'oppose |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
 | edu9 | Rendre la cantine scolaire gratuite pour tous les élèves | soutient |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
+| eu1 | Renforcer l'intégration européenne | en partie |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1 |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | s'oppose |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1 |
+| eu11 | Rester dans la zone euro | soutient |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1 |
+| eu2 | Rendre des compétences aux États membres de l'Union européenne | en partie |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1 |
+| eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1 |
+| eu4 | Sortir du commandement intégré de l'OTAN | soutient | oui | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2 |
+| eu5 | Maintenir la pleine participation de la France à l'OTAN | s'oppose | oui | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2 |
+| eu7 | Rétablir un service militaire obligatoire | en partie | oui | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2 |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | en partie | oui | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2 |
 | imm2 | Supprimer le droit du sol sur l'ensemble du territoire | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4 |
 | imm3 | Maintenir le droit du sol dans les conditions actuelles | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4 |
 | imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | soutient |  | https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3 |
@@ -365,8 +446,13 @@
 | ins10 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
 | ins11 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
 | ins12 | Supprimer l'article 49.3 de la Constitution | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
+| ins13 | Supprimer le Sénat | soutient | oui | https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat |
+| ins14 | Conserver le Sénat | s'oppose | oui | https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat |
+| ins15 | Changer de Constitution pour fonder une VIe République | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
 | ins2 | Introduire une dose de proportionnelle aux élections législatives | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
 | ins3 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | en partie |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
+| ins4 | Compter le vote blanc à part, sans effet sur le résultat | s'oppose | oui | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1 |
 | ins5 | Permettre de révoquer le président de la République par référendum d'initiative citoyenne | soutient |  | https://melenchon2027.fr/programme/livre/introduction |
 | ins6 | Conserver la durée fixe du mandat présidentiel, sans révocation | s'oppose |  | https://melenchon2027.fr/programme/livre/introduction |
 | jus2 | Développer les peines alternatives à la prison | en partie |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
@@ -399,13 +485,15 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3 |
 | san1 | Recruter 20 000 soignants à l'hôpital public | soutient |  | https://melenchon2027.fr/programme/plans-thematiques/sante/ |
-| san2 | Réguler l'installation des médecins dans les zones déjà bien dotées | en partie | oui | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
+| san2 | Réguler l'installation des médecins dans les zones déjà bien dotées | soutient |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
 | san4 | Rembourser intégralement les soins dentaires et optiques | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san7 | Légaliser une aide active à mourir strictement encadrée | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2 |
 | san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2 |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
+| sec10 | Dépénaliser l'usage personnel de toutes les drogues | en partie | oui | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
+| sec11 | Maintenir l'usage de drogues comme un délit | s'oppose | oui | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
 | sec3 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
 | sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
@@ -427,7 +515,7 @@
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | s'oppose | oui | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | soutient |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
 
-## philippe — Édouard Philippe (46 positions sur 172 mesures)
+## philippe — Édouard Philippe (53 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -437,23 +525,28 @@
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://www.edouardphilippe.fr/programme/energie |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | en partie |  | https://www.edouardphilippe.fr/programme/energie |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://www.edouardphilippe.fr/programme/energie |
-| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose | oui | https://www.edouardphilippe.fr/programme/comptes-publics |
-| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://www.edouardphilippe.fr/programme/comptes-publics |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose |  | https://www.edouardphilippe.fr/programme/comptes-publics |
+| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose |  | https://www.edouardphilippe.fr/programme/comptes-publics |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose |  | https://www.edouardphilippe.fr/programme/comptes-publics |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient |  | https://www.edouardphilippe.fr/programme/comptes-publics |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | s'oppose |  | https://www.edouardphilippe.fr/programme/entreprises |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | soutient |  | https://www.edouardphilippe.fr/programme/entreprises |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://www.edouardphilippe.fr/programme/entreprises |
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | soutient |  | https://www.edouardphilippe.fr/programme/comptes-publics |
-| edu1 | Limiter les classes à 24 élèves en primaire | en partie | oui | https://www.edouardphilippe.fr/programme/ecole |
+| edu1 | Limiter les classes à 24 élèves en primaire | en partie |  | https://www.edouardphilippe.fr/programme/ecole |
 | edu2 | Augmenter le salaire des enseignants de 15 % | soutient |  | https://www.edouardphilippe.fr/programme/ecole |
-| eu7 | Rétablir un service militaire obligatoire | s'oppose | oui | https://www.edouardphilippe.fr/programme/defense |
+| eu7 | Rétablir un service militaire obligatoire | en partie |  | https://www.edouardphilippe.fr/programme/defense |
 | eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient |  | https://www.edouardphilippe.fr/programme/defense |
-| imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | s'oppose | oui | https://www.edouardphilippe.fr/programme/immigration |
-| imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient | oui | https://www.edouardphilippe.fr/programme/immigration |
+| imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | s'oppose |  | https://www.edouardphilippe.fr/programme/immigration |
+| imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient |  | https://www.edouardphilippe.fr/programme/immigration |
 | imm6 | Durcir les conditions du regroupement familial | soutient |  | https://www.edouardphilippe.fr/programme/immigration |
-| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie | oui | https://www.edouardphilippe.fr/programme/immigration |
+| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie |  | https://www.edouardphilippe.fr/programme/immigration |
 | imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | soutient |  | https://www.edouardphilippe.fr/programme/immigration |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.edouardphilippe.fr/programme/comptes-publics |
 | jus1 | Instaurer des peines planchers | soutient |  | https://www.edouardphilippe.fr/programme/justice |
-| jus5 | Construire 20 000 places de prison supplémentaires | en partie |  | https://www.edouardphilippe.fr/programme/justice |
-| jus6 | Abaisser la majorité pénale à 16 ans | en partie | oui | https://www.edouardphilippe.fr/programme/justice |
-| jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose | oui | https://www.edouardphilippe.fr/programme/justice |
+| jus5 | Construire 20 000 places de prison supplémentaires | soutient |  | https://www.edouardphilippe.fr/programme/justice |
+| jus6 | Abaisser la majorité pénale à 16 ans | en partie |  | https://www.edouardphilippe.fr/programme/justice |
+| jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | en partie | oui | https://www.edouardphilippe.fr/programme/justice |
 | num4 | Interdire la reconnaissance faciale dans l'espace public | s'oppose |  | https://www.edouardphilippe.fr/programme/securite |
 | num5 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | en partie |  | https://www.edouardphilippe.fr/programme/securite |
 | num8 | Interdire l'usage du téléphone portable au collège et au lycée | soutient |  | https://www.edouardphilippe.fr/programme/ecole |
@@ -469,6 +562,8 @@
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://www.edouardphilippe.fr/programme/retraites |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://www.edouardphilippe.fr/programme/retraites |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://www.edouardphilippe.fr/programme/retraites |
+| sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose |  | https://www.edouardphilippe.fr/programme/securite |
+| sec11 | Maintenir l'usage de drogues comme un délit | soutient |  | https://www.edouardphilippe.fr/programme/securite |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | s'oppose |  | https://www.edouardphilippe.fr/programme/securite |
 | sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient |  | https://www.edouardphilippe.fr/programme/securite |
 | soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://www.edouardphilippe.fr/programme/famille |
@@ -550,30 +645,39 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 
-## retailleau — Bruno Retailleau (44 positions sur 172 mesures)
+## retailleau — Bruno Retailleau (56 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
-| agri1 | Interdire le glyphosate en France | s'oppose | oui | https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf |
+| agri1 | Interdire le glyphosate en France | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf |
 | agri2 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | soutient |  | https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf |
-| agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | en partie | oui | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
+| agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | en partie |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | agri9 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://republicains.fr/nos-propositions/ |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf |
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | en partie |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
-| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | s'oppose | oui | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
-| edu5 | Renforcer la sélection à l'entrée de l'université | soutient | oui | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
+| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
+| edu5 | Renforcer la sélection à l'entrée de l'université | soutient |  | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
 | eu1 | Renforcer l'intégration européenne | s'oppose |  | https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/ |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
-| imm1 | Organiser un référendum sur l'immigration | en partie | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
-| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie | oui | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
+| imm1 | Organiser un référendum sur l'immigration | en partie |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| imm2 | Supprimer le droit du sol sur l'ensemble du territoire | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| imm3 | Maintenir le droit du sol dans les conditions actuelles | s'oppose | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | s'oppose | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
-| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| jus1 | Instaurer des peines planchers | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | jus6 | Abaisser la majorité pénale à 16 ans | en partie | oui | https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/ |
 | jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose | oui | https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/ |
 | log1 | Généraliser l'encadrement des loyers dans les zones tendues | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf |
@@ -581,7 +685,7 @@
 | log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | en partie |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf |
 | log5 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf |
 | num4 | Interdire la reconnaissance faciale dans l'espace public | s'oppose | oui | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
-| num5 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | en partie | oui | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
+| num5 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | en partie |  | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
 | num9 | Héberger les données publiques sensibles uniquement chez des prestataires européens | soutient |  | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | en partie | oui | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
@@ -591,7 +695,10 @@
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose |  | https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/ |
-| soli4 | Conditionner le RSA à 15 heures d'activité par semaine | en partie | oui | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
+| sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
+| sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
+| sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
+| soli4 | Conditionner le RSA à 15 heures d'activité par semaine | en partie |  | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
 | soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | soutient |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
@@ -608,20 +715,36 @@
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 
-## roussel — Fabien Roussel (27 positions sur 172 mesures)
+## roussel — Fabien Roussel (50 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
+| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
+| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
+| ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | ecl4 | Taxer le kérosène des vols | soutient |  | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
-| ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | en partie | oui | https://www.fabienroussel2027.fr/materiel |
-| eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient | oui | https://www.fabienroussel2027.fr |
+| ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | en partie |  | https://www.fabienroussel2027.fr/affiche_l_energie_est_notre_avenir_nationalisons_la |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | soutient |  | https://www.pcf.fr/arrachons_des_victoires_2025 |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | soutient |  | https://www.pcf.fr/arrachons_des_victoires_2025 |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose | oui | https://www.franceinfo.fr/economie/budget/taxe-zucman-bernard-arnault-est-un-extreme-financier-c-est-le-champion-de-l-optimisation-fiscale-denonce-fabien-roussel_7505566.html |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-au-salon-du-made-in-france-fabien-roussel-veut-booster-lemploi-et-lindustrie-par-la-commande-publique |
+| eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://www.pcf.fr/arrachons_des_victoires_2025 |
+| eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | edu1 | Limiter les classes à 24 élèves en primaire | soutient |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
-| edu2 | Augmenter le salaire des enseignants de 15 % | en partie | oui | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
+| edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
 | edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | soutient |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
 | edu5 | Renforcer la sélection à l'entrée de l'université | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
-| eu4 | Sortir du commandement intégré de l'OTAN | en partie | oui | https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf |
-| eu6 | Porter le budget de la défense à 3 % du PIB | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
+| eu1 | Renforcer l'intégration européenne | s'oppose | oui | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| eu11 | Rester dans la zone euro | soutient | oui | https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf |
+| eu2 | Rendre des compétences aux États membres de l'Union européenne | en partie | oui | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| eu4 | Sortir du commandement intégré de l'OTAN | soutient |  | https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf |
+| eu5 | Maintenir la pleine participation de la France à l'OTAN | s'oppose | oui | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| eu6 | Porter le budget de la défense à 3 % du PIB | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
 | eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | en partie | oui | https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf |
+| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| ins15 | Changer de Constitution pour fonder une VIe République | soutient |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | s'oppose |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| ins2 | Introduire une dose de proportionnelle aux élections législatives | soutient |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
 | log1 | Généraliser l'encadrement des loyers dans les zones tendues | soutient |  | https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf |
 | log2 | Supprimer l'encadrement des loyers | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf |
 | log3 | Construire 150 000 logements sociaux par an | soutient |  | https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf |
@@ -630,15 +753,22 @@
 | log6 | Faire revenir les autoroutes concédées dans le giron de l'État | soutient |  | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | log7 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | log9 | Rendre gratuits les transports en commun locaux | en partie |  | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
-| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | soutient | oui | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
-| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
-| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | soutient | oui | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
-| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
-| san4 | Rembourser intégralement les soins dentaires et optiques | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
-| soli1 | Bloquer les prix des carburants en période de forte inflation | soutient | oui | https://www.fabienroussel2027.fr/materiel |
+| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| retr9 | Créer un régime de retraite universel par points | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| san4 | Rembourser intégralement les soins dentaires et optiques | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://www.pcf.fr/arrachons_des_victoires_2025 |
+| sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | en partie |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
+| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense |
+| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | soutient | oui | https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense |
+| soli1 | Bloquer les prix des carburants en période de forte inflation | soutient |  | https://www.fabienroussel2027.fr/affiche_blocage_des_prix |
+| soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 
 ## ruffin — François Ruffin (56 positions sur 172 mesures)
 
@@ -837,11 +967,15 @@
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 
-## zemmour — Éric Zemmour (15 positions sur 172 mesures)
+## zemmour — Éric Zemmour (19 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
+| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | soutient |  | https://x.com/ZemmourEric/status/2110433104515281205 |
+| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | s'oppose | oui | https://x.com/ZemmourEric/status/2110433104515281205 |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose |  | https://www.ericzemmour.fr/priorites |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.ericzemmour.fr/priorites |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://www.ericzemmour.fr/priorites |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://www.ericzemmour.fr/priorites |
 | imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | s'oppose |  | https://www.ericzemmour.fr/priorites |
 | imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient | oui | https://www.ericzemmour.fr/priorites |
