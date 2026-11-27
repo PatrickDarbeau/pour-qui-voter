@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** ⚠ | « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
 | Accélérer le développement de l'éolien et du solaire | **Soutient** | « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
 ## 🚜 Agriculture et alimentation
 

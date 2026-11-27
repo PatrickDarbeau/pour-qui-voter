@@ -127,8 +127,8 @@ M = [
     ("ecl8", "ecol", "Maintenir l'ouverture à la concurrence des fournisseurs d'électricité", "Statu quo.", "ecl7", "contrepoint"),
     ("ecl9", "ecol", "Instaurer un moratoire sur les nouvelles éoliennes", "Arrêt des nouveaux projets.", "ecl10", "nouveau"),
     ("ecl10", "ecol", "Accélérer le développement de l'éolien et du solaire", "Objectifs et procédures accélérées.", "ecl9", "nouveau"),
-    ("ecl11", "ecol", "Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035", "Remise en cause de l'objectif fixé par l'Union européenne.", "ecl12", "nouveau"),
-    ("ecl12", "ecol", "Maintenir la fin de la vente des voitures thermiques neuves en 2035", "Objectif fixé par l'Union européenne en 2023.", "ecl11", "contrepoint"),
+    ("ecl11", "ecol", "Autoriser la vente de voitures thermiques neuves après 2035", "Abandon de l'objectif européen de voitures neuves à zéro émission en 2035, au-delà de l'assouplissement proposé par la Commission européenne en décembre 2025.", "ecl12", "nouveau"),
+    ("ecl12", "ecol", "Maintenir l'objectif de voitures neuves à zéro émission en 2035", "Objectif fixé par l'Union européenne en 2023 (fin de la vente des voitures thermiques neuves). La Commission européenne a proposé en décembre 2025 de le ramener à une baisse de 90 % des émissions.", "ecl11", "contrepoint"),
     # ---- Agriculture et alimentation
     ("agri1", "agri", "Interdire le glyphosate en France", "Sortie de l'herbicide.", "agri2", "nouveau"),
     ("agri2", "agri", "Aligner les règles françaises sur les pesticides sur celles de l'Union européenne", "Fin des interdictions plus strictes qu'en Europe.", "agri1", "nouveau"),

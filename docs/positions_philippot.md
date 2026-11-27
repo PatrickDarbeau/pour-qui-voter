@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** | « la concurrence artificiellement organisée n'a aucunement fait baisser les prix » ([source](https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **Soutient** | « un moratoire total et définitif sur cette méthode de production d'électricité » ([source](https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)) |
 | Accélérer le développement de l'éolien et du solaire | **S'oppose** | « En finir avec les éoliennes sur terre et en mer » ([source](https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)) |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
 ## 🚜 Agriculture et alimentation
 

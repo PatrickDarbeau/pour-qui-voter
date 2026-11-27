@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** ⚠ | « Créer un pôle public de l'énergie […] en renationalisant Engie » ([source](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** | « Déployer l'éolien en mer […] pour atteindre au moins 45 gigawatts » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5)) |
 | Accélérer le développement de l'éolien et du solaire | **Soutient** | « Organiser le 100 % d'énergies renouvelables » ([source](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)) |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **S'oppose** ⚠ | « c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 » ([source](https://melenchon2027.fr/programme/plans-investissement/automobile/)) |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **Soutient** ⚠ | « c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 » ([source](https://melenchon2027.fr/programme/plans-investissement/automobile/)) |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **S'oppose** ⚠ | « c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 » ([source](https://melenchon2027.fr/programme/plans-investissement/automobile/)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **Soutient** ⚠ | « c'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 » ([source](https://melenchon2027.fr/programme/plans-investissement/automobile/)) |
 
 ## 🚜 Agriculture et alimentation
 

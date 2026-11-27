@@ -1,6 +1,6 @@
 # Mesures retenues dans le comparateur
 
-*Liste générée par `python outils/questionnaire.py` le 14/11/2026 à partir des données version 2026.11.14-test : 172 mesures, 17 thèmes.*
+*Liste générée par `python outils/questionnaire.py` le 27/11/2026 à partir des données version 2026.11.27-test : 172 mesures, 17 thèmes.*
 
 Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pour chaque mesure, indiquer : **soutient / soutient en partie / ne se prononce pas / s'oppose**, avec un extrait du programme et sa source.
 
@@ -121,8 +121,8 @@ Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pou
 | ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | Statu quo. *(mesure opposée : ecl7)* |
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | Arrêt des nouveaux projets. *(mesure opposée : ecl10)* |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | Objectifs et procédures accélérées. *(mesure opposée : ecl9)* |
-| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | Remise en cause de l'objectif fixé par l'Union européenne. *(mesure opposée : ecl12)* |
-| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | Objectif fixé par l'Union européenne en 2023. *(mesure opposée : ecl11)* |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | Abandon de l'objectif européen de voitures neuves à zéro émission en 2035, au-delà de l'assouplissement proposé par la Commission européenne en décembre 2025. *(mesure opposée : ecl12)* |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | Objectif fixé par l'Union européenne en 2023 (fin de la vente des voitures thermiques neuves). La Commission européenne a proposé en décembre 2025 de le ramener à une baisse de 90 % des émissions. *(mesure opposée : ecl11)* |
 
 ## 🚜 Agriculture et alimentation (9 mesures)
 

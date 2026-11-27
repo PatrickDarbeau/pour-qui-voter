@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **Soutient** ⚠ | « la fin de l'interdiction de la vente de véhicules à moteur thermique neufs à partir de 2035 » ([source](https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/)) |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **S'oppose** ⚠ | « Ce calendrier ne sera jamais tenu, c'est une fausse promesse qui est faite » ([source](https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667)) |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient** ⚠ | « la fin de l'interdiction de la vente de véhicules à moteur thermique neufs à partir de 2035 » ([source](https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « Ce calendrier ne sera jamais tenu, c'est une fausse promesse qui est faite » ([source](https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667)) |
 
 ## 🚜 Agriculture et alimentation
 

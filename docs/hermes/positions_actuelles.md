@@ -1,6 +1,6 @@
 # Positions déjà saisies dans le comparateur
 
-*Généré par `python outils/hermes_envoi.py` le 26/11/2026 (données 2026.11.26-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
+*Généré par `python outils/hermes_envoi.py` le 27/11/2026 (données 2026.11.27-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
 ## arthaud — Nathalie Arthaud (29 positions sur 172 mesures)
 
@@ -281,8 +281,8 @@
 | cult2 | Privatiser une partie de l'audiovisuel public | soutient | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
 | cult3 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | s'oppose | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://rassemblementnational.fr/ |
-| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | soutient | oui | https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/ |
-| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | s'oppose | oui | https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667 |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | soutient | oui | https://www.federationrn56.fr/revue-de-presse-interdiction-des-vehicules-thermiques-neufs-en-2035-pas-si-sur/ |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://www.europe1.fr/societe/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-4205667 |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose |  | https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans |
@@ -398,8 +398,8 @@
 | cult9 | Créer un régime de protection sociale propre aux artistes-auteurs | en partie |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3 |
 | ecl1 | Sortir progressivement du nucléaire | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
-| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | s'oppose | oui | https://melenchon2027.fr/programme/plans-investissement/automobile/ |
-| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | soutient | oui | https://melenchon2027.fr/programme/plans-investissement/automobile/ |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | s'oppose | oui | https://melenchon2027.fr/programme/plans-investissement/automobile/ |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | soutient | oui | https://melenchon2027.fr/programme/plans-investissement/automobile/ |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | s'oppose |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3 |
 | ecl4 | Taxer le kérosène des vols | soutient |  | https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2 |
@@ -719,8 +719,8 @@
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
-| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
-| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | ecl4 | Taxer le kérosène des vols | soutient |  | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | en partie |  | https://www.fabienroussel2027.fr/affiche_l_energie_est_notre_avenir_nationalisons_la |
@@ -971,8 +971,8 @@
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
-| ecl11 | Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | soutient |  | https://x.com/ZemmourEric/status/2110433104515281205 |
-| ecl12 | Maintenir la fin de la vente des voitures thermiques neuves en 2035 | s'oppose | oui | https://x.com/ZemmourEric/status/2110433104515281205 |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | soutient |  | https://x.com/ZemmourEric/status/2110433104515281205 |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://x.com/ZemmourEric/status/2110433104515281205 |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose |  | https://www.ericzemmour.fr/priorites |
 | eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.ericzemmour.fr/priorites |
 | eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://www.ericzemmour.fr/priorites |

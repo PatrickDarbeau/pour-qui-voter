@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** ⚠ | « EDF ne peut que perdre et les sociétés concurrentes ne peuvent que gagner » ([source](https://upr.fr/essentiels/lincroyable-histoire-de-larenh-liee-au-demantelement-du-service-public-dedf)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
 ## 🚜 Agriculture et alimentation
 

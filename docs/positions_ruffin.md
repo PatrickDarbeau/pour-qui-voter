@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** ⚠ | « nous reviendrons progressivement à un modèle 100% public de production » ([source](https://nouspresident.fr/travaillisme-ecologique/)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** ⚠ | « nous poursuivrons le développement de l'énergie éolienne, car elle produit davantage en hiver » ([source](https://nouspresident.fr/travaillisme-ecologique/)) |
 | Accélérer le développement de l'éolien et du solaire | **Soutient en partie** | « nous poursuivrons le développement de l'énergie éolienne, car elle produit davantage en hiver » ([source](https://nouspresident.fr/travaillisme-ecologique/)) |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
 ## 🚜 Agriculture et alimentation
 

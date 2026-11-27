@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **Soutient en partie** ⚠ | « Le développement de l'électrique ne doit ni se faire à marche forcée ni mettre de côté la production de modèles thermiques » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **S'oppose** ⚠ | « la production de voitures thermiques peu polluantes doit être développée, à travers un score environnemental renforcé » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient en partie** ⚠ | « Le développement de l'électrique ne doit ni se faire à marche forcée ni mettre de côté la production de modèles thermiques » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « la production de voitures thermiques peu polluantes doit être développée, à travers un score environnemental renforcé » ([source](https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf)) |
 
 ## 🚜 Agriculture et alimentation
 

@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | **Soutient en partie** | « Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes et reporterons les projets déjà autorisés » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Accélérer le développement de l'éolien et du solaire | **S'oppose** | « Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | · | — |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
 ## 🚜 Agriculture et alimentation
 

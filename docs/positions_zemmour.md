@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Revenir sur la fin de la vente des voitures thermiques neuves prévue en 2035 | **Soutient** | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
-| Maintenir la fin de la vente des voitures thermiques neuves en 2035 | **S'oppose** ⚠ | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient** | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
 
 ## 🚜 Agriculture et alimentation
 
