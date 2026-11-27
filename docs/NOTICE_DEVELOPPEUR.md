@@ -247,7 +247,8 @@ python outils/maj.py publier --version AAAA.MM.JJ
 |27/11/2026|Arbitrage n°4 de la note n°8 : mesures ecl11/ecl12 (voitures thermiques) reformulées pour tenir compte de la proposition d'assouplissement européen de décembre 2025 ; 7 positions relues, valeurs inchangées ; catalogue, questionnaire et pack régénérés, envoyés à Hermès|`outils/catalogue.py`|
 |27/11/2026|Arbitrage n°5 de la note n°8 : les trois paires conservées (Lisnard eco7/eco8, Philippe jus6/jus7, Mélenchon eu1/eu2) sont validées par l'éditeur|`docs/enseignements/2026-11-26_recensement_8.md`|
 |27/11/2026|Arbitrage n°2 de la note n°8 : Glucksmann, le projet officiel « Acte I » prime sur le tract « dix propositions » connu par la seule presse (edu4, trav1 inchangées)|`docs/enseignements/2026-11-26_recensement_8.md`|
-|—|**Prochaine étape : lot 7** — dernier arbitrage de la note n°8 (§4 : point 1, Le Pen eco11/eco12) ; rapatriement, vérification et saisie de la veille du 18/11 (réforme des retraites de Le Pen) et des relevés du 21/11 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
+|27/11/2026|Arbitrage n°1 de la note n°8 : Le Pen −1 sur eco11 et eco12 (troisième option R4, « impôt sur la fortune financière ») ; eco12 saisie sur source officielle, paire déclarée au validateur ; 910 positions. Tous les arbitrages de la note n°8 sont rendus|`outils/positions_lepen.py`, `outils/valider.py`|
+|—|**Prochaine étape : lot 7** — rapatriement, vérification et saisie de la veille du 18/11 (réforme des retraites de Le Pen) et des relevés du 21/11 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
 
 \---
 

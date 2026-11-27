@@ -2832,6 +2832,16 @@
       "a_confirmer": true
     },
     {
+      "candidat": "lepen",
+      "mesure": "eco12",
+      "valeur": -1,
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-15",
+      "citation": "remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière",
+      "a_confirmer": false
+    },
+    {
       "candidat": "lisnard",
       "mesure": "eco5",
       "valeur": 1,

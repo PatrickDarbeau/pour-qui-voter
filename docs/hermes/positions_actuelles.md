@@ -274,7 +274,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 
-## lepen — Marine Le Pen (36 positions sur 172 mesures)
+## lepen — Marine Le Pen (37 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -287,6 +287,7 @@
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose |  | https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans |
 | eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028 |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
 | eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient | oui | https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html |
 | eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose |  | https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |

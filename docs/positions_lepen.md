@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lepen.py`. Sources consultées le 2026-11-12.*
 
-**36 positions renseignées sur 172 mesures** (17 soutient, 2 en partie, 17 s'oppose) ; les 136 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
+**37 positions renseignées sur 172 mesures** (17 soutient, 2 en partie, 18 s'oppose) ; les 135 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -19,7 +19,7 @@
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** | « par l'adoption d'une règle d'or qui interdit les dérives budgétaires » ([source](https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans)) |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « non, ni light ni hard ni rien du tout » ([source](https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028)) |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** | « remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** ⚠ | « le développement de la commande publique avec une priorité nationale dans la commande publique » ([source](https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** | « aucune règle de la commande publique française ne permet de favoriser l'économie nationale » ([source](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf)) |
 

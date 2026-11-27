@@ -16,7 +16,9 @@ TYPES_SOURCE = {"site_officiel", "programme_pdf", "reseau_social", "presse", "in
 # Paires où un candidat a la même valeur, examinées et conservées (docs/regles_saisie_positions.md, R4)
 PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "jus6"),
                     # Actualisation du 15/11/2026, examinées le 26/11/2026, validées par l'éditeur le 27/11/2026
-                    ("lisnard", "eco7"), ("philippe", "jus6"), ("melenchon", "eu1")}
+                    ("lisnard", "eco7"), ("philippe", "jus6"), ("melenchon", "eu1"),
+                    # Troisième option (R4), validée par l'éditeur le 27/11/2026
+                    ("lepen", "eco11")}
 
 
 def valider(pack):

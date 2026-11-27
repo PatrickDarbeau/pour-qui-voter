@@ -71,3 +71,10 @@ P.update({
     'imm7': (1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', "Maîtriser l'immigration et instaurer la priorité nationale", False, 'site_officiel', '2026-11-15'),
     'om4': (1, 'https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf', "La loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer est abrogée à compter du 1er janvier 2027", False, 'programme_pdf', '2026-11-15'),
 })
+
+# --- Arbitrage du 27/11/2026 (note n°8, §4, point 1) : troisième option (R4) ---
+# L'« impôt sur la fortune financière » remplaçant l'IFI n'est ni la taxe Zucman (eco11) ni l'absence
+# d'impôt spécifique sur les hauts patrimoines (eco12) : -1 sur les deux, validé par l'éditeur.
+P.update({
+    'eco12': (-1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', "remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière", False, 'site_officiel', '2026-11-15'),
+})
