@@ -65,7 +65,7 @@
 
 ## 4. Points à arbitrer par l'éditeur
 
-1. **Arthaud, règle R3** : confirmer que le double rejet « ni libre-échange ni protectionnisme », « ni intégration européenne ni retour aux nations » ne donne pas de position (5 mesures).
+1. **Arthaud, règle R3** : confirmer que le double rejet « ni libre-échange ni protectionnisme », « ni intégration européenne ni retour aux nations » ne donne pas de position (5 mesures). **Arbitré le 27/11/2026 : R3 confirmée**, aucune position saisie sur eco14, agri4, agri5, eu1 et eu2.
 2. **Asselineau, entretiens publiés sur upr.fr** : type `interview` et « à confirmer » (R5) retenus pour les résumés d'entretiens rédigés par le parti. Faut-il les traiter comme le site officiel ?
 3. **Dupont-Aignan ins15/ins16** : « l'esprit de la Ve République a été trahi » suffit-il à classer le candidat pour la Ve République révisée (1) et contre une VIe (−1), « à confirmer » ?
 

@@ -69,6 +69,7 @@ Les règles ont été appliquées aux 16 candidats :
 |---|---|---|---|---|---|
 | R3 | Arthaud | agri4, agri5 (Mercosur) | −1 / −1 | *(rien)* | retiré le 14/11 : libre-échange et protectionnisme renvoyés dos à dos |
 | R3 | Arthaud | eu1, eu2 (intégration européenne / compétences rendues aux États) | −1 / −1 | *(rien)* | rejette l'UE et le retour aux frontières nationales |
+| R3 | Arthaud | eco14 (préférence nationale dans les marchés publics) | −1 proposé | *(rien)* | relevé du 21/11 ; R3 confirmée par l'éditeur le 27/11/2026 (avec agri4, agri5, eu1, eu2) |
 | R2 | Ruffin | trav1 (SMIC +10 %) | 1 | 0.5 | « SMIC à 1 600 € », soit environ +98 € par mois, moins que +10 % |
 | R2 | Attal | edu2 (enseignants +15 %) | 1 | 0.5 | fourchette « 200 à 500 € » qui commence sous le seuil |
 | R2 | Lisnard | jus5 (20 000 places de prison) | 1 | 0.5 | « augmentation des places de prison », sans chiffre |
