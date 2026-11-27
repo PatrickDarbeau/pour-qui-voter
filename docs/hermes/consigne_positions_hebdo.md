@@ -1,6 +1,6 @@
 # Consigne Hermès — veille hebdomadaire des programmes et positions
 
-*Relance automatique chaque semaine (script `pqv_hebdo.sh`, crontab de la VM). Candidats traités : `candidats_hebdo.txt` (chaque semaine) et `candidats_rotation.txt` (un groupe par semaine, mode « complément »). Modifier ces fichiers uniquement à la demande de l'éditeur.*
+*Mise à jour le 27/11/2026 (notes d'enseignements n°8 et n°9 : R3/R4, retraits, vidéos, nature des sources). Relance automatique chaque semaine (script `pqv_hebdo.sh`, crontab de la VM). Candidats traités : `candidats_hebdo.txt` (chaque semaine) et `candidats_rotation.txt` (un groupe par semaine, mode « complément »). Modifier ces fichiers uniquement à la demande de l'éditeur.*
 
 Projet « Pour qui voter ? » : comparateur **neutre** des programmes de l'élection présidentielle française de 2027.
 Dossier de travail : `/home/patrick/workspace/Projets/pour-qui-voter/`.
@@ -28,18 +28,24 @@ La liste des mesures se trouve dans le fichier `mesures_par_theme.md` du dossier
    **Règles de saisie (identiques pour tous les candidats, adoptées le 14/11/2026) :**
    - **R1 Valeurs** : `1` = soutient ; `0.5` = soutient en partie (version atténuée, condition, étape, échéance plus lointaine) ; `-1` = s'oppose (ou défend la mesure contraire). **Ne rien écrire** si aucune source ne permet de conclure : l'absence vaut « ne se prononce pas ». Ne jamais deviner.
    - **R2 Mesures chiffrées** : même sens et chiffre égal ou plus ambitieux = `1` ; même sens mais chiffre moins ambitieux, fourchette commençant sous le seuil, ou aucun chiffre = `0.5` ; sens contraire = `-1`. Pour comparer un montant à un pourcentage, n'utiliser que des chiffres donnés par une source ; sinon `0.5`, signalée « déduite ».
-   - **R3 Renvoi dos à dos** : si le candidat rejette les deux options d'une paire de mesures opposées (« ni l'un ni l'autre »), ne rien écrire sur aucune des deux ; le signaler dans les points de vigilance.
-   - **R4 Paires opposées** (colonne « mesure opposée ») : jamais `1` sur les deux ; `-1` sur les deux seulement si le candidat défend une troisième option qui exclut les deux (l'expliquer) ; `0.5` sur les deux seulement pour une position intermédiaire explicite. Soutenir l'une n'implique de s'opposer à l'autre que si la source le permet.
-   - **R5 Déduite** : une position déduite d'un principe général, ou reprenant le passage d'une mesure voisine, doit être signalée « déduite » (colonne Déduite = oui). Une position tirée de la presse est signalée comme presse (colonne Nature).
-3. **Changements depuis le relevé précédent** : chercher dans le dossier de travail le fichier le plus récent `*_positions-<candidat>.md` (antérieur à la date du relevé). S'il existe, le lire d'abord et indiquer ce qui est nouveau (source, programme publié, position ajoutée ou modifiée) et ce qui n'est plus valable. Ne pas recopier les positions inchangées sans les avoir revérifiées sur la source.
-4. **Propositions hors catalogue** : lister les propositions importantes du candidat qui ne correspondent à aucune mesure (elles serviront à la révision du catalogue).
+   - **R3 Renvoi dos à dos** : si le candidat rejette les deux options d'une paire de mesures opposées (« ni l'un ni l'autre »), ne rien écrire sur aucune des deux ; le signaler dans les points de vigilance. C'est le cas **par défaut** de tout double rejet.
+   - **R4 Paires opposées** (colonne « mesure opposée ») : jamais `1` sur les deux ; soutenir l'une n'implique de s'opposer à l'autre que si la source le permet.
+     - `-1` sur les deux **seulement** si le candidat défend une **troisième option portant sur le même objet** que les deux mesures, et qui les exclut toutes deux. Exemple admis : Le Pen, « impôt sur la fortune financière » à la place de l'IFI → contre la taxe Zucman (eco11) et contre le maintien de l'IFI (eco12) : l'option défendue est elle aussi un impôt sur le patrimoine. Exemple refusé : Arthaud rejette libre-échange et protectionnisme, intégration européenne et retour aux nations, au nom de l'expropriation et de l'internationalisme : cette alternative ne porte pas sur l'objet des mesures, c'est un renvoi dos à dos (R3), sans position (arbitrage de l'éditeur du 27/11/2026). Pour chaque `-1`/`-1`, nommer la troisième option et citer le passage qui la défend.
+     - `0.5` sur les deux seulement pour une position intermédiaire **affirmée par le candidat** (par exemple excuse de minorité levée pour le seul narcotrafic). Une source qui énumère plusieurs voies sans en choisir une ne donne aucune position.
+   - **R5 Déduite** : une position déduite d'un principe général, ou reprenant le passage d'une mesure voisine (« miroir »), doit être signalée « déduite » (colonne Déduite = oui). Ne pas présenter comme « non déduite » une position dont la citation ne nomme pas la mesure. Une position tirée de la presse est signalée comme presse (colonne Nature).
+3. **Retraits** : ne proposer de retirer une position saisie que si sa citation a **vraiment disparu**. Avant de l'affirmer, chercher la citation dans **tout le texte de la page** (y compris sous les renvois, en bas d'article, dans les blocs repliés) et dans le PDF entier, puis indiquer dans la section 4 du livrable : l'URL consultée, la date, et ce qui la remplace (nouvelle formulation, page supprimée, redirection). Un retrait se vérifie comme un ajout : le 21/11, quatre retraits proposés pour Asselineau reposaient sur une lecture incomplète de `upr.fr/le-frexit`, où la liste figurait toujours.
+4. **Changements depuis le relevé précédent** : chercher dans le dossier de travail le fichier le plus récent `*_positions-<candidat>.md` (antérieur à la date du relevé). S'il existe, le lire d'abord et indiquer ce qui est nouveau (source, programme publié, position ajoutée ou modifiée) et ce qui n'est plus valable. Ne pas recopier les positions inchangées sans les avoir revérifiées sur la source.
+5. **Propositions hors catalogue** : lister les propositions importantes du candidat qui ne correspondent à aucune mesure (elles serviront à la révision du catalogue).
 
 ## Règles strictes
 
 - Sources, par ordre de priorité : (a) site de campagne 2027 du candidat ; (b) site officiel du parti ou du mouvement ; (c) à défaut, entretien, discours ou annonce du candidat rapporté par un média reconnu (franceinfo, Le Monde, Le Figaro, Libération, Les Échos, Le Parisien, Ouest-France, AFP, BFMTV, LCP, Public Sénat, France 24…), **signalé comme presse**.
 - **Jamais** d'agrégateurs ni de comparateurs (votons-2027, monvote2027, poligraph, politograph, objectif2027, france-vote, programme-candidat, elysee2027, candidatspresidentielles2027, presidentielle-france, elyseescope, candidator, republique2027…), ni Wikipédia comme source d'une position.
 - Écarter les programmes des élections précédentes (2017, 2022, européennes 2024, législatives 2024), **sauf** reprise explicite dans un document de la campagne 2027 ; dans ce cas, citer le document de 2027.
-- Citations **exactes**, entre guillemets, de **moins de 30 mots**, copiées du texte réellement consulté, avec l'URL de la page (ou du PDF et le numéro de page) et la date de publication.
+- Citations **exactes**, entre guillemets, de **moins de 30 mots**, copiées du texte réellement consulté, avec l'URL de la page (ou du PDF et le numéro de page) et la date de publication. Ne pas corriger ni reformuler la citation (orthographe, guillemets, synonymes) : la recopier telle qu'elle figure dans la source.
+- **Vidéos** : une position tirée d'une vidéo n'est retenue que si un **texte publié** reprend le passage (transcription officielle, compte rendu sur le site du candidat ou du parti, article de presse). Indiquer alors l'URL de ce texte, et en complément l'URL de la vidéo avec l'horodatage (mm:ss). Les sous-titres automatiques (YouTube…) ne sont pas une source. Sans texte publié, ne pas proposer la position : la signaler dans les points de vigilance.
+- **Articles réservés aux abonnés** (Le Monde, Les Échos…) : ne pas les utiliser si le passage cité n'est pas lisible sans abonnement ; chercher le même fait dans un autre média reconnu.
+- **Nature de la source** (colonne Nature) : `campagne`, `parti`, `réseau social` (message du **compte officiel** du candidat ou du parti sur X, Facebook…, avec l'URL du message), `entretien` (entretien ou discours rapporté, **y compris un résumé d'entretien publié sur le site du parti** : arbitrage du 27/11/2026) ou `presse`.
 - N'inventer rien : écrire « non trouvé » et lister les adresses essayées. Ton neutre, aucun jugement sur les propositions.
 - Ne rien modifier d'autre que le fichier livrable. Ne créer aucune tâche programmée (cron) : les relances sont gérées par Claude.
 
@@ -87,9 +93,9 @@ Nom du fichier : `<date du relevé>_positions-<candidat>.md`, par exemple `2026-
 
 
 1. **Résumé** de 5 lignes au plus : sources trouvées, existence d'un programme complet, nombre de positions relevées.
-2. **Sources** : `| URL | Nature (campagne / parti / presse) | Date | Contenu |`.
+2. **Sources** : `| URL | Nature (campagne / parti / réseau social / entretien / presse) | Date | Contenu |`.
 3. **Positions** : `| Réf. mesure | Intitulé (abrégé) | Valeur (1 / 0.5 / -1) | Citation exacte | URL (et page) | Date | Nature | Déduite (oui/non) |`, dans l'ordre des thèmes de `mesures_par_theme.md`.
-4. **Changements depuis le relevé précédent** (ou « premier relevé ») ; en mode « complément », séparer : positions nouvelles, sources officielles trouvées pour des positions « à confirmer », positions contredites ou modifiées.
+4. **Changements depuis le relevé précédent** (ou « premier relevé ») ; en mode « complément », séparer : positions nouvelles, sources officielles trouvées pour des positions « à confirmer », positions contredites ou modifiées, **retraits proposés** (avec la vérification décrite au point 3 du travail demandé).
 5. **Propositions hors catalogue** : `| Thème | Proposition | Citation exacte | URL |`.
 6. **Adresses essayées sans résultat et points de vigilance.**
 

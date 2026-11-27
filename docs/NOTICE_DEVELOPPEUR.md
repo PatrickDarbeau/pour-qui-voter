@@ -252,7 +252,8 @@ python outils/maj.py publier --version AAAA.MM.JJ
 |27/11/2026|Arbitrage n°1 de la note n°9 : Arthaud, R3 confirmée — le double rejet (libre-échange/protectionnisme, intégration européenne/retour aux nations) ne donne aucune position (eco14, agri4, agri5, eu1, eu2)|`docs/enseignements/2026-11-27_recensement_9.md`, `docs/regles_saisie_positions.md`|
 |27/11/2026|Arbitrage n°2 de la note n°9 : Asselineau, les résumés d'entretiens publiés sur upr.fr restent de type `interview`, « à confirmer » (R5 précisée)|`docs/enseignements/2026-11-27_recensement_9.md`, `docs/regles_saisie_positions.md`|
 |27/11/2026|Arbitrage n°3 de la note n°9 : Dupont-Aignan ins15 (−1) et ins16 (1) validées, « à confirmer » (déduites). Tous les arbitrages de la note n°9 sont rendus|`docs/enseignements/2026-11-27_recensement_9.md`|
-|—|**Prochaine étape : lot 7** — rapatriement, vérification et saisie des relevés en cours chez Hermès (Ruffin, Tondelier, Le Pen, Zemmour, Attal) et de la veille du 23/11 ; consigne à Hermès sur les retraits et R4 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
+|27/11/2026|Consigne hebdomadaire d'Hermès mise à jour (notes n°8 et n°9) : R3 par défaut pour tout double rejet, R4 « troisième option » limitée au même objet (exemples Le Pen / Arthaud), 0,5/0,5 seulement pour un intermédiaire affirmé, retraits vérifiés comme des ajouts, vidéos retenues seulement avec un texte publié, articles réservés aux abonnés exclus, citations non retouchées, natures de source `réseau social` et `entretien` ; envoyée sur la VM|`docs/hermes/consigne_positions_hebdo.md`|
+|—|**Prochaine étape : lot 7** — rapatriement, vérification et saisie des relevés en cours chez Hermès (Ruffin, Tondelier, Le Pen, Zemmour, Attal) et de la veille du 23/11 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
 
 \---
 
