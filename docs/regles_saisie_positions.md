@@ -45,7 +45,7 @@ Les mesures reliées par le champ « mesure opposée » se lisent ensemble.
 
 Une position est marquée **à confirmer** quand :
 
-- elle vient de la **presse** ou d'une interview, et non d'un document du candidat ou de son parti ;
+- elle vient de la **presse** ou d'une interview, et non d'un document du candidat ou de son parti ; un résumé d'entretien publié sur le site du parti reste de type `interview` (arbitrage du 27/11/2026) ;
 - elle est **déduite** d'un principe général, sans que la mesure soit citée ;
 - elle reprend le passage d'une **mesure voisine** (« miroir » d'une autre mesure de la paire) ;
 - un chiffre a dû être **converti** sans source (R2).
