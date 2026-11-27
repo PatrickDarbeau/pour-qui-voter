@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 26/11/2026 à 19:22. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 27/11/2026 à 22:01. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -8,12 +8,12 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 
 | Semaine du | Candidat | Mode | Tâche | Statut chez Hermès | Livrable | Rapatrié | Suite donnée |
 |---|---|---|---|---|---|---|---|
-| 2026-11-21 | arthaud | relevé | `1626c0521f1c` | ✅ livré le 21/11 07:26 (32 Ko) | `2026-11-21_positions-arthaud.md` | oui | — |
-| 2026-11-21 | asselineau | relevé | `3621c0735026` | ✅ livré le 21/11 08:05 (25 Ko) | `2026-11-21_positions-asselineau.md` | oui | — |
-| 2026-11-21 | dupont_aignan | relevé | `1942c2dd9be6` | ✅ livré le 21/11 08:45 (44 Ko) | `2026-11-21_positions-dupont-aignan.md` | oui | — |
-| 2026-11-21 | philippot | relevé | `7d201d985c04` | ✅ livré le 21/11 09:07 (42 Ko) | `2026-11-21_positions-philippot.md` | oui | — |
-| 2026-11-21 | riner | relevé | `72004d6d059f` | ✅ livré le 21/11 09:24 (15 Ko) | `2026-11-21_positions-riner.md` | oui | — |
-| 2026-11-21 | ruffin | relevé | `289cadc28738` | ⏳ en cours | `2026-11-21_positions-ruffin.md` | non | — |
+| 2026-11-21 | arthaud | relevé | `1626c0521f1c` | ✅ livré le 21/11 07:26 (32 Ko) | `2026-11-21_positions-arthaud.md` | oui | 27/11/2026 : 3 positions ajoutées (eco13, retr7, soli1) ; eco14, agri4, agri5, eu1, eu2 écartées (R3) ; source d'eco6 inchangée — note n°9 |
+| 2026-11-21 | asselineau | relevé | `3621c0735026` | ✅ livré le 21/11 08:05 (25 Ko) | `2026-11-21_positions-asselineau.md` | oui | 27/11/2026 : 8 positions ajoutées ; retraits de trav1, retr5, retr6, retr7 non retenus (liste toujours présente sur upr.fr/le-frexit) — note n°9 |
+| 2026-11-21 | dupont_aignan | relevé | `1942c2dd9be6` | ✅ livré le 21/11 08:45 (44 Ko) | `2026-11-21_positions-dupont-aignan.md` | oui | 27/11/2026 : 15 positions ajoutées ; eco10, retr1, retr4, san7, cult9, log3 écartées — note n°9 |
+| 2026-11-21 | philippot | relevé | `7d201d985c04` | ✅ livré le 21/11 09:07 (42 Ko) | `2026-11-21_positions-philippot.md` | oui | 27/11/2026 : 7 positions ajoutées (ins13/ins14 sur la Charte) ; eco13, eco14, num8 (vidéo) et ins15/ins16 (R4) écartées — note n°9 |
+| 2026-11-21 | riner | relevé | `72004d6d059f` | ✅ livré le 21/11 09:24 (15 Ko) | `2026-11-21_positions-riner.md` | oui | 27/11/2026 : eco5 écartée (aucune mesure) ; 4 positions inchangées — note n°9 |
+| 2026-11-21 | ruffin | relevé | `b72043ef7442` | 🕒 en file (6ᵉ) | `2026-11-21_positions-ruffin.md` | non | — |
 | 2026-11-21 | tondelier | relevé | `832f3f625a24` | 🕒 en file (1ʳᵉ) | `2026-11-21_positions-tondelier.md` | non | — |
 | 2026-11-21 | lepen | complément | `f5332741bb0e` | 🕒 en file (2ᵉ) | `2026-11-21_positions-lepen.md` | non | — |
 | 2026-11-21 | zemmour | complément | `ac2223d0a067` | 🕒 en file (3ᵉ) | `2026-11-21_positions-zemmour.md` | non | — |
@@ -31,7 +31,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 
 | Échéance | Tâche | Libellé | Mise en file | Livrable(s) | Suite donnée |
 |---|---|---|---|---|---|
-| 2026-11-18 09:00 | `ea3775d1e075` | PQV-veille-2026-11-18 | 2026-11-18 09:00 | `2026-11-18_veille-lepen-riner.md` | — |
+| 2026-11-18 09:00 | `ea3775d1e075` | PQV-veille-2026-11-18 | 2026-11-18 09:00 | `2026-11-18_veille-lepen-riner.md` | 27/11/2026 : retraites du RN : retr8 ajoutée (−1), citations de retr1/retr5/retr6 actualisées (presse, « à confirmer ») ; retr7 non trouvée ; Riner sans site ni programme — note n°9 |
 | 2026-11-23 09:00 | `1bb4f9f59174` | PQV-veille-2026-11-23 | 2026-11-23 09:00 | 🕒 en file (5ᵉ) | — |
 | 2026-11-15 07:00 | `ab0d6ebc3c32` | PQV-actualisation-2026-11-15-lepen | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | 26/11/2026 : synthèse lue ; arbitrages listés dans la note n°8 — note n°8 |
 | 2026-11-15 07:00 | `7efe6ab510c7` | PQV-actualisation-2026-11-15-zemmour | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | 26/11/2026 : synthèse lue ; arbitrages listés dans la note n°8 — note n°8 |
