@@ -39,6 +39,6 @@ P.update({
     # Positions nouvelles
     'eco11': (-1, 'https://www.ericzemmour.fr/priorites', "la fin des droits de succession et de l'impôt sur la fortune", True, 'site_officiel', '2026-11-15'),
     'eco12': (1, 'https://www.ericzemmour.fr/priorites', "la fin des droits de succession et de l'impôt sur la fortune", True, 'site_officiel', '2026-11-15'),
-    'ecl11': (1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", False, 'site_officiel', '2026-11-15'),
-    'ecl12': (-1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", True, 'site_officiel', '2026-11-15'),
+    'ecl11': (1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", False, 'reseau_social', '2026-11-15'),
+    'ecl12': (-1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", True, 'reseau_social', '2026-11-15'),
 })

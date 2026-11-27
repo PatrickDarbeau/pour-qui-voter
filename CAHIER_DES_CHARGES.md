@@ -153,7 +153,7 @@ candidat(id, nom, prenom, parti, photo, date_naissance, biographie, slogan,
          site_officiel, pages_programme[], programme_url, statut, couleur,
          derniere_collecte)
 position(candidat_id → candidat, mesure_id → mesure, valeur ∈ {-1,0,0.5,1},
-         source_url, source_type ∈ {site_officiel, programme_pdf, presse, interview, vote},
+         source_url, source_type ∈ {site_officiel, programme_pdf, reseau_social, presse, interview, vote},
          source_date, citation, a_confirmer, PK(candidat_id, mesure_id))
 admin(id, login, mot_de_passe_hash, role)
 journal(id, admin_id, table_nom, ligne_id, ancien, nouveau, date)

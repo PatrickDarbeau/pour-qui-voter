@@ -55,7 +55,7 @@ Une position « à confirmer » compte dans le score ; elle est signalée dans l
 ## R6. Citation et source
 
 - Citation **exacte**, de moins de 30 mots, copiée du texte consulté, avec l'URL (et la page d'un PDF) et la date. Elle est vérifiée mot pour mot dans la source avant saisie.
-- Sources, par ordre de priorité : site de campagne 2027, site du parti ou du mouvement, puis presse de référence (R5). Jamais d'agrégateur ni de comparateur, ni Wikipédia.
+- Sources, par ordre de priorité : site de campagne 2027, site du parti ou du mouvement, puis presse de référence (R5). Un message publié sur un **compte officiel du candidat** (X, Facebook…) est une source du candidat, de type `reseau_social` : il n'est pas « à confirmer » à ce seul titre, mais il est daté et revérifié avant chaque pack, car il peut être supprimé. Jamais d'agrégateur ni de comparateur, ni Wikipédia.
 - Pas de programme d'une élection précédente, sauf reprise explicite dans un document de 2027.
 - Une position sans citation vérifiable n'est **pas saisie**.
 

@@ -57,7 +57,7 @@
 
   // ---------- Description des champs ----------
   const STATUTS = ["pressenti", "declare", "investi", "qualifie", "retire", "fictif"];
-  const TYPES_SOURCE = ["site_officiel", "programme_pdf", "presse", "interview", "vote"];
+  const TYPES_SOURCE = ["site_officiel", "programme_pdf", "reseau_social", "presse", "interview", "vote"];
   const CHAMPS = {
     themes: [
       ["nom", "Nom", "texte", true], ["icone", "Icône (emoji)", "texte"],

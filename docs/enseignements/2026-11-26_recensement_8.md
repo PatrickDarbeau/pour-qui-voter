@@ -75,7 +75,7 @@ Hermès avait légèrement modifié certaines citations (« quasi-totalité » p
 
 1. **Le Pen eco11/eco12** : son « impôt sur la fortune financière » remplaçant l'IFI justifie-t-il −1 sur les deux mesures (R4, troisième option) ? Seule eco11 (−1, taxe Zucman) est saisie.
 2. **Glucksmann, tract « dix propositions »** : faut-il retenir la presse (SMIC à 1 700 € net, abrogation de Parcoursup) contre le projet officiel « Acte I » ? En attendant, les valeurs de l'Acte I sont conservées.
-3. **Zemmour, compte X officiel** (ecl11/ecl12) : saisi comme source officielle (`site_officiel`) ; faut-il un type de source à part pour les réseaux sociaux du candidat ?
+3. **Zemmour, compte X officiel** (ecl11/ecl12) : saisi comme source officielle (`site_officiel`) ; faut-il un type de source à part pour les réseaux sociaux du candidat ? **Arbitré le 27/11/2026 : oui**, type `reseau_social` créé (R6) ; les deux positions sont reclassées.
 4. **Catalogue, ecl11/ecl12** : la Commission européenne a assoupli l'échéance de 2035 le 16/12/2025 (part limitée de voitures thermiques maintenue). L'intitulé des deux mesures reste-t-il juste ?
 5. **Paires conservées** (déclarées dans `PAIRES_EXAMINEES`) : Lisnard eco7/eco8 (−1/−1, cesser de subventionner les entreprises), Philippe jus6/jus7 et Mélenchon eu1/eu2 (0,5/0,5, positions intermédiaires explicites).
 

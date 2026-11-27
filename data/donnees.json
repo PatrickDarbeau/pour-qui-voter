@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "2026.11.26-test",
-  "date": "2026-11-26",
+  "version": "2026.11.27-test",
+  "date": "2026-11-27",
   "origine": "officiel",
   "demo": false,
   "brouillon": true,
@@ -11438,7 +11438,7 @@
       "mesure": "ecl11",
       "valeur": 1,
       "source_url": "https://x.com/ZemmourEric/status/2110433104515281205",
-      "source_type": "site_officiel",
+      "source_type": "reseau_social",
       "source_date": "2026-11-15",
       "citation": "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035",
       "a_confirmer": false
@@ -11448,7 +11448,7 @@
       "mesure": "ecl12",
       "valeur": -1,
       "source_url": "https://x.com/ZemmourEric/status/2110433104515281205",
-      "source_type": "site_officiel",
+      "source_type": "reseau_social",
       "source_date": "2026-11-15",
       "citation": "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035",
       "a_confirmer": true
