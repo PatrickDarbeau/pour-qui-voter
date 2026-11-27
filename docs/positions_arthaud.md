@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_arthaud.py`. Sources consultées le 2026-11-14.*
 
-**29 positions renseignées sur 172 mesures** (9 soutient, 2 en partie, 18 s'oppose) ; les 143 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
+**32 positions renseignées sur 172 mesures** (11 soutient, 2 en partie, 19 s'oppose) ; les 140 autres valent « ne se prononce pas » (aucun passage trouvé). 24 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -20,7 +20,7 @@
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **S'oppose** ⚠ | « L'étiquette « made in France » est d'ailleurs une absurdité économique tout autant qu'un piège politique » ([source](https://www.lutte-ouvriere.org/journal/article/salon-made-in-france-foire-candidats-209976.html)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
 
 ## 👷 Travail et emploi
@@ -47,7 +47,7 @@
 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** ⚠ | « les travailleurs usés par les années sont forcés de continuer de plus en plus tard » ([source](https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf)) |
 | Introduire une part de capitalisation dans le financement des retraites | **S'oppose** ⚠ | « la suppression de la notion d'âge légal de départ et la mise en place d'un système par capitalisation. Voilà le vrai visage du « candidat du peuple » ([source](https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf)) |
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **Soutient** ⚠ | « C'est dans les caisses, bien remplies, des capitalistes qu'il faut puiser pour payer l'intégralité des retraites des travailleurs. » ([source](https://www.lutte-ouvriere.org/journal/article/retraites-toujours-mensonges-194912.html)) |
-| Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
+| Porter le minimum de pension au niveau du SMIC net pour une carrière complète | **Soutient** ⚠ | « il faut au moins 2 200 euros, y compris pour les retraités, les chômeurs et les personnes en invalidité » ([source](https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html)) |
 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
 | Créer un régime de retraite universel par points | · | — |
 
@@ -69,7 +69,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Bloquer les prix des carburants en période de forte inflation | · | — |
+| Bloquer les prix des carburants en période de forte inflation | **Soutient** ⚠ | « obliger Total à vendre son carburant à prix coûtant » ([source](https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html)) |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | **S'oppose** ⚠ | « Les politiciens qui proposent de baisser les taxes ou les cotisations sociales pour augmenter le salaire net nous tendent un piège. » ([source](https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html)) |
 | Conditionner le RSA à 15 heures d'activité par semaine | · | — |

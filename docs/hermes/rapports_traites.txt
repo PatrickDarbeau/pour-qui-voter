@@ -18,3 +18,9 @@
 2026-11-15_positions-roussel.md | 26/11/2026 | 23 positions ajoutées, eu4 et san4 corrigées (0,5 → 1), 9 « à confirmer » levés ; eu10 écartée (citation introuvable) ; edu1 conservée à 1 (18 à 19 élèves au primaire) — note n°8
 2026-11-15_positions-zemmour.md | 26/11/2026 | 4 positions ajoutées (eco11, eco12, ecl11, ecl12) ; san1 et imm1 écartées (vidéo, TV5Monde inaccessible) ; confirmations sans source nouvelle : « à confirmer » maintenus — note n°8
 2026-11-15_veille-actualisation.md | 26/11/2026 | synthèse lue ; arbitrages listés dans la note n°8 — note n°8
+2026-11-18_veille-lepen-riner.md | 27/11/2026 | retraites du RN : retr8 ajoutée (−1), citations de retr1/retr5/retr6 actualisées (presse, « à confirmer ») ; retr7 non trouvée ; Riner sans site ni programme — note n°9
+2026-11-21_positions-arthaud.md | 27/11/2026 | 3 positions ajoutées (eco13, retr7, soli1) ; eco14, agri4, agri5, eu1, eu2 écartées (R3) ; source d'eco6 inchangée — note n°9
+2026-11-21_positions-asselineau.md | 27/11/2026 | 8 positions ajoutées ; retraits de trav1, retr5, retr6, retr7 non retenus (liste toujours présente sur upr.fr/le-frexit) — note n°9
+2026-11-21_positions-dupont-aignan.md | 27/11/2026 | 15 positions ajoutées ; eco10, retr1, retr4, san7, cult9, log3 écartées — note n°9
+2026-11-21_positions-philippot.md | 27/11/2026 | 7 positions ajoutées (ins13/ins14 sur la Charte) ; eco13, eco14, num8 (vidéo) et ins15/ins16 (R4) écartées — note n°9
+2026-11-21_positions-riner.md | 27/11/2026 | eco5 écartée (aucune mesure) ; 4 positions inchangées — note n°9

@@ -78,3 +78,13 @@ P.update({
 P.update({
     'eco12': (-1, 'https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france', "remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière", False, 'site_officiel', '2026-11-15'),
 })
+
+# --- Veille du 18/11/2026 (réforme des retraites présentée le 17/11) ---
+P.update({
+    # Position nouvelle
+    'retr8': (-1, 'https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html', "Le RN a également dit qu'il supprimerait les critères de pénibilité", True, 'presse', '2026-11-17'),
+    # Citations mises à jour (présentation du 17/11/2026, valeurs inchangées)
+    'retr1': (1, 'https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen', 'Jordan Bardella a détaillé cinq paliers, de 60 à 62 ans, par tranches de six mois.', True, 'presse', '2026-11-17'),
+    'retr5': (1, 'https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html', "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel", True, 'presse', '2026-11-17'),
+    'retr6': (-1, 'https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html', "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel", True, 'presse', '2026-11-17'),
+})

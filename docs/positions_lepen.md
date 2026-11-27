@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lepen.py`. Sources consultées le 2026-11-12.*
 
-**37 positions renseignées sur 172 mesures** (17 soutient, 2 en partie, 18 s'oppose) ; les 135 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
+**38 positions renseignées sur 172 mesures** (17 soutient, 2 en partie, 19 s'oppose) ; les 134 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -41,14 +41,14 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient** ⚠ | « L'objectif sera « d'augmenter le taux d'activité » pour ramener l'âge de départ à 62 voire 60 ans » ([source](https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html)) |
+| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient** ⚠ | « Jordan Bardella a détaillé cinq paliers, de 60 à 62 ans, par tranches de six mois. » ([source](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | **S'oppose** ⚠ | « Ramener l'âge de départ à 62 voire 60 ans » ([source](https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html)) |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | **Soutient en partie** | « Pour la retraite à 60 ans pour ceux qui commencent à travailler tôt » ([source](https://rassemblementnational.fr/)) |
 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** ⚠ | « Ramener l'âge de départ à 62 voire 60 ans » ([source](https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html)) |
-| Introduire une part de capitalisation dans le financement des retraites | **Soutient** ⚠ | « Elle a également annoncé « la création d'un véritable pilier de capitalisation » » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
-| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** ⚠ | « « La création d'un véritable pilier de capitalisation » » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
+| Introduire une part de capitalisation dans le financement des retraites | **Soutient** ⚠ | « un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel » ([source](https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html)) |
+| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** ⚠ | « un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel » ([source](https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
-| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
+| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | **S'oppose** ⚠ | « Le RN a également dit qu'il supprimerait les critères de pénibilité » ([source](https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html)) |
 | Créer un régime de retraite universel par points | · | — |
 
 ## 🩺 Santé

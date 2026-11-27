@@ -114,3 +114,23 @@ P = {
     'trav7': (0.5, S17, "Nous favoriserons la cogestion en réduisant l'impôt sur les sociétés pour toute entreprise qui attribuera un pourcentage des sièges aux salariés", False, 'programme_pdf'),
     'trav8': (1, S17, 'Cette défiscalisation concernera les cotisations salariales (le net sera égal au brut).', False, 'programme_pdf'),
 }
+
+# --- Relevé du 21/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'eco11': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf', "Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI).", True, 'programme_pdf', '2026-11-21'),
+    'eco12': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf', "Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI).", True, 'programme_pdf', '2026-11-21'),
+    'eco13': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf', 'Adopter un "BUY French ACT" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics', False, 'programme_pdf', '2026-11-21'),
+    'eco14': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf', 'Adopter un "BUY French ACT" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics', True, 'programme_pdf', '2026-11-21'),
+    'soli4': (0.5, 'https://www.debout-la-france.fr/projet/sante/', "Conditionner l'accès aux aides sociales à la volonté d'insertion dans la société", False, 'site_officiel', '2026-11-21'),
+    'ecl11': (1, 'https://www.debout-la-france.fr/projet/transport-automobilistes/', "Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE.", False, 'site_officiel', '2026-11-21'),
+    'ecl12': (-1, 'https://www.debout-la-france.fr/projet/transport-automobilistes/', "Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE.", True, 'site_officiel', '2026-11-21'),
+    'log6': (1, 'https://www.debout-la-france.fr/projet/transport-automobilistes/', "Renationaliser les autoroutes (qui réalisent des bénéfices de l'ordre de 4 milliards d'euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité", False, 'site_officiel', '2026-11-21'),
+    'log7': (-1, 'https://www.debout-la-france.fr/projet/transport-automobilistes/', "Renationaliser les autoroutes (qui réalisent des bénéfices de l'ordre de 4 milliards d'euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité", True, 'site_officiel', '2026-11-21'),
+    'eu10': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf', 'reprendre le contrôle de notre dette et de conforter notre nouvelle monnaie', False, 'programme_pdf', '2026-11-21'),
+    'eu11': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf', 'reprendre le contrôle de notre dette et de conforter notre nouvelle monnaie', True, 'programme_pdf', '2026-11-21'),
+    'ins13': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf', 'Passer de 348 à 300 sénateurs.', True, 'programme_pdf', '2026-11-21'),
+    'ins14': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf', 'Passer de 348 à 300 sénateurs.', False, 'programme_pdf', '2026-11-21'),
+    'ins15': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf', "L'esprit de la Ve République a été trahi par les partis", True, 'programme_pdf', '2026-11-21'),
+    'ins16': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf', "L'esprit de la Ve République a été trahi par les partis", True, 'programme_pdf', '2026-11-21'),
+})

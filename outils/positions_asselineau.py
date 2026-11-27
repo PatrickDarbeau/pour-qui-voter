@@ -41,3 +41,16 @@ P = {
     'retr7': (0.5, S4, 'assurer un minimum vieillesse équivalant à 950 € par mois', False),
     'trav1': (0.5, S4, 'augmenter substantiellement le SMIC tout en abaissant les charges patronales pour les TPE et les PME', False),
 }
+
+# --- Relevé du 21/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'eco13': (0.5, 'https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue', 'Faire croire que la France pourrait attribuer des subventions aux seules industries françaises, ou leur réserver les marchés publics par « préférence nationale »', True, 'site_officiel', '2026-11-21'),
+    'eco14': (-1, 'https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue', 'Faire croire que la France pourrait attribuer des subventions aux seules industries françaises, ou leur réserver les marchés publics par « préférence nationale »', True, 'site_officiel', '2026-11-21'),
+    'om1': (0.5, 'https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres', "réduire le coût de la vie, en évoquant le dossier de l'octroi de mer, et rapprocher le niveau de vie des Français d'outre-mer de celui des habitants de l'Hexagone", True, 'interview', '2026-11-21'),
+    'om6': (0.5, 'https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres', "une part de cette somme suffirait à répondre à de vraies urgences, par exemple l'accès à l'eau en Guadeloupe", True, 'interview', '2026-11-21'),
+    'eu10': (1, 'https://upr.fr/', "Libérons-nous de l'UE, de l'€, de l'OTAN", False, 'site_officiel', '2026-11-21'),
+    'eu11': (-1, 'https://upr.fr/', 'Triple libération : EU, €, OTAN', False, 'site_officiel', '2026-11-21'),
+    'ins13': (-1, 'https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026', 'ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis', True, 'interview', '2026-11-21'),
+    'ins14': (0.5, 'https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026', 'ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis', True, 'interview', '2026-11-21'),
+})

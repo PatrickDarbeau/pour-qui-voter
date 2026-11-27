@@ -2654,6 +2654,36 @@
       "a_confirmer": false
     },
     {
+      "candidat": "arthaud",
+      "mesure": "eco13",
+      "valeur": -1,
+      "source_url": "https://www.lutte-ouvriere.org/journal/article/salon-made-in-france-foire-candidats-209976.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "L'étiquette « made in France » est d'ailleurs une absurdité économique tout autant qu'un piège politique",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "arthaud",
+      "mesure": "retr7",
+      "valeur": 1,
+      "source_url": "https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "il faut au moins 2 200 euros, y compris pour les retraités, les chômeurs et les personnes en invalidité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "arthaud",
+      "mesure": "soli1",
+      "valeur": 1,
+      "source_url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "obliger Total à vendre son carburant à prix coûtant",
+      "a_confirmer": true
+    },
+    {
       "candidat": "asselineau",
       "mesure": "agri3",
       "valeur": 0.5,
@@ -2882,6 +2912,86 @@
       "source_date": "2026-11-14",
       "citation": "augmenter substantiellement le SMIC tout en abaissant les charges patronales pour les TPE et les PME",
       "a_confirmer": false
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "eco13",
+      "valeur": 0.5,
+      "source_url": "https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Faire croire que la France pourrait attribuer des subventions aux seules industries françaises, ou leur réserver les marchés publics par « préférence nationale »",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "eco14",
+      "valeur": -1,
+      "source_url": "https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Faire croire que la France pourrait attribuer des subventions aux seules industries françaises, ou leur réserver les marchés publics par « préférence nationale »",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "om1",
+      "valeur": 0.5,
+      "source_url": "https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres",
+      "source_type": "interview",
+      "source_date": "2026-11-21",
+      "citation": "réduire le coût de la vie, en évoquant le dossier de l'octroi de mer, et rapprocher le niveau de vie des Français d'outre-mer de celui des habitants de l'Hexagone",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "om6",
+      "valeur": 0.5,
+      "source_url": "https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres",
+      "source_type": "interview",
+      "source_date": "2026-11-21",
+      "citation": "une part de cette somme suffirait à répondre à de vraies urgences, par exemple l'accès à l'eau en Guadeloupe",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "eu10",
+      "valeur": 1,
+      "source_url": "https://upr.fr/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Libérons-nous de l'UE, de l'€, de l'OTAN",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "eu11",
+      "valeur": -1,
+      "source_url": "https://upr.fr/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Triple libération : EU, €, OTAN",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "ins13",
+      "valeur": -1,
+      "source_url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026",
+      "source_type": "interview",
+      "source_date": "2026-11-21",
+      "citation": "ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "ins14",
+      "valeur": 0.5,
+      "source_url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026",
+      "source_type": "interview",
+      "source_date": "2026-11-21",
+      "citation": "ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis",
+      "a_confirmer": true
     },
     {
       "candidat": "attal",
@@ -4234,6 +4344,156 @@
       "a_confirmer": false
     },
     {
+      "candidat": "dupont_aignan",
+      "mesure": "eco11",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI).",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "eco12",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI).",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "eco13",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Adopter un \"BUY French ACT\" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "eco14",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Adopter un \"BUY French ACT\" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "soli4",
+      "valeur": 0.5,
+      "source_url": "https://www.debout-la-france.fr/projet/sante/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Conditionner l'accès aux aides sociales à la volonté d'insertion dans la société",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "ecl11",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "ecl12",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "log6",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Renationaliser les autoroutes (qui réalisent des bénéfices de l'ordre de 4 milliards d'euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "log7",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Renationaliser les autoroutes (qui réalisent des bénéfices de l'ordre de 4 milliards d'euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "eu10",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "reprendre le contrôle de notre dette et de conforter notre nouvelle monnaie",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "eu11",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "reprendre le contrôle de notre dette et de conforter notre nouvelle monnaie",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "ins13",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Passer de 348 à 300 sénateurs.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "ins14",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Passer de 348 à 300 sénateurs.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "ins15",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "L'esprit de la Ve République a été trahi par les partis",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "ins16",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "L'esprit de la Ve République a été trahi par les partis",
+      "a_confirmer": true
+    },
+    {
       "candidat": "glucksmann",
       "mesure": "eco1",
       "valeur": 0.5,
@@ -4887,10 +5147,10 @@
       "candidat": "lepen",
       "mesure": "retr1",
       "valeur": 1,
-      "source_url": "https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "L'objectif sera « d'augmenter le taux d'activité » pour ramener l'âge de départ à 62 voire 60 ans",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_type": "presse",
+      "source_date": "2026-11-17",
+      "citation": "Jordan Bardella a détaillé cinq paliers, de 60 à 62 ans, par tranches de six mois.",
       "a_confirmer": true
     },
     {
@@ -4917,20 +5177,20 @@
       "candidat": "lepen",
       "mesure": "retr5",
       "valeur": 1,
-      "source_url": "https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Elle a également annoncé « la création d'un véritable pilier de capitalisation »",
+      "source_url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html",
+      "source_type": "presse",
+      "source_date": "2026-11-17",
+      "citation": "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel",
       "a_confirmer": true
     },
     {
       "candidat": "lepen",
       "mesure": "retr6",
       "valeur": -1,
-      "source_url": "https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "« La création d'un véritable pilier de capitalisation »",
+      "source_url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html",
+      "source_type": "presse",
+      "source_date": "2026-11-17",
+      "citation": "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel",
       "a_confirmer": true
     },
     {
@@ -5202,6 +5462,16 @@
       "source_date": "2026-11-15",
       "citation": "remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière",
       "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "retr8",
+      "valeur": -1,
+      "source_url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html",
+      "source_type": "presse",
+      "source_date": "2026-11-17",
+      "citation": "Le RN a également dit qu'il supprimerait les critères de pénibilité",
+      "a_confirmer": true
     },
     {
       "candidat": "lisnard",
@@ -8302,6 +8572,76 @@
       "source_date": "2026-11-14",
       "citation": "visant à raboter les indemnités chômage, à fermer des lits à l'hôpital ou à arrêter le remboursement des médicaments pourront être supprimées",
       "a_confirmer": false
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "eco11",
+      "valeur": 0.5,
+      "source_url": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "ils allégeront l'impôt des classes moyennes et l'augmenteront pour les plus riches, notamment par le rétablissement de l'ISF",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "ecl11",
+      "valeur": 1,
+      "source_url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Préserver la voiture thermique au-delà de 2035",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "ecl12",
+      "valeur": -1,
+      "source_url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "Préserver la voiture thermique au-delà de 2035",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "eu10",
+      "valeur": 1,
+      "source_url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "le retour au Franc (sur la base d'1 nouveau franc = 1€)",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "eu11",
+      "valeur": -1,
+      "source_url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-21",
+      "citation": "le retour au Franc (sur la base d'1 nouveau franc = 1€)",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "ins13",
+      "valeur": 1,
+      "source_url": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "ins14",
+      "valeur": -1,
+      "source_url": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux",
+      "a_confirmer": true
     },
     {
       "candidat": "retailleau",

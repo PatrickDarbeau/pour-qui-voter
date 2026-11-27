@@ -83,3 +83,15 @@ P = {
     'trav4': (-1, S4, "visant à raboter les indemnités chômage, à fermer des lits à l'hôpital ou à arrêter le remboursement des médicaments pourront être supprimées", False, 'programme_pdf'),
     'trav5': (0.5, S4, "visant à raboter les indemnités chômage, à fermer des lits à l'hôpital ou à arrêter le remboursement des médicaments pourront être supprimées", False, 'programme_pdf'),
 }
+
+# --- Relevé du 21/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'eco11': (0.5, 'https://les-patriotes.fr/notre-charte-des-patriotes/', "ils allégeront l'impôt des classes moyennes et l'augmenteront pour les plus riches, notamment par le rétablissement de l'ISF", True, 'site_officiel', '2026-11-21'),
+    'ecl11': (1, 'https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf', 'Préserver la voiture thermique au-delà de 2035', False, 'programme_pdf', '2026-11-21'),
+    'ecl12': (-1, 'https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf', 'Préserver la voiture thermique au-delà de 2035', True, 'programme_pdf', '2026-11-21'),
+    'eu10': (1, 'https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf', "le retour au Franc (sur la base d'1 nouveau franc = 1€)", False, 'programme_pdf', '2026-11-21'),
+    'eu11': (-1, 'https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf', "le retour au Franc (sur la base d'1 nouveau franc = 1€)", True, 'programme_pdf', '2026-11-21'),
+    'ins13': (1, 'https://les-patriotes.fr/notre-charte-des-patriotes/', 'suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux', False, 'site_officiel', '2026-11-21'),
+    'ins14': (-1, 'https://les-patriotes.fr/notre-charte-des-patriotes/', 'suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux', True, 'site_officiel', '2026-11-21'),
+})

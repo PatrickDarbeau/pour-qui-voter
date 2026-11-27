@@ -2,11 +2,12 @@
 
 *Généré par `python outils/hermes_envoi.py` le 27/11/2026 (données 2026.11.27-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
-## arthaud — Nathalie Arthaud (29 positions sur 172 mesures)
+## arthaud — Nathalie Arthaud (32 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
 | ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-ecologie |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | s'oppose | oui | https://www.lutte-ouvriere.org/journal/article/salon-made-in-france-foire-candidats-209976.html |
 | eco5 | Baisser les impôts de production des entreprises | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | eco6 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | s'oppose | oui | https://www.lutte-ouvriere.org/journal/article/campagne-nathalie-arthaud-209794.html |
@@ -27,8 +28,10 @@
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | soutient | oui | https://www.lutte-ouvriere.org/journal/article/retraites-toujours-mensonges-194912.html |
+| retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | soutient | oui | https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html |
 | san1 | Recruter 20 000 soignants à l'hôpital public | soutient | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
+| soli1 | Bloquer les prix des carburants en période de forte inflation | soutient | oui | https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | s'oppose | oui | https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html |
 | trav1 | Augmenter le SMIC de 10 % | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
 | trav2 | Réduire la durée légale du travail à 32 heures par semaine | en partie |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
@@ -36,7 +39,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
 | trav6 | Indexer automatiquement les salaires sur l'inflation | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 
-## asselineau — François Asselineau (23 positions sur 172 mesures)
+## asselineau — François Asselineau (31 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -47,7 +50,11 @@
 | cult3 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | en partie | oui | https://upr.fr/le-frexit |
 | ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | soutient |  | https://upr.fr/essentiels/lincroyable-histoire-de-larenh-liee-au-demantelement-du-service-public-dedf |
 | ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | s'oppose | oui | https://upr.fr/essentiels/lincroyable-histoire-de-larenh-liee-au-demantelement-du-service-public-dedf |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose | oui | https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue |
 | eu1 | Renforcer l'intégration européenne | s'oppose |  | https://upr.fr/drp/reunion-publique-en-charente-retrouvons-notre-liberte-et-lindependance-de-la-france |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | soutient |  | https://upr.fr/ |
+| eu11 | Rester dans la zone euro | s'oppose |  | https://upr.fr/ |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | en partie | oui | https://upr.fr/faq |
 | eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose |  | https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale |
 | eu4 | Sortir du commandement intégré de l'OTAN | soutient |  | https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale |
@@ -56,9 +63,13 @@
 | eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | soutient |  | https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale |
 | imm1 | Organiser un référendum sur l'immigration | soutient |  | https://upr.fr/nos-fondamentaux |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale |
+| ins13 | Supprimer le Sénat | s'oppose | oui | https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026 |
+| ins14 | Conserver le Sénat | en partie | oui | https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026 |
 | ins4 | Compter le vote blanc à part, sans effet sur le résultat | en partie |  | https://upr.fr/le-frexit |
 | log6 | Faire revenir les autoroutes concédées dans le giron de l'État | soutient |  | https://upr.fr/le-frexit |
 | log7 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | s'oppose |  | https://upr.fr/le-frexit |
+| om1 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | en partie | oui | https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres |
+| om6 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | en partie | oui | https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | s'oppose | oui | https://upr.fr/le-frexit |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | soutient |  | https://upr.fr/le-frexit |
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | en partie |  | https://upr.fr/le-frexit |
@@ -119,7 +130,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient |  | https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://attalpresident.fr/programme/travail-salaires |
 
-## dupont_aignan — Nicolas Dupont-Aignan (85 positions sur 172 mesures)
+## dupont_aignan — Nicolas Dupont-Aignan (100 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -133,6 +144,8 @@
 | cult8 | Rendre gratuite l'entrée des musées nationaux | en partie |  | https://www.debout-la-france.fr/projet/culture-patrimoine/ |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://www.debout-la-france.fr/projet/environnement-energie/ |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | soutient |  | https://www.debout-la-france.fr/projet/transport-automobilistes/ |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://www.debout-la-france.fr/projet/transport-automobilistes/ |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | ecl5 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | ecl6 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
@@ -140,6 +153,10 @@
 | ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
@@ -150,6 +167,8 @@
 | edu6 | Rendre le service national universel obligatoire | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf |
 | edu8 | Maintenir le financement public de l'enseignement privé sous contrat | soutient | oui | https://www.debout-la-france.fr/projet/instruction-publique/ |
 | eu1 | Renforcer l'intégration européenne | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| eu11 | Rester dans la zone euro | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
 | eu3 | Organiser un référendum sur la sortie de l'Union européenne | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
 | eu4 | Sortir du commandement intégré de l'OTAN | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf |
@@ -168,6 +187,10 @@
 | imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
 | imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
+| ins13 | Supprimer le Sénat | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
+| ins14 | Conserver le Sénat | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
+| ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
 | ins3 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
 | ins4 | Compter le vote blanc à part, sans effet sur le résultat | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
 | ins5 | Permettre de révoquer le président de la République par référendum d'initiative citoyenne | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
@@ -179,6 +202,8 @@
 | jus8 | Doubler le budget de la justice sur le quinquennat | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Justice-2026_06-10_Livret.pdf |
 | jus9 | Créer une peine de perpétuité réelle, sans possibilité de libération | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Justice-2026_06-10_Livret.pdf |
 | log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
+| log6 | Faire revenir les autoroutes concédées dans le giron de l'État | soutient |  | https://www.debout-la-france.fr/projet/transport-automobilistes/ |
+| log7 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | s'oppose | oui | https://www.debout-la-france.fr/projet/transport-automobilistes/ |
 | log8 | Garantir un service public de base à moins de 30 minutes de chaque habitant | en partie |  | https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/ |
 | num4 | Interdire la reconnaissance faciale dans l'espace public | en partie | oui | https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/ |
 | num6 | Augmenter la taxe sur les grandes entreprises du numérique | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
@@ -205,6 +230,7 @@
 | sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| soli4 | Conditionner le RSA à 15 heures d'activité par semaine | en partie |  | https://www.debout-la-france.fr/projet/sante/ |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
@@ -274,7 +300,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 
-## lepen — Marine Le Pen (37 positions sur 172 mesures)
+## lepen — Marine Le Pen (38 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -304,12 +330,13 @@
 | ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
 | om4 | Supprimer l'octroi de mer | soutient |  | https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf |
 | om5 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
-| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | soutient | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
+| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | soutient | oui | https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
 | retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | en partie |  | https://rassemblementnational.fr/ |
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
-| retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
-| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
+| retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient | oui | https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html |
+| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose | oui | https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html |
+| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | s'oppose | oui | https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html |
 | sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
@@ -574,7 +601,7 @@
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://www.edouardphilippe.fr/programme/travail |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.edouardphilippe.fr/programme/travail |
 
-## philippot — Florian Philippot (67 positions sur 172 mesures)
+## philippot — Florian Philippot (74 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -584,6 +611,8 @@
 | agri7 | Interdire la création de nouveaux élevages industriels intensifs | soutient |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | ecl5 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | ecl6 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
@@ -592,10 +621,13 @@
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | en partie | oui | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | eco5 | Baisser les impôts de production des entreprises | en partie | oui | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | eu1 | Renforcer l'intégration européenne | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
+| eu11 | Rester dans la zone euro | s'oppose | oui | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | eu3 | Organiser un référendum sur la sortie de l'Union européenne | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | eu4 | Sortir du commandement intégré de l'OTAN | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
@@ -611,6 +643,8 @@
 | imm6 | Durcir les conditions du regroupement familial | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
+| ins13 | Supprimer le Sénat | soutient |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
+| ins14 | Conserver le Sénat | s'oppose | oui | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | ins2 | Introduire une dose de proportionnelle aux élections législatives | soutient |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | ins7 | Rendre inéligible à vie un élu condamné pour corruption ou enrichissement personnel | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | ins8 | Maintenir des peines d'inéligibilité limitées dans le temps, fixées par le juge | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |

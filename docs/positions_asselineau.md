@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_asselineau.py`. Sources consultées le 2026-11-14.*
 
-**23 positions renseignées sur 172 mesures** (8 soutient, 6 en partie, 9 s'oppose) ; les 149 autres valent « ne se prononce pas » (aucun passage trouvé). 5 position(s) marquée(s) « à confirmer » ⚠.
+**31 positions renseignées sur 172 mesures** (9 soutient, 10 en partie, 12 s'oppose) ; les 141 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -20,8 +20,8 @@
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « Faire croire que la France pourrait attribuer des subventions aux seules industries françaises, ou leur réserver les marchés publics par « préférence nationale » » ([source](https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** ⚠ | « Faire croire que la France pourrait attribuer des subventions aux seules industries françaises, ou leur réserver les marchés publics par « préférence nationale » » ([source](https://upr.fr/analyses/aide-memoire-notre-industrie-est-condamnee-dans-lue)) |
 
 ## 👷 Travail et emploi
 
@@ -156,12 +156,12 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | · | — |
+| Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | **Soutient en partie** ⚠ | « réduire le coût de la vie, en évoquant le dossier de l'octroi de mer, et rapprocher le niveau de vie des Français d'outre-mer de celui des habitants de l'Hexagone » ([source](https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres)) |
 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | · | — |
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
 | Supprimer l'octroi de mer | · | — |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | · | — |
-| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | · | — |
+| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient en partie** ⚠ | « une part de cette somme suffirait à répondre à de vraies urgences, par exemple l'accès à l'eau en Guadeloupe » ([source](https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres)) |
 | Supprimer le droit du sol à Mayotte | · | — |
 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | · | — |
 | Renforcer l'aide aux billets d'avion entre les outre-mer et l'Hexagone | · | — |
@@ -237,8 +237,8 @@
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **S'oppose** | « arrêt immédiat de tout versement d'aides financières et militaires à l'Ukraine dès sa prise de fonction » ([source](https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient** | « arrêt immédiat de tout versement d'aides financières et militaires à l'Ukraine dès sa prise de fonction » ([source](https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale)) |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Sortir de la zone euro et revenir à une monnaie nationale | **Soutient** | « Libérons-nous de l'UE, de l'€, de l'OTAN » ([source](https://upr.fr/)) |
+| Rester dans la zone euro | **S'oppose** | « Triple libération : EU, €, OTAN » ([source](https://upr.fr/)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | · | — |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
 | Supprimer l'article 49.3 de la Constitution | · | — |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
+| Supprimer le Sénat | **S'oppose** ⚠ | « ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis » ([source](https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026)) |
+| Conserver le Sénat | **Soutient en partie** ⚠ | « ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis » ([source](https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026)) |
 | Changer de Constitution pour fonder une VIe République | · | — |
 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |

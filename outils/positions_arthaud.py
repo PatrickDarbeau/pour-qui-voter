@@ -53,3 +53,11 @@ P = {
     'trav4': (-1, S3, 'Les grands patrons et le gouvernement fabriquent le chômage et en plus ils osent dénigrer les chômeurs pour réduire leurs droits.', True, 'programme_pdf'),
     'trav6': (1, S2, 'augmentation massive des salaires, des allocations et des pensions et leur indexation sur la hausse des prix', False, 'programme_pdf'),
 }
+
+# --- Relevé du 21/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'eco13': (-1, 'https://www.lutte-ouvriere.org/journal/article/salon-made-in-france-foire-candidats-209976.html', "L'étiquette « made in France » est d'ailleurs une absurdité économique tout autant qu'un piège politique", True, 'site_officiel', '2026-11-21'),
+    'retr7': (1, 'https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html', 'il faut au moins 2 200 euros, y compris pour les retraités, les chômeurs et les personnes en invalidité', True, 'site_officiel', '2026-11-21'),
+    'soli1': (1, 'https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html', 'obliger Total à vendre son carburant à prix coûtant', True, 'site_officiel', '2026-11-21'),
+})

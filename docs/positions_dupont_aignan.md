@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_dupont_aignan.py`. Sources consultées le 2026-11-14.*
 
-**85 positions renseignées sur 172 mesures** (41 soutient, 23 en partie, 21 s'oppose) ; les 87 autres valent « ne se prononce pas » (aucun passage trouvé). 6 position(s) marquée(s) « à confirmer » ⚠.
+**100 positions renseignées sur 172 mesures** (48 soutient, 24 en partie, 28 s'oppose) ; les 72 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,10 +18,10 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient en partie** ⚠ | « il est possible d'économiser 40 milliards par an au terme des 5 ans » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI). » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI). » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** | « Adopter un "BUY French ACT" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** ⚠ | « Adopter un "BUY French ACT" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 
 ## 👷 Travail et emploi
 
@@ -72,7 +72,7 @@
 | Bloquer les prix des carburants en période de forte inflation | **Soutient en partie** | « Baisser de 40 centimes le prix des carburants » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | **Soutient en partie** | « TVA à zéro sur une liste de 50 produits de première nécessité » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
-| Conditionner le RSA à 15 heures d'activité par semaine | · | — |
+| Conditionner le RSA à 15 heures d'activité par semaine | **Soutient en partie** | « Conditionner l'accès aux aides sociales à la volonté d'insertion dans la société » ([source](https://www.debout-la-france.fr/projet/sante/)) |
 | Verser le RSA sans obligation d'activité | · | — |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** | « Rétablissant le monopole de production et de distribution d'EDF. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **Soutient en partie** | « Supprimer les aides de l'État à l'installations des éoliennes et des panneaux solaires en annulant le décret sur la PPE3 » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Accélérer le développement de l'éolien et du solaire | **S'oppose** | « Supprimer les aides de l'État à l'installations des éoliennes et des panneaux solaires en annulant le décret sur la PPE3 » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
-| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
-| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient** | « Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE. » ([source](https://www.debout-la-france.fr/projet/transport-automobilistes/)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE. » ([source](https://www.debout-la-france.fr/projet/transport-automobilistes/)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -147,8 +147,8 @@
 | Construire 150 000 logements sociaux par an | · | — |
 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | **Soutient en partie** | « Adapter la loi Solidarité et renouvellement urbain (SRU) en incluant les logements en accession sociale dans le quota des logements sociaux. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)) |
 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
-| Faire revenir les autoroutes concédées dans le giron de l'État | · | — |
-| Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | · | — |
+| Faire revenir les autoroutes concédées dans le giron de l'État | **Soutient** | « Renationaliser les autoroutes (qui réalisent des bénéfices de l'ordre de 4 milliards d'euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité » ([source](https://www.debout-la-france.fr/projet/transport-automobilistes/)) |
+| Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | **S'oppose** ⚠ | « Renationaliser les autoroutes (qui réalisent des bénéfices de l'ordre de 4 milliards d'euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité » ([source](https://www.debout-la-france.fr/projet/transport-automobilistes/)) |
 | Garantir un service public de base à moins de 30 minutes de chaque habitant | **Soutient en partie** | « Faire en sorte que chaque français dispose d'un hôpital à moins de 45 minutes en voiture » ([source](https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/)) |
 | Rendre gratuits les transports en commun locaux | · | — |
 
@@ -237,8 +237,8 @@
 | Rétablir un service militaire obligatoire | **Soutient en partie** | « la possibilité leur sera ouverte de remplacer ce service civil de 3 mois par un service militaire d'un an » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)) |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **S'oppose** | « Mettre fin aux aides à l'Ukraine » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient** | « Mettre fin aux aides à l'Ukraine » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Sortir de la zone euro et revenir à une monnaie nationale | **Soutient** | « reprendre le contrôle de notre dette et de conforter notre nouvelle monnaie » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
+| Rester dans la zone euro | **S'oppose** ⚠ | « reprendre le contrôle de notre dette et de conforter notre nouvelle monnaie » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | · | — |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
 | Supprimer l'article 49.3 de la Constitution | · | — |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
-| Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |
+| Supprimer le Sénat | **S'oppose** ⚠ | « Passer de 348 à 300 sénateurs. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf)) |
+| Conserver le Sénat | **Soutient** | « Passer de 348 à 300 sénateurs. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf)) |
+| Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « L'esprit de la Ve République a été trahi par les partis » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf)) |
+| Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** ⚠ | « L'esprit de la Ve République a été trahi par les partis » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf)) |
