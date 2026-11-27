@@ -245,7 +245,8 @@ python outils/maj.py publier --version AAAA.MM.JJ
 |26/11/2026|`outils/hermes_envoi.py` passe lui aussi par le client OpenSSH de Windows (l'envoi échouait depuis l'ajout de la phrase de passe) ; positions à jour (909) envoyées à Hermès|—|
 |27/11/2026|Arbitrage n°3 de la note n°8 : nouveau type de source `reseau_social` (compte officiel du candidat), ajouté au validateur, à l'éditeur, au cahier des charges et à la règle R6 ; Zemmour ecl11/ecl12 reclassées.|`outils/valider.py`, `assets/js/edition.js`, `docs/regles_saisie_positions.md`|
 |27/11/2026|Arbitrage n°4 de la note n°8 : mesures ecl11/ecl12 (voitures thermiques) reformulées pour tenir compte de la proposition d'assouplissement européen de décembre 2025 ; 7 positions relues, valeurs inchangées ; catalogue, questionnaire et pack régénérés, envoyés à Hermès|`outils/catalogue.py`|
-|—|**Prochaine étape : lot 7** — arbitrages restants de la note n°8 (§4 : points 1, 2 et 5) ; rapatriement, vérification et saisie de la veille du 18/11 (réforme des retraites de Le Pen) et des relevés du 21/11 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
+|27/11/2026|Arbitrage n°5 de la note n°8 : les trois paires conservées (Lisnard eco7/eco8, Philippe jus6/jus7, Mélenchon eu1/eu2) sont validées par l'éditeur|`docs/enseignements/2026-11-26_recensement_8.md`|
+|—|**Prochaine étape : lot 7** — arbitrages restants de la note n°8 (§4 : points 1 et 2) ; rapatriement, vérification et saisie de la veille du 18/11 (réforme des retraites de Le Pen) et des relevés du 21/11 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
 
 \---
 
