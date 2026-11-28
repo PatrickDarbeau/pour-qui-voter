@@ -42,3 +42,25 @@ P.update({
     'ecl11': (1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", False, 'reseau_social', '2026-11-15'),
     'ecl12': (-1, 'https://x.com/ZemmourEric/status/2110433104515281205', "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035", True, 'reseau_social', '2026-11-15'),
 })
+
+# --- Relevé du 21/11/2026 (complément, exécuté le 28/11) ---
+TFI = 'https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html'
+BFM = 'https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html'
+MTG = 'https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html'
+REDR = 'un grand plan de redressement des finances publiques et de baisse des dépenses publiques et des impôts'
+P.update({
+    # Positions nouvelles
+    'eco9': (0.5, TFI, REDR, True, 'presse', '2026-11-10'),
+    'eco10': (-1, TFI, REDR, True, 'presse', '2026-11-10'),
+    'imm1': (1, TFI, 'un référendum sur la politique migratoire', True, 'presse', '2026-11-10'),
+    'retr1': (-1, BFM, 'Oui, il faut travailler plus', True, 'interview', '2026-09-17'),
+    'retr2': (0.5, BFM, '64 voire 65 ans', True, 'interview', '2026-09-17'),
+    'retr3': (-1, BFM, 'Oui, il faut travailler plus', True, 'interview', '2026-09-17'),
+    'retr5': (1, BFM, 'On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition', True, 'interview', '2026-09-17'),
+    'retr6': (-1, BFM, 'Le système par répartition est mort et condamné', True, 'interview', '2026-09-17'),
+    'eu6': (0.5, BFM, 'Nous avons une armée excellente mais elle est échantillonnaire, il faut absolument la renforcer', True, 'interview', '2026-09-17'),
+    'eu8': (-1, BFM, "Elle n'est pas dans ma liste maintenant", True, 'interview', '2026-09-17'),
+    'eu9': (0.5, BFM, 'il faut se poser la question globalement et arriver à favoriser la paix', True, 'interview', '2026-09-17'),
+    'num3': (1, MTG, "L'anonymat sur internet, c'est le secret de l'isoloir", True, 'presse', '2026-11-21'),
+    'num2': (-1, MTG, "L'anonymat sur internet, c'est le secret de l'isoloir", True, 'presse', '2026-11-21'),
+})

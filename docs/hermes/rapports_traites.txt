@@ -24,3 +24,5 @@
 2026-11-21_positions-dupont-aignan.md | 27/11/2026 | 15 positions ajoutées ; eco10, retr1, retr4, san7, cult9, log3 écartées — note n°9
 2026-11-21_positions-philippot.md | 27/11/2026 | 7 positions ajoutées (ins13/ins14 sur la Charte) ; eco13, eco14, num8 (vidéo) et ins15/ins16 (R4) écartées — note n°9
 2026-11-21_positions-riner.md | 27/11/2026 | eco5 écartée (aucune mesure) ; 4 positions inchangées — note n°9
+2026-11-21_positions-lepen.md | 28/11/2026 | 6 positions ajoutées (san5, san6, log3, log4, log5, om6), 4 « à confirmer » levés (eco13, retr4, retr5, retr6 : page officielle retraites du 24/11), retr8 resourcée — note n°10
+2026-11-21_positions-zemmour.md | 28/11/2026 | 13 positions ajoutées (eco9, eco10, imm1, retr1-3, retr5, retr6, eu6, eu8, eu9, num2, num3), toutes « à confirmer » ; san1 écartée (déduction) ; plan Knafo non attribué (à arbitrer) — note n°10

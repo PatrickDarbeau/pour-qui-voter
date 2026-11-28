@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lepen.py`. Sources consultées le 2026-11-12.*
 
-**38 positions renseignées sur 172 mesures** (17 soutient, 2 en partie, 19 s'oppose) ; les 134 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
+**44 positions renseignées sur 172 mesures** (19 soutient, 4 en partie, 21 s'oppose) ; les 128 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -20,7 +20,7 @@
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** | « par l'adoption d'une règle d'or qui interdit les dérives budgétaires » ([source](https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans)) |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « non, ni light ni hard ni rien du tout » ([source](https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** | « remplacement de l'impôt sur la fortune immobilière par un impôt sur la fortune financière » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** ⚠ | « le développement de la commande publique avec une priorité nationale dans la commande publique » ([source](https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** | « priorité nationale dans les 200 milliards annuels de commande publique » ([source](https://marinelepen.com/deplacements)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** | « aucune règle de la commande publique française ne permet de favoriser l'économie nationale » ([source](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf)) |
 
 ## 👷 Travail et emploi
@@ -44,11 +44,11 @@
 | Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient** ⚠ | « Jordan Bardella a détaillé cinq paliers, de 60 à 62 ans, par tranches de six mois. » ([source](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | **S'oppose** ⚠ | « Ramener l'âge de départ à 62 voire 60 ans » ([source](https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html)) |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | **Soutient en partie** | « Pour la retraite à 60 ans pour ceux qui commencent à travailler tôt » ([source](https://rassemblementnational.fr/)) |
-| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** ⚠ | « Ramener l'âge de départ à 62 voire 60 ans » ([source](https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html)) |
-| Introduire une part de capitalisation dans le financement des retraites | **Soutient** ⚠ | « un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel » ([source](https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html)) |
-| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** ⚠ | « un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel » ([source](https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html)) |
+| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « l'abrogation de la réforme d'Emmanuel Macron au 1er janvier 2028 » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites)) |
+| Introduire une part de capitalisation dans le financement des retraites | **Soutient** | « en restaurant la répartition et en instaurant la capitalisation, un nouveau droit pour les Français » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites)) |
+| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « en restaurant la répartition et en instaurant la capitalisation, un nouveau droit pour les Français » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
-| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | **S'oppose** ⚠ | « Le RN a également dit qu'il supprimerait les critères de pénibilité » ([source](https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html)) |
+| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | **S'oppose** ⚠ | « Les critères de pénibilité, sont souvent trop complexes et très peu de Français ont eu recours à leur compte pénibilité » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites)) |
 | Créer un régime de retraite universel par points | · | — |
 
 ## 🩺 Santé
@@ -59,8 +59,8 @@
 | Réguler l'installation des médecins dans les zones déjà bien dotées | · | — |
 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | · | — |
 | Rembourser intégralement les soins dentaires et optiques | · | — |
-| Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
-| Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
+| Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** ⚠ | « Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU) » ([source](https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php)) |
+| Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** ⚠ | « Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU) » ([source](https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php)) |
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
@@ -144,9 +144,9 @@
 |---|---|---|
 | Généraliser l'encadrement des loyers dans les zones tendues | · | — |
 | Supprimer l'encadrement des loyers | · | — |
-| Construire 150 000 logements sociaux par an | · | — |
-| Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
-| Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
+| Construire 150 000 logements sociaux par an | **Soutient en partie** | « Une ambition : 100 000 logements sociaux par an. » ([source](https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement)) |
+| Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | **Soutient** | « On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE » ([source](https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement)) |
+| Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | **S'oppose** ⚠ | « On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE » ([source](https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement)) |
 | Faire revenir les autoroutes concédées dans le giron de l'État | · | — |
 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | · | — |
 | Garantir un service public de base à moins de 30 minutes de chaque habitant | · | — |
@@ -161,7 +161,7 @@
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
 | Supprimer l'octroi de mer | **Soutient** | « La loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer est abrogée à compter du 1er janvier 2027 » ([source](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf)) |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **S'oppose** ⚠ | « Appelé à mettre fin à l'octroi de mer » ([source](https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html)) |
-| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | · | — |
+| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient en partie** ⚠ | « faire de l'accès à l'eau une grande cause publique et transpartisane » ([source](https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national)) |
 | Supprimer le droit du sol à Mayotte | · | — |
 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | · | — |
 | Renforcer l'aide aux billets d'avion entre les outre-mer et l'Hexagone | · | — |

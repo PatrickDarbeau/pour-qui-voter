@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_zemmour.py`. Sources consultées le 2026-11-12.*
 
-**19 positions renseignées sur 172 mesures** (9 soutient, 1 en partie, 9 s'oppose) ; les 153 autres valent « ne se prononce pas » (aucun passage trouvé). 10 position(s) marquée(s) « à confirmer » ⚠.
+**32 positions renseignées sur 172 mesures** (12 soutient, 5 en partie, 15 s'oppose) ; les 140 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -16,8 +16,8 @@
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
-| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
-| Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
+| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient en partie** ⚠ | « un grand plan de redressement des finances publiques et de baisse des dépenses publiques et des impôts » ([source](https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html)) |
+| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « un grand plan de redressement des finances publiques et de baisse des dépenses publiques et des impôts » ([source](https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html)) |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « la fin des droits de succession et de l'impôt sur la fortune » ([source](https://www.ericzemmour.fr/priorites)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « la fin des droits de succession et de l'impôt sur la fortune » ([source](https://www.ericzemmour.fr/priorites)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
@@ -41,12 +41,12 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Abaisser l'âge légal de départ à la retraite à 62 ans | · | — |
-| Porter l'âge légal de départ à la retraite à 65 ans | · | — |
-| Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | · | — |
+| Abaisser l'âge légal de départ à la retraite à 62 ans | **S'oppose** ⚠ | « Oui, il faut travailler plus » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
+| Porter l'âge légal de départ à la retraite à 65 ans | **Soutient en partie** ⚠ | « 64 voire 65 ans » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
+| Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | **S'oppose** ⚠ | « Oui, il faut travailler plus » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | · | — |
-| Introduire une part de capitalisation dans le financement des retraites | · | — |
-| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | · | — |
+| Introduire une part de capitalisation dans le financement des retraites | **Soutient** ⚠ | « On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
+| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** ⚠ | « Le système par répartition est mort et condamné » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
 | Créer un régime de retraite universel par points | · | — |
@@ -171,8 +171,8 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | · | — |
-| Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
-| Garantir le droit à l'anonymat en ligne | · | — |
+| Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | **S'oppose** ⚠ | « L'anonymat sur internet, c'est le secret de l'isoloir » ([source](https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html)) |
+| Garantir le droit à l'anonymat en ligne | **Soutient** ⚠ | « L'anonymat sur internet, c'est le secret de l'isoloir » ([source](https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html)) |
 | Interdire la reconnaissance faciale dans l'espace public | · | — |
 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | · | — |
 | Augmenter la taxe sur les grandes entreprises du numérique | · | — |
@@ -214,7 +214,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Organiser un référendum sur l'immigration | · | — |
+| Organiser un référendum sur l'immigration | **Soutient** ⚠ | « un référendum sur la politique migratoire » ([source](https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html)) |
 | Supprimer le droit du sol sur l'ensemble du territoire | · | — |
 | Maintenir le droit du sol dans les conditions actuelles | · | — |
 | Régulariser les travailleurs sans papiers dans les métiers en tension | **S'oppose** | « Arrêter l'immigration légale et illégale en reprenant le contrôle de nos frontières » ([source](https://www.ericzemmour.fr/priorites)) |
@@ -233,10 +233,10 @@
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | · | — |
+| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** ⚠ | « Nous avons une armée excellente mais elle est échantillonnaire, il faut absolument la renforcer » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
 | Rétablir un service militaire obligatoire | · | — |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
-| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **S'oppose** ⚠ | « Elle n'est pas dans ma liste maintenant » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
+| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient en partie** ⚠ | « il faut se poser la question globalement et arriver à favoriser la paix » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
 | Rester dans la zone euro | · | — |
 

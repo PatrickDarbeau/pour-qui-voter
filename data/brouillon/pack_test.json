@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "2026.11.27-test",
-  "date": "2026-11-27",
+  "version": "2026.11.28-test",
+  "date": "2026-11-28",
   "origine": "officiel",
   "demo": false,
   "brouillon": true,
@@ -5167,31 +5167,31 @@
       "candidat": "lepen",
       "mesure": "retr4",
       "valeur": -1,
-      "source_url": "https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html",
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Ramener l'âge de départ à 62 voire 60 ans",
-      "a_confirmer": true
+      "source_date": "2026-11-24",
+      "citation": "l'abrogation de la réforme d'Emmanuel Macron au 1er janvier 2028",
+      "a_confirmer": false
     },
     {
       "candidat": "lepen",
       "mesure": "retr5",
       "valeur": 1,
-      "source_url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html",
-      "source_type": "presse",
-      "source_date": "2026-11-17",
-      "citation": "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel",
-      "a_confirmer": true
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-24",
+      "citation": "en restaurant la répartition et en instaurant la capitalisation, un nouveau droit pour les Français",
+      "a_confirmer": false
     },
     {
       "candidat": "lepen",
       "mesure": "retr6",
       "valeur": -1,
-      "source_url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html",
-      "source_type": "presse",
-      "source_date": "2026-11-17",
-      "citation": "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel",
-      "a_confirmer": true
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-24",
+      "citation": "en restaurant la répartition et en instaurant la capitalisation, un nouveau droit pour les Français",
+      "a_confirmer": false
     },
     {
       "candidat": "lepen",
@@ -5257,11 +5257,11 @@
       "candidat": "lepen",
       "mesure": "eco13",
       "valeur": 1,
-      "source_url": "https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html",
-      "source_type": "presse",
-      "source_date": "2026-11-15",
-      "citation": "le développement de la commande publique avec une priorité nationale dans la commande publique",
-      "a_confirmer": true
+      "source_url": "https://marinelepen.com/deplacements",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-13",
+      "citation": "priorité nationale dans les 200 milliards annuels de commande publique",
+      "a_confirmer": false
     },
     {
       "candidat": "lepen",
@@ -5467,10 +5467,70 @@
       "candidat": "lepen",
       "mesure": "retr8",
       "valeur": -1,
-      "source_url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html",
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-24",
+      "citation": "Les critères de pénibilité, sont souvent trop complexes et très peu de Français ont eu recours à leur compte pénibilité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "san5",
+      "valeur": 1,
+      "source_url": "https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php",
       "source_type": "presse",
-      "source_date": "2026-11-17",
-      "citation": "Le RN a également dit qu'il supprimerait les critères de pénibilité",
+      "source_date": "2026-10-08",
+      "citation": "Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU)",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "san6",
+      "valeur": -1,
+      "source_url": "https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php",
+      "source_type": "presse",
+      "source_date": "2026-10-08",
+      "citation": "Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU)",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "log3",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-19",
+      "citation": "Une ambition : 100 000 logements sociaux par an.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "log4",
+      "valeur": 1,
+      "source_url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-19",
+      "citation": "On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "log5",
+      "valeur": -1,
+      "source_url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-19",
+      "citation": "On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "om6",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-08",
+      "citation": "faire de l'accès à l'eau une grande cause publique et transpartisane",
       "a_confirmer": true
     },
     {
@@ -11801,6 +11861,136 @@
       "source_type": "reseau_social",
       "source_date": "2026-11-15",
       "citation": "en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "eco9",
+      "valeur": 0.5,
+      "source_url": "https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html",
+      "source_type": "presse",
+      "source_date": "2026-11-10",
+      "citation": "un grand plan de redressement des finances publiques et de baisse des dépenses publiques et des impôts",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "eco10",
+      "valeur": -1,
+      "source_url": "https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html",
+      "source_type": "presse",
+      "source_date": "2026-11-10",
+      "citation": "un grand plan de redressement des finances publiques et de baisse des dépenses publiques et des impôts",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "imm1",
+      "valeur": 1,
+      "source_url": "https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html",
+      "source_type": "presse",
+      "source_date": "2026-11-10",
+      "citation": "un référendum sur la politique migratoire",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "retr1",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "Oui, il faut travailler plus",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "retr2",
+      "valeur": 0.5,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "64 voire 65 ans",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "retr3",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "Oui, il faut travailler plus",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "retr5",
+      "valeur": 1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "retr6",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "Le système par répartition est mort et condamné",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "eu6",
+      "valeur": 0.5,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "Nous avons une armée excellente mais elle est échantillonnaire, il faut absolument la renforcer",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "eu8",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "Elle n'est pas dans ma liste maintenant",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "eu9",
+      "valeur": 0.5,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html",
+      "source_type": "interview",
+      "source_date": "2026-09-17",
+      "citation": "il faut se poser la question globalement et arriver à favoriser la paix",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "num3",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+      "source_type": "presse",
+      "source_date": "2026-11-21",
+      "citation": "L'anonymat sur internet, c'est le secret de l'isoloir",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "num2",
+      "valeur": -1,
+      "source_url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+      "source_type": "presse",
+      "source_date": "2026-11-21",
+      "citation": "L'anonymat sur internet, c'est le secret de l'isoloir",
       "a_confirmer": true
     }
   ],

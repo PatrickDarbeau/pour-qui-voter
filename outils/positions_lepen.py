@@ -88,3 +88,24 @@ P.update({
     'retr5': (1, 'https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html', "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel", True, 'presse', '2026-11-17'),
     'retr6': (-1, 'https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html', "un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel", True, 'presse', '2026-11-17'),
 })
+
+# --- Relevé du 21/11/2026 (complément, exécuté le 28/11) ---
+LOGT = 'https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement'
+RETR = 'https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites'
+AMU = 'https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php'
+P.update({
+    # Positions nouvelles
+    'san5': (1, AMU, "Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU)", True, 'presse', '2026-10-08'),
+    'san6': (-1, AMU, "Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU)", True, 'presse', '2026-10-08'),
+    'log3': (0.5, LOGT, 'Une ambition : 100 000 logements sociaux par an.', False, 'site_officiel', '2026-11-19'),
+    'log4': (1, LOGT, 'On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE', False, 'site_officiel', '2026-11-19'),
+    'log5': (-1, LOGT, 'On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE', True, 'site_officiel', '2026-11-19'),
+    'om6': (0.5, 'https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national', "faire de l'accès à l'eau une grande cause publique et transpartisane", True, 'site_officiel', '2026-10-08'),
+    # Sources officielles trouvées (« à confirmer » levés), valeurs inchangées
+    'eco13': (1, 'https://marinelepen.com/deplacements', 'priorité nationale dans les 200 milliards annuels de commande publique', False, 'site_officiel', '2026-11-13'),
+    'retr4': (-1, RETR, "l'abrogation de la réforme d'Emmanuel Macron au 1er janvier 2028", False, 'site_officiel', '2026-11-24'),
+    'retr5': (1, RETR, 'en restaurant la répartition et en instaurant la capitalisation, un nouveau droit pour les Français', False, 'site_officiel', '2026-11-24'),
+    'retr6': (-1, RETR, 'en restaurant la répartition et en instaurant la capitalisation, un nouveau droit pour les Français', False, 'site_officiel', '2026-11-24'),
+    # Source officielle, position toujours déduite (« à confirmer » maintenu)
+    'retr8': (-1, RETR, 'Les critères de pénibilité, sont souvent trop complexes et très peu de Français ont eu recours à leur compte pénibilité', True, 'site_officiel', '2026-11-24'),
+})

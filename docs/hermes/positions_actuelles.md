@@ -1,6 +1,6 @@
 # Positions déjà saisies dans le comparateur
 
-*Généré par `python outils/hermes_envoi.py` le 27/11/2026 (données 2026.11.27-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
+*Généré par `python outils/hermes_envoi.py` le 28/11/2026 (données 2026.11.28-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
 ## arthaud — Nathalie Arthaud (32 positions sur 172 mesures)
 
@@ -300,7 +300,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 
-## lepen — Marine Le Pen (38 positions sur 172 mesures)
+## lepen — Marine Le Pen (44 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -314,7 +314,7 @@
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose |  | https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans |
 | eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.lefigaro.fr/politique/budget-2026-la-taxe-zucman-c-est-non-ni-light-ni-hard-ni-rien-du-tout-declare-marine-le-pen-20251028 |
 | eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
-| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient | oui | https://www.franceinfo.fr/economie/industrie/made-in-france-quand-la-presidentielle-s-invite-au-salon_8282180.html |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient |  | https://marinelepen.com/deplacements |
 | eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose |  | https://www.assemblee-nationale.fr/dyn/17/textes/l17b3115_proposition-resolution.pdf |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
@@ -328,15 +328,21 @@
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://rassemblementnational.fr/ |
 | ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
 | ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.lejdd.fr/politique/marine-le-pen-au-jdd-dissoudre-ou-durer-macron-doit-choisir-162105 |
+| log3 | Construire 150 000 logements sociaux par an | en partie |  | https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement |
+| log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | soutient |  | https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement |
+| log5 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | s'oppose | oui | https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement |
 | om4 | Supprimer l'octroi de mer | soutient |  | https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf |
 | om5 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | s'oppose | oui | https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html |
+| om6 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | en partie | oui | https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | soutient | oui | https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
 | retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | en partie |  | https://rassemblementnational.fr/ |
-| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://www.franceinfo.fr/elections/presidentielle/marine-le-pen-presentera-de-maniere-extremement-precise-sa-reforme-des-retraites-le-17-novembre_8237821.html |
-| retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient | oui | https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html |
-| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose | oui | https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html |
-| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | s'oppose | oui | https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html |
+| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites |
+| retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites |
+| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites |
+| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | s'oppose | oui | https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites |
+| san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php |
+| san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose | oui | https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php |
 | sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
@@ -1002,16 +1008,22 @@
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 
-## zemmour — Éric Zemmour (19 positions sur 172 mesures)
+## zemmour — Éric Zemmour (32 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
 | ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | soutient |  | https://x.com/ZemmourEric/status/2110433104515281205 |
 | ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://x.com/ZemmourEric/status/2110433104515281205 |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose |  | https://www.ericzemmour.fr/priorites |
+| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html |
 | eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.ericzemmour.fr/priorites |
 | eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://www.ericzemmour.fr/priorites |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://www.ericzemmour.fr/priorites |
+| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | en partie | oui | https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html |
+| eu6 | Porter le budget de la défense à 3 % du PIB | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| imm1 | Organiser un référendum sur l'immigration | soutient | oui | https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-eric-zemmour-invite-du-jt-de-20h-ce-mardi-2475074.html |
 | imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | s'oppose |  | https://www.ericzemmour.fr/priorites |
 | imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient | oui | https://www.ericzemmour.fr/priorites |
 | imm6 | Durcir les conditions du regroupement familial | soutient | oui | https://www.ericzemmour.fr/priorites |
@@ -1022,6 +1034,13 @@
 | jus2 | Développer les peines alternatives à la prison | s'oppose | oui | https://www.ericzemmour.fr/priorites |
 | jus5 | Construire 20 000 places de prison supplémentaires | soutient |  | https://www.ericzemmour.fr/priorites |
 | jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose |  | https://www.ericzemmour.fr/priorites |
+| num2 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | s'oppose | oui | https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html |
+| num3 | Garantir le droit à l'anonymat en ligne | soutient | oui | https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html |
+| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| retr2 | Porter l'âge légal de départ à la retraite à 65 ans | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
+| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.ericzemmour.fr/priorites |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.ericzemmour.fr/priorites |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie | oui | https://www.ericzemmour.fr/priorites |
