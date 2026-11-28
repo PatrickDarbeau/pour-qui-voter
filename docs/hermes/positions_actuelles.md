@@ -772,11 +772,13 @@
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
 
-## riner — Teddy Riner (4 positions sur 172 mesures)
+## riner — Teddy Riner (6 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | s'oppose | oui | https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | en partie | oui | https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
@@ -836,7 +838,7 @@
 | soli1 | Bloquer les prix des carburants en période de forte inflation | soutient |  | https://www.fabienroussel2027.fr/affiche_blocage_des_prix |
 | soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 
-## ruffin — François Ruffin (56 positions sur 172 mesures)
+## ruffin — François Ruffin (61 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -859,6 +861,10 @@
 | ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | s'oppose | oui | https://nouspresident.fr/travaillisme-ecologique/ |
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | s'oppose | oui | https://nouspresident.fr/travaillisme-ecologique/ |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://nouspresident.fr/nos-plans-daction/ |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | soutient |  | https://nouspresident.fr/plan-de-redressement/ |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose | oui | https://nouspresident.fr/plan-de-redressement/ |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose | oui | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://nouspresident.fr/nos-plans-daction/ |
 | eco5 | Baisser les impôts de production des entreprises | s'oppose | oui | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
 | eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
@@ -891,6 +897,7 @@
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | s'oppose | oui | https://nouspresident.fr/plan-de-redressement/ |
 | soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | soutient |  | https://nouspresident.fr/plan-de-redressement/ |
+| soli6 | Ouvrir le RSA aux jeunes de 18 à 25 ans | soutient |  | https://nouspresident.fr/redonner-aux-jeunes-les-clefs-de-leur-avenir/ |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | s'oppose | oui | https://nouspresident.fr/statut-travailleurs-essentiels/ |
 | trav6 | Indexer automatiquement les salaires sur l'inflation | soutient |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |

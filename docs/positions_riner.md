@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_riner.py`. Sources consultées le 2026-11-14.*
 
-**4 positions renseignées sur 172 mesures** (0 soutient, 3 en partie, 1 s'oppose) ; les 168 autres valent « ne se prononce pas » (aucun passage trouvé). 4 position(s) marquée(s) « à confirmer » ⚠.
+**6 positions renseignées sur 172 mesures** (0 soutient, 4 en partie, 2 s'oppose) ; les 166 autres valent « ne se prononce pas » (aucun passage trouvé). 6 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -235,8 +235,8 @@
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
 | Porter le budget de la défense à 3 % du PIB | · | — |
 | Rétablir un service militaire obligatoire | · | — |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
-| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **S'oppose** ⚠ | « La France, financièrement, n'a plus les moyens, alors arrêtons de donner de l'argent que nous n'avons pas » ([source](https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle)) |
+| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient en partie** ⚠ | « s'il faut, je vais m'asseoir avec la Russie et Zelensky demain » ([source](https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
 | Rester dans la zone euro | · | — |
 

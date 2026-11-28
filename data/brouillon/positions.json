@@ -7192,6 +7192,26 @@
       "a_confirmer": true
     },
     {
+      "candidat": "riner",
+      "mesure": "eu8",
+      "valeur": -1,
+      "source_url": "https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle",
+      "source_type": "presse",
+      "source_date": "2026-11-25",
+      "citation": "La France, financièrement, n'a plus les moyens, alors arrêtons de donner de l'argent que nous n'avons pas",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "riner",
+      "mesure": "eu9",
+      "valeur": 0.5,
+      "source_url": "https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle",
+      "source_type": "presse",
+      "source_date": "2026-11-25",
+      "citation": "s'il faut, je vais m'asseoir avec la Russie et Zelensky demain",
+      "a_confirmer": true
+    },
+    {
       "candidat": "roussel",
       "mesure": "edu1",
       "valeur": 1,
@@ -8250,6 +8270,56 @@
       "source_date": "2026-11-14",
       "citation": "Oui nous mettons une limite à l'accumulation car elle ne peut se faire que sur le dos du travail des autres",
       "a_confirmer": true
+    },
+    {
+      "candidat": "ruffin",
+      "mesure": "eco11",
+      "valeur": 1,
+      "source_url": "https://nouspresident.fr/plan-de-redressement/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Taxe Zucman (18,5 Md€) : Gabriel Zucman propose une taxe annuelle de 2 % sur les patrimoines supérieurs à 100 M€",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "ruffin",
+      "mesure": "eco12",
+      "valeur": -1,
+      "source_url": "https://nouspresident.fr/plan-de-redressement/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Taxe Zucman (18,5 Md€) : Gabriel Zucman propose une taxe annuelle de 2 % sur les patrimoines supérieurs à 100 M€",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "ruffin",
+      "mesure": "eco13",
+      "valeur": 1,
+      "source_url": "https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "un \"Buy French Act\" pour aller vers 80% de commandes et d'aides publiques pour les produits français",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "ruffin",
+      "mesure": "eco14",
+      "valeur": -1,
+      "source_url": "https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "un \"Buy French Act\" pour aller vers 80% de commandes et d'aides publiques pour les produits français",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "ruffin",
+      "mesure": "soli6",
+      "valeur": 1,
+      "source_url": "https://nouspresident.fr/redonner-aux-jeunes-les-clefs-de-leur-avenir/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "nous souhaitons garantir à ces jeunes l'accès à une garantie jeune universelle et sans conditions",
+      "a_confirmer": false
     },
     {
       "candidat": "tondelier",

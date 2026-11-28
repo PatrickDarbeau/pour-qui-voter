@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_ruffin.py`. Sources consultées le 2026-11-14.*
 
-**56 positions renseignées sur 172 mesures** (20 soutient, 18 en partie, 18 s'oppose) ; les 116 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
+**61 positions renseignées sur 172 mesures** (23 soutient, 18 en partie, 20 s'oppose) ; les 111 autres valent « ne se prononce pas » (aucun passage trouvé). 24 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,10 +18,10 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | **S'oppose** ⚠ | « Celui qui touche l'argent public garde les emplois, investit dans les usines, forme les salariés, respecte les sous-traitants. Sinon, il rembourse. » ([source](https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/)) |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient** | « Taxe Zucman (18,5 Md€) : Gabriel Zucman propose une taxe annuelle de 2 % sur les patrimoines supérieurs à 100 M€ » ([source](https://nouspresident.fr/plan-de-redressement/)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** ⚠ | « Taxe Zucman (18,5 Md€) : Gabriel Zucman propose une taxe annuelle de 2 % sur les patrimoines supérieurs à 100 M€ » ([source](https://nouspresident.fr/plan-de-redressement/)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** | « un "Buy French Act" pour aller vers 80% de commandes et d'aides publiques pour les produits français » ([source](https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **S'oppose** ⚠ | « un "Buy French Act" pour aller vers 80% de commandes et d'aides publiques pour les produits français » ([source](https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/)) |
 
 ## 👷 Travail et emploi
 
@@ -74,7 +74,7 @@
 | Baisser la TVA sur l'énergie et les produits de première nécessité | · | — |
 | Conditionner le RSA à 15 heures d'activité par semaine | · | — |
 | Verser le RSA sans obligation d'activité | · | — |
-| Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
+| Ouvrir le RSA aux jeunes de 18 à 25 ans | **Soutient** | « nous souhaitons garantir à ces jeunes l'accès à une garantie jeune universelle et sans conditions » ([source](https://nouspresident.fr/redonner-aux-jeunes-les-clefs-de-leur-avenir/)) |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
 | Encadrer les prix d'un panier de produits alimentaires de base | · | — |
 | Verser les allocations familiales dès le premier enfant | · | — |

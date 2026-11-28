@@ -80,3 +80,16 @@ P = {
     'trav7': (1, S8, "Par le haut : c'est un tiers de salariés dans le conseil d'administration", False),
     'trav9': (0.5, S0, "Oui nous mettons une limite à l'accumulation car elle ne peut se faire que sur le dos du travail des autres", True),
 }
+
+# --- Relevé du 28/11/2026 ---
+PLANR = 'https://nouspresident.fr/plan-de-redressement/'
+INDUS = 'https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/'
+ZUC = "Taxe Zucman (18,5 Md€) : Gabriel Zucman propose une taxe annuelle de 2 % sur les patrimoines supérieurs à 100 M€"
+BFA = "un \"Buy French Act\" pour aller vers 80% de commandes et d'aides publiques pour les produits français"
+P.update({
+    'eco11': (1, PLANR, ZUC, False, 'site_officiel', '2026-11-28'),
+    'eco12': (-1, PLANR, ZUC, True, 'site_officiel', '2026-11-28'),
+    'eco13': (1, INDUS, BFA, False, 'site_officiel', '2026-11-28'),
+    'eco14': (-1, INDUS, BFA, True, 'site_officiel', '2026-11-28'),
+    'soli6': (1, 'https://nouspresident.fr/redonner-aux-jeunes-les-clefs-de-leur-avenir/', "nous souhaitons garantir à ces jeunes l'accès à une garantie jeune universelle et sans conditions", False, 'site_officiel', '2026-11-28'),
+})

@@ -16,3 +16,10 @@ P = {
     "retr5": (0.5, BFM, "tout en gardant notre système solidaire par répartition […] Et je n'exclus pas une part de capitalisation", True, "presse"),
     "retr8": (0.5, BFM, "Tout en prenant en compte un critère important pour moi, celui de la pénibilité de certains métiers", True, "presse"),
 }
+
+# --- Relevé du 28/11/2026 (citations vérifiées par lecture de la page, téléchargement automatique refusé) ---
+F24 = 'https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle'
+P.update({
+    'eu8': (-1, F24, "La France, financièrement, n'a plus les moyens, alors arrêtons de donner de l'argent que nous n'avons pas", True, 'presse', '2026-11-25'),
+    'eu9': (0.5, F24, "s'il faut, je vais m'asseoir avec la Russie et Zelensky demain", True, 'presse', '2026-11-25'),
+})
