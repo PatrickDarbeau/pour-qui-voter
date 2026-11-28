@@ -34,3 +34,5 @@
 2026-11-28_positions-philippot.md | 28/11/2026 | num2 ajoutée (pétition Pass numérique) ; autres positions inchangées — note n°11
 2026-11-28_positions-riner.md | 28/11/2026 | eu8 et eu9 ajoutées (France 24, lu par lecteur web) ; jus5 (Libération inaccessible) et eco5 écartées — note n°12
 2026-11-28_positions-ruffin.md | 28/11/2026 | 5 positions ajoutées (eco11, eco12, eco13, eco14, soli6) ; trav1 maintenue à 0,5 (R2) ; agri2 écartée (sans citation) — note n°12
+2026-11-28_positions-tondelier.md | 28/11/2026 | 16 positions ajoutées, om6 corrigée (0,5 → 1) ; ins15/ins16 écartées (passage sous « première République écologique ») ; ancienne URL du programme conservée (nouvelle en 404) — note n°13
+2026-11-28_positions-roussel.md | 28/11/2026 | 7 positions ajoutées (eco6, trav1, trav6, agri4, agri5, sec1, sec7) — note n°13

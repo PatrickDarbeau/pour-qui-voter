@@ -783,10 +783,12 @@
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 
-## roussel — Fabien Roussel (50 positions sur 172 mesures)
+## roussel — Fabien Roussel (57 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
+| agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | soutient |  | https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf |
+| agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf |
 | ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | s'oppose | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
 | ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | en partie | oui | https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf |
@@ -797,6 +799,7 @@
 | eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose | oui | https://www.franceinfo.fr/economie/budget/taxe-zucman-bernard-arnault-est-un-extreme-financier-c-est-le-champion-de-l-optimisation-fiscale-denonce-fabien-roussel_7505566.html |
 | eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-au-salon-du-made-in-france-fabien-roussel-veut-booster-lemploi-et-lindustrie-par-la-commande-publique |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://www.pcf.fr/arrachons_des_victoires_2025 |
+| eco6 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | en partie | oui | https://assets.nationbuilder.com/pcf/pages/45896/attachments/original/1795092820/document_1109_CommunisteS.pdf |
 | eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | edu1 | Limiter les classes à 24 élèves en primaire | soutient |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf |
@@ -832,11 +835,15 @@
 | retr9 | Créer un régime de retraite universel par points | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | san4 | Rembourser intégralement les soins dentaires et optiques | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://www.pcf.fr/arrachons_des_victoires_2025 |
+| sec1 | Recruter 10 000 policiers et gendarmes | soutient | oui | https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | en partie |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
 | sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense |
 | sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | soutient | oui | https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense |
+| sec7 | Recréer une police de proximité | soutient | oui | https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | soutient |  | https://www.fabienroussel2027.fr/affiche_blocage_des_prix |
 | soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
+| trav1 | Augmenter le SMIC de 10 % | soutient | oui | https://www.bfmtv.com/politique/elections/presidentielle/video-nous-demandons-de-porter-le-smic-a-2-200-euros-brut-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070513.html |
+| trav6 | Indexer automatiquement les salaires sur l'inflation | soutient | oui | https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-coup-de-pouce-sur-le-smic-mais-en-meme-temps-une-indexation-des-salaires-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070519.html |
 
 ## ruffin — François Ruffin (61 positions sur 172 mesures)
 
@@ -904,7 +911,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | soutient |  | https://nouspresident.fr/pour-une-democratie-en-continu-vive-les-etats-generaux/ |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie | oui | https://debout.fr/notre-manifeste/ |
 
-## tondelier — Marine Tondelier (131 positions sur 172 mesures)
+## tondelier — Marine Tondelier (147 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -928,6 +935,8 @@
 | cult9 | Créer un régime de protection sociale propre aux artistes-auteurs | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ecl1 | Sortir progressivement du nucléaire | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| ecl12 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ecl4 | Taxer le kérosène des vols | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
@@ -936,6 +945,10 @@
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | soutient | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | soutient | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eco3 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eco4 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
@@ -945,10 +958,14 @@
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | edu1 | Limiter les classes à 24 élèves en primaire | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | edu2 | Augmenter le salaire des enseignants de 15 % | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| edu5 | Renforcer la sélection à l'entrée de l'université | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | edu7 | Réduire le financement public des écoles privées sous contrat | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | edu8 | Maintenir le financement public de l'enseignement privé sous contrat | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | edu9 | Rendre la cantine scolaire gratuite pour tous les élèves | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eu1 | Renforcer l'intégration européenne | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| eu10 | Sortir de la zone euro et revenir à une monnaie nationale | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| eu11 | Rester dans la zone euro | soutient | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eu4 | Sortir du commandement intégré de l'OTAN | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | eu5 | Maintenir la pleine participation de la France à l'OTAN | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
@@ -965,6 +982,8 @@
 | ins10 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ins11 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ins12 | Supprimer l'article 49.3 de la Constitution | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| ins13 | Supprimer le Sénat | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| ins14 | Conserver le Sénat | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ins2 | Introduire une dose de proportionnelle aux élections législatives | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ins3 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | ins4 | Compter le vote blanc à part, sans effet sur le résultat | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
@@ -975,6 +994,8 @@
 | jus3 | Calculer le montant des amendes routières en fonction des revenus | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | jus4 | Maintenir des amendes routières forfaitaires identiques pour tous | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | jus5 | Construire 20 000 places de prison supplémentaires | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| jus6 | Abaisser la majorité pénale à 16 ans | s'oppose | oui | https://marinetondelier.fr/s/livret-enfance-vf.pdf |
+| jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | soutient |  | https://marinetondelier.fr/s/livret-enfance-vf.pdf |
 | jus8 | Doubler le budget de la justice sur le quinquennat | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | log1 | Généraliser l'encadrement des loyers dans les zones tendues | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | log2 | Supprimer l'encadrement des loyers | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
@@ -995,7 +1016,7 @@
 | om3 | Maintenir les statuts actuels des territoires d'outre-mer | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | om4 | Supprimer l'octroi de mer | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | om5 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
-| om6 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | en partie |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| om6 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | soutient |  | https://lesecologistes.fr/document/2AcjE4uNcR8HVG7ZXes5ox/livret-etatprovidence.pdf |
 | om7 | Supprimer le droit du sol à Mayotte | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | om8 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | om9 | Renforcer l'aide aux billets d'avion entre les outre-mer et l'Hexagone | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
@@ -1017,6 +1038,8 @@
 | san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | sec1 | Recruter 10 000 policiers et gendarmes | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| sec10 | Dépénaliser l'usage personnel de toutes les drogues | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
+| sec11 | Maintenir l'usage de drogues comme un délit | s'oppose | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | soutient |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | sec3 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | s'oppose |  | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |
 | sec6 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | en partie | oui | https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf |

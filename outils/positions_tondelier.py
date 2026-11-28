@@ -145,3 +145,26 @@ P = {
     'trav8': (-1, S2, 'Supprimer les exonérations de cotisations inutiles car supérieures à 1,6 smic ou concernant les heures supplémentaires.', False, 'programme_pdf'),
     'trav9': (0.5, S2, 'Réduire les écarts de rémunération pour atteindre un écart de 1 à 20 dans les entreprises entre le salaire de dirigeants et le salaire médian', False, 'programme_pdf'),
 }
+
+# --- Relevé du 28/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'eco11': (1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine.", False, 'programme_pdf', '2026-11-28'),
+    'eco12': (-1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine.", True, 'programme_pdf', '2026-11-28'),
+    'eco13': (0.5, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', 'Adopter un « buy green and european act » pour privilégier entre 50 et 80 % de produits européens dans les marchés publics en fonction des filières.', True, 'programme_pdf', '2026-11-28'),
+    'eco14': (1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', 'Adopter un « buy green and european act » pour privilégier entre 50 et 80 % de produits européens dans les marchés publics en fonction des filières.', True, 'programme_pdf', '2026-11-28'),
+    'edu4': (0.5, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Réhabiliter le droit à des études supérieures en remplaçant ParcourSup et MonMaster par une vraie plateforme d'orientation", False, 'programme_pdf', '2026-11-28'),
+    'edu5': (-1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Réhabiliter le droit à des études supérieures en remplaçant ParcourSup et MonMaster par une vraie plateforme d'orientation", True, 'programme_pdf', '2026-11-28'),
+    'ecl12': (1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs.", False, 'programme_pdf', '2026-11-28'),
+    'ecl11': (-1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs.", True, 'programme_pdf', '2026-11-28'),
+    'sec10': (1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Dépénaliser l'usage, l'achat et la détention de toutes les drogues pour usage personnel", False, 'programme_pdf', '2026-11-28'),
+    'sec11': (-1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Dépénaliser l'usage, l'achat et la détention de toutes les drogues pour usage personnel", True, 'programme_pdf', '2026-11-28'),
+    'jus7': (1, 'https://marinetondelier.fr/s/livret-enfance-vf.pdf', "Porter l'âge de la responsabilité pénale à 14 ans, sans dérogation possible et en préservant l'excuse de minorité", False, 'programme_pdf', '2026-11-28'),
+    'jus6': (-1, 'https://marinetondelier.fr/s/livret-enfance-vf.pdf', "Porter l'âge de la responsabilité pénale à 14 ans, sans dérogation possible et en préservant l'excuse de minorité", True, 'programme_pdf', '2026-11-28'),
+    'eu11': (1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "La France est puissante dans le cadre d'une Europe fédérale et solidaire", True, 'programme_pdf', '2026-11-28'),
+    'eu10': (-1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "La France est puissante dans le cadre d'une Europe fédérale et solidaire", True, 'programme_pdf', '2026-11-28'),
+    'ins14': (1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Démocratiser le Sénat pour qu'il représente mieux les territoires sur une base régionale", False, 'programme_pdf', '2026-11-28'),
+    'ins13': (-1, 'https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf', "Démocratiser le Sénat pour qu'il représente mieux les territoires sur une base régionale", True, 'programme_pdf', '2026-11-28'),
+    # Valeur corrigée
+    'om6': (1, 'https://lesecologistes.fr/document/2AcjE4uNcR8HVG7ZXes5ox/livret-etatprovidence.pdf', "mettre en place un plan d'urgence de rénovation des canalisations, pour la gestion des eaux usées et la limitation des fuites", False, 'programme_pdf', '2026-11-28'),
+})

@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_tondelier.py`. Sources consultées le 2026-11-14.*
 
-**131 positions renseignées sur 172 mesures** (47 soutient, 37 en partie, 47 s'oppose) ; les 41 autres valent « ne se prononce pas » (aucun passage trouvé). 28 position(s) marquée(s) « à confirmer » ⚠.
+**147 positions renseignées sur 172 mesures** (55 soutient, 38 en partie, 54 s'oppose) ; les 25 autres valent « ne se prononce pas » (aucun passage trouvé). 38 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,10 +18,10 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | **S'oppose** | « Exiger le remboursement des aides en cas de non-respect des contreparties. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **S'oppose** ⚠ | « Exclure immédiatement les investissements liés à la transition écologique (énergies renouvelables, rénovation énergétique, transports collectifs et mobilités actives…) du calcul du déficit autorisé. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **Soutient** ⚠ | « Exclure immédiatement les investissements liés à la transition écologique (énergies renouvelables, rénovation énergétique, transports collectifs et mobilités actives…) du calcul du déficit autorisé. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient** | « Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** ⚠ | « Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « Adopter un « buy green and european act » pour privilégier entre 50 et 80 % de produits européens dans les marchés publics en fonction des filières. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** ⚠ | « Adopter un « buy green and european act » pour privilégier entre 50 et 80 % de produits européens dans les marchés publics en fonction des filières. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 
 ## 👷 Travail et emploi
 
@@ -86,8 +86,8 @@
 | Limiter les classes à 24 élèves en primaire | **Soutient en partie** | « La diminution des effectifs démographiques est l'occasion de diminuer radicalement le nombre d'élèves par classe » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Augmenter le salaire des enseignants de 15 % | **Soutient** | « Réhabiliter les métiers de l'Education nationale en augmentant les salaires des enseignant·es de 15 % en 5 ans » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
-| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | · | — |
-| Renforcer la sélection à l'entrée de l'université | · | — |
+| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient en partie** | « Réhabiliter le droit à des études supérieures en remplaçant ParcourSup et MonMaster par une vraie plateforme d'orientation » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Renforcer la sélection à l'entrée de l'université | **S'oppose** ⚠ | « Réhabiliter le droit à des études supérieures en remplaçant ParcourSup et MonMaster par une vraie plateforme d'orientation » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Rendre le service national universel obligatoire | · | — |
 | Réduire le financement public des écoles privées sous contrat | **Soutient** | « Diminuer et conditionner les subventions à l'enseignement privé. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Maintenir le financement public de l'enseignement privé sous contrat | **S'oppose** | « Diminuer et conditionner les subventions à l'enseignement privé. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** | « Soutenir fiscalement et réglementairement ces entreprises de la fabrication des composants à la maintenance dans les secteurs stratégiques des parcs éoliens offshore et terrestre » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Accélérer le développement de l'éolien et du solaire | **Soutient** | « Soutenir fiscalement et réglementairement ces entreprises de la fabrication des composants à la maintenance dans les secteurs stratégiques des parcs éoliens offshore et terrestre » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
-| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **S'oppose** ⚠ | « Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **Soutient** | « Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -161,7 +161,7 @@
 | Maintenir les statuts actuels des territoires d'outre-mer | **S'oppose** ⚠ | « Organiser un référendum local pour créer une collectivité unique en Guadeloupe. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Supprimer l'octroi de mer | **S'oppose** | « Réformer le bouclier-prix ainsi que le prélèvement et l'affectation de l'octroi de mer » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **Soutient en partie** | « Réformer le bouclier-prix ainsi que le prélèvement et l'affectation de l'octroi de mer » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient en partie** | « Mettre en place un plan eau adapté aux besoins locaux sur le long terme » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient** | « mettre en place un plan d'urgence de rénovation des canalisations, pour la gestion des eaux usées et la limitation des fuites » ([source](https://lesecologistes.fr/document/2AcjE4uNcR8HVG7ZXes5ox/livret-etatprovidence.pdf)) |
 | Supprimer le droit du sol à Mayotte | **S'oppose** | « Garantir l'application du droit du sol pour les enfants nés en France indépendamment de la situation des parents. Supprimer le régime dérogatoire à Mayotte » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | **Soutient** | « Garantir l'application du droit du sol pour les enfants nés en France indépendamment de la situation des parents. Supprimer le régime dérogatoire à Mayotte » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Renforcer l'aide aux billets d'avion entre les outre-mer et l'Hexagone | **Soutient en partie** ⚠ | « Réglementer les tarifs de desserte aérienne » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
@@ -193,8 +193,8 @@
 | Recréer une police de proximité | **Soutient en partie** ⚠ | « Mettre la priorité sur le renforcement des effectifs de terrain, formés à la médiation et à la prévention » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | **Soutient** | « Légaliser et encadrer la production, la vente et la consommation de cannabis » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Durcir les sanctions contre la consommation de stupéfiants | **S'oppose** | « Légaliser et encadrer la production, la vente et la consommation de cannabis » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Dépénaliser l'usage personnel de toutes les drogues | · | — |
-| Maintenir l'usage de drogues comme un délit | · | — |
+| Dépénaliser l'usage personnel de toutes les drogues | **Soutient** | « Dépénaliser l'usage, l'achat et la détention de toutes les drogues pour usage personnel » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Maintenir l'usage de drogues comme un délit | **S'oppose** ⚠ | « Dépénaliser l'usage, l'achat et la détention de toutes les drogues pour usage personnel » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 
 ## ⚖️ Justice
 
@@ -205,8 +205,8 @@
 | Calculer le montant des amendes routières en fonction des revenus | **Soutient en partie** ⚠ | « Indexer les amendes sur le revenu pour les crimes et délits les plus graves. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Maintenir des amendes routières forfaitaires identiques pour tous | **S'oppose** ⚠ | « Indexer les amendes sur le revenu pour les crimes et délits les plus graves. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Construire 20 000 places de prison supplémentaires | **S'oppose** | « Adopter un moratoire sur la construction de nouvelles places de prison en dehors de celles destinées à remplacer les prisons insalubres » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Abaisser la majorité pénale à 16 ans | · | — |
-| Maintenir la justice spécifique des mineurs et l'excuse de minorité | · | — |
+| Abaisser la majorité pénale à 16 ans | **S'oppose** ⚠ | « Porter l'âge de la responsabilité pénale à 14 ans, sans dérogation possible et en préservant l'excuse de minorité » ([source](https://marinetondelier.fr/s/livret-enfance-vf.pdf)) |
+| Maintenir la justice spécifique des mineurs et l'excuse de minorité | **Soutient** | « Porter l'âge de la responsabilité pénale à 14 ans, sans dérogation possible et en préservant l'excuse de minorité » ([source](https://marinetondelier.fr/s/livret-enfance-vf.pdf)) |
 | Doubler le budget de la justice sur le quinquennat | **Soutient en partie** ⚠ | « Créer 9000 postes de magistrats sur dix ans ainsi que 10 000 postes de greffiers et 7000 postes attachés de justice » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Créer une peine de perpétuité réelle, sans possibilité de libération | · | — |
 
@@ -237,8 +237,8 @@
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « Fournir du matériel militaire, y compris de capacités de frappe à longue portée et des moyens de défense antiaérienne pour protéger le ciel ukrainien » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** | « Fournir du matériel militaire, y compris de capacités de frappe à longue portée et des moyens de défense antiaérienne pour protéger le ciel ukrainien » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Sortir de la zone euro et revenir à une monnaie nationale | **S'oppose** ⚠ | « La France est puissante dans le cadre d'une Europe fédérale et solidaire » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Rester dans la zone euro | **Soutient** ⚠ | « La France est puissante dans le cadre d'une Europe fédérale et solidaire » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | **S'oppose** | « Renforcer les exigences éthiques pour aller travailler dans le privé en particulier dans des fonctions de plaidoyer » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | **Soutient** | « Renforcer les exigences éthiques pour aller travailler dans le privé en particulier dans des fonctions de plaidoyer » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Supprimer l'article 49.3 de la Constitution | **Soutient en partie** ⚠ | « Nous devons sortir de la crise de régime en préservant le cadre républicain et en adoptant un vrai régime parlementaire » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
+| Supprimer le Sénat | **S'oppose** ⚠ | « Démocratiser le Sénat pour qu'il représente mieux les territoires sur une base régionale » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Conserver le Sénat | **Soutient** | « Démocratiser le Sénat pour qu'il représente mieux les territoires sur une base régionale » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Changer de Constitution pour fonder une VIe République | · | — |
 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | · | — |

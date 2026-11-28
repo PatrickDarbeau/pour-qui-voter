@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_roussel.py`. Sources consultées le 2026-11-12.*
 
-**50 positions renseignées sur 172 mesures** (24 soutient, 10 en partie, 16 s'oppose) ; les 122 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
+**57 positions renseignées sur 172 mesures** (29 soutient, 11 en partie, 17 s'oppose) ; les 115 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -13,7 +13,7 @@
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
 | Baisser les impôts de production des entreprises | · | — |
-| Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
+| Publier la liste et le montant des aides publiques reçues par chaque entreprise | **Soutient en partie** ⚠ | « Les salariés et leurs élus doivent pouvoir vérifier à quoi ces aides ont servi » ([source](https://assets.nationbuilder.com/pcf/pages/45896/attachments/original/1795092820/document_1109_CommunisteS.pdf)) |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | **Soutient** | « conditionner ces aides à des conditions précises effectives de création d'emplois et de développement des territoires » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
@@ -27,12 +27,12 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Augmenter le SMIC de 10 % | · | — |
+| Augmenter le SMIC de 10 % | **Soutient** ⚠ | « Nous demandons de porter le SMIC à 2.200 euros brut » ([source](https://www.bfmtv.com/politique/elections/presidentielle/video-nous-demandons-de-porter-le-smic-a-2-200-euros-brut-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070513.html)) |
 | Réduire la durée légale du travail à 32 heures par semaine | · | — |
 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | · | — |
 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | · | — |
 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | · | — |
-| Indexer automatiquement les salaires sur l'inflation | · | — |
+| Indexer automatiquement les salaires sur l'inflation | **Soutient** ⚠ | « Il faut un coup de pouce sur le SMIC mais en même temps une indexation des salaires » ([source](https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-coup-de-pouce-sur-le-smic-mais-en-meme-temps-une-indexation-des-salaires-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070519.html)) |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | · | — |
 | Supprimer les cotisations salariales sur les heures supplémentaires | · | — |
 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | · | — |
@@ -131,8 +131,8 @@
 | Interdire le glyphosate en France | · | — |
 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | · | — |
 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | · | — |
-| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | · | — |
-| Soutenir les accords de libre-échange, dont celui avec le Mercosur | · | — |
+| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient** | « l'abandon de l'accord UE-Mercosur tel qu'il est proposé » ([source](https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf)) |
+| Soutenir les accords de libre-échange, dont celui avec le Mercosur | **S'oppose** ⚠ | « NON À L'ACCORD UE-MERCOSUR » ([source](https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf)) |
 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
 | Interdire la création de nouveaux élevages industriels intensifs | · | — |
 | Faciliter la construction de réserves d'eau pour l'irrigation | · | — |
@@ -184,13 +184,13 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Recruter 10 000 policiers et gendarmes | · | — |
+| Recruter 10 000 policiers et gendarmes | **Soutient** ⚠ | « 60 000 postes de "policiers, gendarmes et douaniers" de proximité » ([source](https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | **Soutient en partie** | « une institution indépendante doit permettre les recours contre tout abus » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | **S'oppose** | « Non à la loi de présomption de légitime défense » ([source](https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense)) |
 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **Soutient** ⚠ | « Non à la loi de présomption de légitime défense » ([source](https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense)) |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
-| Recréer une police de proximité | · | — |
+| Recréer une police de proximité | **Soutient** ⚠ | « 60 000 postes de "policiers, gendarmes et douaniers" de proximité » ([source](https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
 | Durcir les sanctions contre la consommation de stupéfiants | · | — |
 | Dépénaliser l'usage personnel de toutes les drogues | · | — |

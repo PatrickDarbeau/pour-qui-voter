@@ -98,3 +98,15 @@ P.update({
     'retr8': (0.5, 'https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf', 'Reconnaissance de la pénibilité et des longues carrières pour des départs à la retraite anticipés', False, 'programme_pdf', '2026-11-15'),
     'soli1': (1, 'https://www.fabienroussel2027.fr/affiche_blocage_des_prix', 'Blocage des prix', False, 'site_officiel', '2026-11-15'),
 })
+
+# --- Relevé du 28/11/2026 (complément) ---
+P.update({
+    # Positions nouvelles
+    'eco6': (0.5, 'https://assets.nationbuilder.com/pcf/pages/45896/attachments/original/1795092820/document_1109_CommunisteS.pdf', 'Les salariés et leurs élus doivent pouvoir vérifier à quoi ces aides ont servi', True, 'programme_pdf', '2026-11-28'),
+    'trav1': (1, 'https://www.bfmtv.com/politique/elections/presidentielle/video-nous-demandons-de-porter-le-smic-a-2-200-euros-brut-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070513.html', 'Nous demandons de porter le SMIC à 2.200 euros brut', True, 'presse', '2026-11-07'),
+    'trav6': (1, 'https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-coup-de-pouce-sur-le-smic-mais-en-meme-temps-une-indexation-des-salaires-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070519.html', 'Il faut un coup de pouce sur le SMIC mais en même temps une indexation des salaires', True, 'presse', '2026-11-07'),
+    'agri4': (1, 'https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf', "l'abandon de l'accord UE-Mercosur tel qu'il est proposé", False, 'programme_pdf', '2026-11-28'),
+    'agri5': (-1, 'https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf', "NON À L'ACCORD UE-MERCOSUR", True, 'programme_pdf', '2026-11-28'),
+    'sec1': (1, 'https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html', '60 000 postes de "policiers, gendarmes et douaniers" de proximité', True, 'presse', '2026-11-12'),
+    'sec7': (1, 'https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html', '60 000 postes de "policiers, gendarmes et douaniers" de proximité', True, 'presse', '2026-11-12'),
+})

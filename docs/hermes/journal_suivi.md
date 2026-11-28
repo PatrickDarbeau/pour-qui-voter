@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 28/11/2026 à 16:13. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 28/11/2026 à 16:59. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -14,10 +14,10 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | 2026-11-28 | philippot | relevé | `7132225ab909` | ✅ livré le 28/11 13:12 (45 Ko) | `2026-11-28_positions-philippot.md` | oui | 28/11/2026 : num2 ajoutée (pétition Pass numérique) ; autres positions inchangées — note n°11 |
 | 2026-11-28 | riner | relevé | `777462e8c6a5` | ✅ livré le 28/11 15:46 (28 Ko) | `2026-11-28_positions-riner.md` | oui | 28/11/2026 : eu8 et eu9 ajoutées (France 24, lu par lecteur web) ; jus5 (Libération inaccessible) et eco5 écartées — note n°12 |
 | 2026-11-28 | ruffin | relevé | `83248b690f82` | ✅ livré le 28/11 16:04 (48 Ko) | `2026-11-28_positions-ruffin.md` | oui | 28/11/2026 : 5 positions ajoutées (eco11, eco12, eco13, eco14, soli6) ; trav1 maintenue à 0,5 (R2) ; agri2 écartée (sans citation) — note n°12 |
-| 2026-11-28 | tondelier | relevé | `ddf3e3f9b5dd` | ⏳ en cours | `2026-11-28_positions-tondelier.md` | non | — |
-| 2026-11-28 | roussel | complément | `d6ec868e0223` | 🕒 en file (1ʳᵉ) | `2026-11-28_positions-roussel.md` | non | — |
-| 2026-11-28 | retailleau | complément | `8994747558a8` | 🕒 en file (2ᵉ) | `2026-11-28_positions-retailleau.md` | non | — |
-| 2026-11-28 | lisnard | complément | `c27e46db55b9` | 🕒 en file (3ᵉ) | `2026-11-28_positions-lisnard.md` | non | — |
+| 2026-11-28 | tondelier | relevé | `ddf3e3f9b5dd` | ✅ livré le 28/11 16:25 (61 Ko) | `2026-11-28_positions-tondelier.md` | oui | 28/11/2026 : 16 positions ajoutées, om6 corrigée (0,5 → 1) ; ins15/ins16 écartées (passage sous « première République écologique ») ; ancienne URL du programme conservée (nouvelle en 404) — note n°13 |
+| 2026-11-28 | roussel | complément | `d6ec868e0223` | ✅ livré le 28/11 16:43 (24 Ko) | `2026-11-28_positions-roussel.md` | oui | 28/11/2026 : 7 positions ajoutées (eco6, trav1, trav6, agri4, agri5, sec1, sec7) — note n°13 |
+| 2026-11-28 | retailleau | complément | `8994747558a8` | ⏳ en cours | `2026-11-28_positions-retailleau.md` | non | — |
+| 2026-11-28 | lisnard | complément | `c27e46db55b9` | 🕒 en file (1ʳᵉ) | `2026-11-28_positions-lisnard.md` | non | — |
 | 2026-11-21 | arthaud | relevé | `1626c0521f1c` | ✅ livré le 21/11 07:26 (32 Ko) | `2026-11-21_positions-arthaud.md` | oui | 27/11/2026 : 3 positions ajoutées (eco13, retr7, soli1) ; eco14, agri4, agri5, eu1, eu2 écartées (R3) ; source d'eco6 inchangée — note n°9 |
 | 2026-11-21 | asselineau | relevé | `3621c0735026` | ✅ livré le 21/11 08:05 (25 Ko) | `2026-11-21_positions-asselineau.md` | oui | 27/11/2026 : 8 positions ajoutées ; retraits de trav1, retr5, retr6, retr7 non retenus (liste toujours présente sur upr.fr/le-frexit) — note n°9 |
 | 2026-11-21 | dupont_aignan | relevé | `1942c2dd9be6` | ✅ livré le 21/11 08:45 (44 Ko) | `2026-11-21_positions-dupont-aignan.md` | oui | 27/11/2026 : 15 positions ajoutées ; eco10, retr1, retr4, san7, cult9, log3 écartées — note n°9 |

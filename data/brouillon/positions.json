@@ -7712,6 +7712,76 @@
       "a_confirmer": false
     },
     {
+      "candidat": "roussel",
+      "mesure": "eco6",
+      "valeur": 0.5,
+      "source_url": "https://assets.nationbuilder.com/pcf/pages/45896/attachments/original/1795092820/document_1109_CommunisteS.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Les salariés et leurs élus doivent pouvoir vérifier à quoi ces aides ont servi",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "trav1",
+      "valeur": 1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-demandons-de-porter-le-smic-a-2-200-euros-brut-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070513.html",
+      "source_type": "presse",
+      "source_date": "2026-11-07",
+      "citation": "Nous demandons de porter le SMIC à 2.200 euros brut",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "trav6",
+      "valeur": 1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-coup-de-pouce-sur-le-smic-mais-en-meme-temps-une-indexation-des-salaires-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070519.html",
+      "source_type": "presse",
+      "source_date": "2026-11-07",
+      "citation": "Il faut un coup de pouce sur le SMIC mais en même temps une indexation des salaires",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "agri4",
+      "valeur": 1,
+      "source_url": "https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "l'abandon de l'accord UE-Mercosur tel qu'il est proposé",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "agri5",
+      "valeur": -1,
+      "source_url": "https://assets.nationbuilder.com/pcf/pages/36789/attachments/original/1768386321/document_-_tract_Mercosur.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "NON À L'ACCORD UE-MERCOSUR",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "sec1",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+      "source_type": "presse",
+      "source_date": "2026-11-12",
+      "citation": "60 000 postes de \"policiers, gendarmes et douaniers\" de proximité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "sec7",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+      "source_type": "presse",
+      "source_date": "2026-11-12",
+      "citation": "60 000 postes de \"policiers, gendarmes et douaniers\" de proximité",
+      "a_confirmer": true
+    },
+    {
       "candidat": "ruffin",
       "mesure": "agri1",
       "valeur": 0.5,
@@ -9194,11 +9264,11 @@
     {
       "candidat": "tondelier",
       "mesure": "om6",
-      "valeur": 0.5,
-      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/2AcjE4uNcR8HVG7ZXes5ox/livret-etatprovidence.pdf",
       "source_type": "programme_pdf",
-      "source_date": "2026-11-14",
-      "citation": "Mettre en place un plan eau adapté aux besoins locaux sur le long terme",
+      "source_date": "2026-11-28",
+      "citation": "mettre en place un plan d'urgence de rénovation des canalisations, pour la gestion des eaux usées et la limitation des fuites",
       "a_confirmer": false
     },
     {
@@ -9630,6 +9700,166 @@
       "source_date": "2026-11-14",
       "citation": "Réduire les écarts de rémunération pour atteindre un écart de 1 à 20 dans les entreprises entre le salaire de dirigeants et le salaire médian",
       "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "eco11",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "eco12",
+      "valeur": -1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "eco13",
+      "valeur": 0.5,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Adopter un « buy green and european act » pour privilégier entre 50 et 80 % de produits européens dans les marchés publics en fonction des filières.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "eco14",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Adopter un « buy green and european act » pour privilégier entre 50 et 80 % de produits européens dans les marchés publics en fonction des filières.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "edu4",
+      "valeur": 0.5,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Réhabiliter le droit à des études supérieures en remplaçant ParcourSup et MonMaster par une vraie plateforme d'orientation",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "edu5",
+      "valeur": -1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Réhabiliter le droit à des études supérieures en remplaçant ParcourSup et MonMaster par une vraie plateforme d'orientation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "ecl12",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "ecl11",
+      "valeur": -1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "sec10",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Dépénaliser l'usage, l'achat et la détention de toutes les drogues pour usage personnel",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "sec11",
+      "valeur": -1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Dépénaliser l'usage, l'achat et la détention de toutes les drogues pour usage personnel",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "jus7",
+      "valeur": 1,
+      "source_url": "https://marinetondelier.fr/s/livret-enfance-vf.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Porter l'âge de la responsabilité pénale à 14 ans, sans dérogation possible et en préservant l'excuse de minorité",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "jus6",
+      "valeur": -1,
+      "source_url": "https://marinetondelier.fr/s/livret-enfance-vf.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Porter l'âge de la responsabilité pénale à 14 ans, sans dérogation possible et en préservant l'excuse de minorité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "eu11",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "La France est puissante dans le cadre d'une Europe fédérale et solidaire",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "eu10",
+      "valeur": -1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "La France est puissante dans le cadre d'une Europe fédérale et solidaire",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "ins14",
+      "valeur": 1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Démocratiser le Sénat pour qu'il représente mieux les territoires sur une base régionale",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "tondelier",
+      "mesure": "ins13",
+      "valeur": -1,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "Démocratiser le Sénat pour qu'il représente mieux les territoires sur une base régionale",
+      "a_confirmer": true
     },
     {
       "candidat": "zemmour",
