@@ -84,3 +84,24 @@ P.update({
     'soli3': (-1, 'https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes', "Une baisse de taxe générale profite d'abord aux plus aisés", False, 'site_officiel', '2026-11-15'),
     'trav4': (1, 'https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards', 'Gabriel Attal veut la reprendre dès le début du mandat', False, 'site_officiel', '2026-11-15'),
 })
+
+# --- Relevé du 21/11/2026 (complément, exécuté le 28/11) ---
+P.update({
+    # Positions nouvelles
+    'san7': (1, 'https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau', "Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures", False, 'site_officiel', '2026-11-21'),
+    'san8': (-1, 'https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau', "C'est un aboutissement. C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français", True, 'site_officiel', '2026-11-21'),
+    'soli4': (1, 'https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci', "rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA", False, 'site_officiel', '2026-11-21'),
+    'soli5': (-1, 'https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci', "rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA", True, 'site_officiel', '2026-11-21'),
+    'imm7': (-1, 'https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social', "une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen", False, 'site_officiel', '2026-11-21'),
+    'jus5': (0.5, 'https://attalpresident.fr/actualites/gabriel-attal-services-publics-ecole-justice-logement-franceinfo', "la suppression du juge de l'application des peines et des réductions automatiques de peine, ainsi que la construction de nouvelles places de prison", False, 'site_officiel', '2026-11-21'),
+    'jus8': (0.5, 'https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers', 'Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement', True, 'site_officiel', '2026-11-21'),
+    'edu4': (-1, 'https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement', "Supprimer Parcoursup ne ferait pas mieux réussir les lycéens dans l'enseignement supérieur", False, 'site_officiel', '2026-11-21'),
+    'agri8': (0.5, 'https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles', "Un soutien aux petites retenues d'eau agricoles, intégrées au paysage", False, 'site_officiel', '2026-11-21'),
+})
+
+# --- Relevé du 21/11/2026 : sources officielles trouvées (« à confirmer » levés), valeurs inchangées ---
+P.update({
+    'retr4': (-1, 'https://attalpresident.fr/programme/mesures/retraite-duree-cotisation', "Supprimer l'âge légal de départ et ne garder que la durée de cotisation", False, 'site_officiel', '2026-08-27'),
+    'ins14': (1, 'https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes', "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs", False, 'site_officiel', '2026-08-02'),
+    'ins13': (-1, 'https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes', "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs", True, 'site_officiel', '2026-08-02'),
+})

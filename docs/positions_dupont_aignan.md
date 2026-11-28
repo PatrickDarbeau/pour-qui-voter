@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_dupont_aignan.py`. Sources consultées le 2026-11-14.*
 
-**100 positions renseignées sur 172 mesures** (48 soutient, 24 en partie, 28 s'oppose) ; les 72 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
+**112 positions renseignées sur 172 mesures** (54 soutient, 26 en partie, 32 s'oppose) ; les 60 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -16,8 +16,8 @@
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | **Soutient** | « Accorder un crédit d'impôt production pour les entreprises qui réinvestissent leurs bénéfices sur le sol français. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
-| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient en partie** ⚠ | « il est possible d'économiser 40 milliards par an au terme des 5 ans » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
-| Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
+| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient** | « LE DÉFICIT PUBLIC RETOMBE À 3% DÈS 2030 » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)) |
+| Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « Assainir les finances publiques sans faire souffrir les Français » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI). » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI). » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient** | « Adopter un "BUY French ACT" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
@@ -32,7 +32,7 @@
 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | · | — |
 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | · | — |
 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | · | — |
-| Indexer automatiquement les salaires sur l'inflation | · | — |
+| Indexer automatiquement les salaires sur l'inflation | **Soutient en partie** ⚠ | « Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)) |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | **Soutient en partie** | « Nous favoriserons la cogestion en réduisant l'impôt sur les sociétés pour toute entreprise qui attribuera un pourcentage des sièges aux salariés » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Supprimer les cotisations salariales sur les heures supplémentaires | **Soutient** | « Cette défiscalisation concernera les cotisations salariales (le net sera égal au brut). » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | · | — |
@@ -61,7 +61,7 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** | « Supprimer l'Aide Médicale d'État (AME) et mettre en place dans chaque département un dispensaire d'urgence pour les étrangers en situation irrégulière » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** | « Supprimer l'Aide Médicale d'État (AME) et mettre en place dans chaque département un dispensaire d'urgence pour les étrangers en situation irrégulière » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
-| Légaliser une aide active à mourir strictement encadrée | · | — |
+| Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Debout la France rappelle son attachement à la protection de la vie, de la conception à la mort naturelle » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** | « Doubler le nombre d'unités de soins palliatifs (USP) afin d'améliorer la prise en charge de la douleur » ([source](https://www.debout-la-france.fr/projet/dependance-fin-de-vie/)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 
@@ -75,9 +75,9 @@
 | Conditionner le RSA à 15 heures d'activité par semaine | **Soutient en partie** | « Conditionner l'accès aux aides sociales à la volonté d'insertion dans la société » ([source](https://www.debout-la-france.fr/projet/sante/)) |
 | Verser le RSA sans obligation d'activité | · | — |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
-| Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
+| Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | **Soutient en partie** | « Revaloriser l'Allocation aux Adultes Handicapés (AAH) d'environ 300 euros pour les personnes en situation de handicap lourd, afin de l'aligner sur le seuil de pauvreté » ([source](https://www.debout-la-france.fr/projet/handicap/)) |
 | Encadrer les prix d'un panier de produits alimentaires de base | · | — |
-| Verser les allocations familiales dès le premier enfant | · | — |
+| Verser les allocations familiales dès le premier enfant | **Soutient** | « Multiplier par 2 le plafond de revenu pour toucher les allocations familiales, les ouvrir dès le premier enfant » ([source](https://www.debout-la-france.fr/projet/retraites/)) |
 
 ## 🎓 Éducation et jeunesse
 
@@ -86,7 +86,7 @@
 | Limiter les classes à 24 élèves en primaire | · | — |
 | Augmenter le salaire des enseignants de 15 % | **Soutient** | « Augmenter de 15 % en 4 ans les salaires nets des professeurs. » ([source](https://www.debout-la-france.fr/projet/instruction-publique/)) |
 | Rendre l'uniforme obligatoire à l'école | **Soutient** | « Uniforme obligatoire, niveau de langage minimum et vouvoiement. » ([source](https://www.debout-la-france.fr/projet/instruction-publique/)) |
-| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **S'oppose** | « Réformer le système Parcoursup afin de le rendre équitable et transparent. » ([source](https://www.debout-la-france.fr/projet/instruction-publique/)) |
+| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient** ⚠ | « Suppression de Parcoursup » ([source](https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/)) |
 | Renforcer la sélection à l'entrée de l'université | · | — |
 | Rendre le service national universel obligatoire | **Soutient** | « Instaurer un service national civique obligatoire de trois mois avec option militaire d'une année » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)) |
 | Réduire le financement public des écoles privées sous contrat | · | — |
@@ -97,7 +97,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Porter le budget de la culture à 1 % du budget de l'État | · | — |
+| Porter le budget de la culture à 1 % du budget de l'État | **Soutient** | « Renforcer la Francophonie (1 Md/an) et consacrer 1% du budget à la culture. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)) |
 | Privatiser une partie de l'audiovisuel public | · | — |
 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | **Soutient en partie** | « Division par 2 du budget de 4 milliards à 2 milliards. » ([source](https://www.debout-la-france.fr/projet/culture-patrimoine/)) |
 | Limiter à un seul grand média (télévision, radio ou presse nationale) le nombre de médias détenus par une même personne | · | — |
@@ -119,7 +119,7 @@
 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | **S'oppose** | « Sortant du marché européen de fixation du prix de l'électricité. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | **Soutient** | « Rétablissant le monopole de production et de distribution d'EDF. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** | « Rétablissant le monopole de production et de distribution d'EDF. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
-| Instaurer un moratoire sur les nouvelles éoliennes | **Soutient en partie** | « Supprimer les aides de l'État à l'installations des éoliennes et des panneaux solaires en annulant le décret sur la PPE3 » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
+| Instaurer un moratoire sur les nouvelles éoliennes | **Soutient** | « Stopper les projets éoliens qui produisent une énergie intermittente pour un coût faramineux » ([source](https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/)) |
 | Accélérer le développement de l'éolien et du solaire | **S'oppose** | « Supprimer les aides de l'État à l'installations des éoliennes et des panneaux solaires en annulant le décret sur la PPE3 » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient** | « Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE. » ([source](https://www.debout-la-france.fr/projet/transport-automobilistes/)) |
 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE. » ([source](https://www.debout-la-france.fr/projet/transport-automobilistes/)) |
@@ -142,8 +142,8 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Généraliser l'encadrement des loyers dans les zones tendues | · | — |
-| Supprimer l'encadrement des loyers | · | — |
+| Généraliser l'encadrement des loyers dans les zones tendues | **S'oppose** ⚠ | « L'encadrement des loyers ne sert à rien » ([source](https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708)) |
+| Supprimer l'encadrement des loyers | **Soutient en partie** ⚠ | « L'encadrement des loyers est utile un an ou deux et puis après il dissuade les gens de louer » ([source](https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708)) |
 | Construire 150 000 logements sociaux par an | · | — |
 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | **Soutient en partie** | « Adapter la loi Solidarité et renouvellement urbain (SRU) en incluant les logements en accession sociale dans le quota des logements sociaux. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)) |
 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
@@ -159,7 +159,7 @@
 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | **Soutient en partie** | « Favoriser la concurrence dans la distribution afin de lutter contre la vie chère. » ([source](https://www.debout-la-france.fr/projet/outre-mer/)) |
 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | **Soutient en partie** ⚠ | « s'il y a un Outre-mer qui veut être indépendant, on fait un référendum, cela ne me choque pas » ([source](https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html)) |
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
-| Supprimer l'octroi de mer | · | — |
+| Supprimer l'octroi de mer | **Soutient en partie** | « Le remplacer par une TVA pour les produits importés de l'Hexagone et de l'Union européenne ne concurrençant pas la production locale » ([source](https://www.debout-la-france.fr/projet/outre-mer/)) |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **Soutient en partie** | « Le conserver quand il y a des productions locales. » ([source](https://www.debout-la-france.fr/projet/outre-mer/)) |
 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient** ⚠ | « C'est à l'État de reprendre l'eau potable […] je suis prêt à mettre un milliard d'euros sur la table » ([source](https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html)) |
 | Supprimer le droit du sol à Mayotte | **Soutient** | « Supprimer le droit du sol via un référendum, tout en maintenant la possibilité de devenir Français par naturalisation. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
@@ -170,9 +170,9 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Interdire l'accès aux réseaux sociaux aux moins de 15 ans | · | — |
-| Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
-| Garantir le droit à l'anonymat en ligne | · | — |
+| Interdire l'accès aux réseaux sociaux aux moins de 15 ans | **S'oppose** | « La sécurité des enfants mérite mieux que des effets d'annonce faisant croire qu'on les protégera en interdisant les réseaux sociaux » ([source](https://www.debout-la-france.fr/actualite/communique-la-protection-de-nos-enfants-se-joue-sur-le-terrain/)) |
+| Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | **S'oppose** ⚠ | « Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales » ([source](https://www.debout-la-france.fr/projet/affaires-europeennes/)) |
+| Garantir le droit à l'anonymat en ligne | **Soutient** | « Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales » ([source](https://www.debout-la-france.fr/projet/affaires-europeennes/)) |
 | Interdire la reconnaissance faciale dans l'espace public | **Soutient en partie** ⚠ | « aucune raison sécuritaire, pandémique, climatique, ne doit astreindre l'individu à une surveillance omniprésente de ses faits et gestes » ([source](https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/)) |
 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | · | — |
 | Augmenter la taxe sur les grandes entreprises du numérique | **Soutient en partie** | « Créant une taxe sur l'exploitation des données personnelles (recettes supplémentaires de 5 milliards d'euros par an au terme de 5 ans) » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |

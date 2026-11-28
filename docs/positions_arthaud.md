@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_arthaud.py`. Sources consultées le 2026-11-14.*
 
-**32 positions renseignées sur 172 mesures** (11 soutient, 2 en partie, 19 s'oppose) ; les 140 autres valent « ne se prononce pas » (aucun passage trouvé). 24 position(s) marquée(s) « à confirmer » ⚠.
+**35 positions renseignées sur 172 mesures** (11 soutient, 2 en partie, 22 s'oppose) ; les 137 autres valent « ne se prononce pas » (aucun passage trouvé). 26 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -121,7 +121,7 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **S'oppose** ⚠ | « C’est déjà céder aux desiderata des constructeurs automobiles, qui veulent continuer à produire des voitures thermiques » ([source](https://www.lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html)) |
 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
 ## 🚜 Agriculture et alimentation
@@ -143,7 +143,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Généraliser l'encadrement des loyers dans les zones tendues | · | — |
-| Supprimer l'encadrement des loyers | · | — |
+| Supprimer l'encadrement des loyers | **S'oppose** ⚠ | « Ils avaient déposé une ribambelle d’amendements pour tenter de faire obstruction au nom de la liberté des propriétaires, une liberté de pressurer sans limite les locataires. » ([source](https://www.lutte-ouvriere.org/journal/article/loyers-loi-soucieuse-proprietaires-210175.html)) |
 | Construire 150 000 logements sociaux par an | **Soutient en partie** ⚠ | « planifier la construction ou la rénovation du nombre de logements nécessaires à l'échelle de la société » ([source](https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir)) |
 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
@@ -187,7 +187,7 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
+| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **S'oppose** | « Loi « permis de tuer » : impunité policière renforcée » ([source](https://www.lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html)) |
 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |

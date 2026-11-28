@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_philippot.py`. Sources consultées le 2026-11-14.*
 
-**74 positions renseignées sur 172 mesures** (31 soutient, 18 en partie, 25 s'oppose) ; les 98 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
+**75 positions renseignées sur 172 mesures** (31 soutient, 18 en partie, 26 s'oppose) ; les 97 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -171,7 +171,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | **S'oppose** | « notre refus ABSOLU d'interdire, de censurer les réseaux sociaux » ([source](https://les-patriotes.fr/macron-veut-interdire-les-reseaux-sociaux-on-refuse/)) |
-| Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
+| Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | **S'oppose** | « l'obligation de fournir une pièce d'identité pour accéder à ses réseaux sociaux » ([source](https://les-patriotes.fr/fuite-de-donnees-letat-doit-immediatement-annuler-la-facturation-electronique-et-le-pass-numerique-prevus-en-septembre-2026/)) |
 | Garantir le droit à l'anonymat en ligne | · | — |
 | Interdire la reconnaissance faciale dans l'espace public | **Soutient** | « Refusons totalement la reconnaissance faciale et le crédit social en France » ([source](https://les-patriotes.fr/non-a-la-reconnaissance-faciale-et-au-credit-social-en-france/)) |
 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | **S'oppose** | « Refusons totalement la reconnaissance faciale et le crédit social en France » ([source](https://les-patriotes.fr/non-a-la-reconnaissance-faciale-et-au-credit-social-en-france/)) |

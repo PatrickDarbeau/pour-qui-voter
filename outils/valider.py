@@ -18,7 +18,10 @@ PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "j
                     # Actualisation du 15/11/2026, examinées le 26/11/2026, validées par l'éditeur le 27/11/2026
                     ("lisnard", "eco7"), ("philippe", "jus6"), ("melenchon", "eu1"),
                     # Troisième option (R4), validée par l'éditeur le 27/11/2026
-                    ("lepen", "eco11")}
+                    ("lepen", "eco11"),
+                    # Position intermédiaire explicite (octroi de mer conservé ou remplacé selon la production
+                    # locale), examinée le 28/11/2026, à valider par l'éditeur (note n°11)
+                    ("dupont_aignan", "om4")}
 
 
 def valider(pack):

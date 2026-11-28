@@ -2684,6 +2684,36 @@
       "a_confirmer": true
     },
     {
+      "candidat": "arthaud",
+      "mesure": "ecl11",
+      "valeur": -1,
+      "source_url": "https://www.lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-09-17",
+      "citation": "C’est déjà céder aux desiderata des constructeurs automobiles, qui veulent continuer à produire des voitures thermiques",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "arthaud",
+      "mesure": "log2",
+      "valeur": -1,
+      "source_url": "https://www.lutte-ouvriere.org/journal/article/loyers-loi-soucieuse-proprietaires-210175.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Ils avaient déposé une ribambelle d’amendements pour tenter de faire obstruction au nom de la liberté des propriétaires, une liberté de pressurer sans limite les locataires.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "arthaud",
+      "mesure": "sec4",
+      "valeur": -1,
+      "source_url": "https://www.lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-25",
+      "citation": "Loi « permis de tuer » : impunité policière renforcée",
+      "a_confirmer": false
+    },
+    {
       "candidat": "asselineau",
       "mesure": "agri3",
       "valeur": 0.5,
@@ -3087,11 +3117,11 @@
       "candidat": "attal",
       "mesure": "retr4",
       "valeur": -1,
-      "source_url": "https://attalpresident.fr/programme",
+      "source_url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Les petites pensions protégées, et l'âge légal remplacé par la durée de cotisation",
-      "a_confirmer": true
+      "source_date": "2026-08-27",
+      "citation": "Supprimer l'âge légal de départ et ne garder que la durée de cotisation",
+      "a_confirmer": false
     },
     {
       "candidat": "attal",
@@ -3327,21 +3357,21 @@
       "candidat": "attal",
       "mesure": "ins13",
       "valeur": -1,
-      "source_url": "https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une",
-      "source_type": "presse",
-      "source_date": "2026-11-15",
-      "citation": "ramener le nombre de députés à 350",
+      "source_url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-02",
+      "citation": "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
       "a_confirmer": true
     },
     {
       "candidat": "attal",
       "mesure": "ins14",
       "valeur": 1,
-      "source_url": "https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une",
-      "source_type": "presse",
-      "source_date": "2026-11-15",
-      "citation": "Notre Parlement est trop pléthorique pour bien fonctionner",
-      "a_confirmer": true
+      "source_url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-02",
+      "citation": "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+      "a_confirmer": false
     },
     {
       "candidat": "attal",
@@ -3494,6 +3524,96 @@
       "a_confirmer": true
     },
     {
+      "candidat": "attal",
+      "mesure": "san7",
+      "valeur": 1,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "san8",
+      "valeur": -1,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "C'est un aboutissement. C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "soli4",
+      "valeur": 1,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "soli5",
+      "valeur": -1,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "imm7",
+      "valeur": -1,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "jus5",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-services-publics-ecole-justice-logement-franceinfo",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "la suppression du juge de l'application des peines et des réductions automatiques de peine, ainsi que la construction de nouvelles places de prison",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "jus8",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "edu4",
+      "valeur": -1,
+      "source_url": "https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Supprimer Parcoursup ne ferait pas mieux réussir les lycéens dans l'enseignement supérieur",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "agri8",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-21",
+      "citation": "Un soutien aux petites retenues d'eau agricoles, intégrées au paysage",
+      "a_confirmer": false
+    },
+    {
       "candidat": "dupont_aignan",
       "mesure": "agri3",
       "valeur": 1,
@@ -3636,11 +3756,11 @@
     {
       "candidat": "dupont_aignan",
       "mesure": "ecl9",
-      "valeur": 0.5,
-      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
-      "source_type": "programme_pdf",
-      "source_date": "2026-11-14",
-      "citation": "Supprimer les aides de l'État à l'installations des éoliennes et des panneaux solaires en annulant le décret sur la PPE3",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "Stopper les projets éoliens qui produisent une énergie intermittente pour un coût faramineux",
       "a_confirmer": false
     },
     {
@@ -3696,12 +3816,12 @@
     {
       "candidat": "dupont_aignan",
       "mesure": "eco9",
-      "valeur": 0.5,
-      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
       "source_type": "programme_pdf",
-      "source_date": "2026-11-14",
-      "citation": "il est possible d'économiser 40 milliards par an au terme des 5 ans",
-      "a_confirmer": true
+      "source_date": "2026-11-16",
+      "citation": "LE DÉFICIT PUBLIC RETOMBE À 3% DÈS 2030",
+      "a_confirmer": false
     },
     {
       "candidat": "dupont_aignan",
@@ -3726,12 +3846,12 @@
     {
       "candidat": "dupont_aignan",
       "mesure": "edu4",
-      "valeur": -1,
-      "source_url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-14",
-      "citation": "Réformer le système Parcoursup afin de le rendre équitable et transparent.",
-      "a_confirmer": false
+      "source_date": "2026-10-20",
+      "citation": "Suppression de Parcoursup",
+      "a_confirmer": true
     },
     {
       "candidat": "dupont_aignan",
@@ -4491,6 +4611,126 @@
       "source_type": "programme_pdf",
       "source_date": "2026-11-21",
       "citation": "L'esprit de la Ve République a été trahi par les partis",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "eco10",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-12",
+      "citation": "Assainir les finances publiques sans faire souffrir les Français",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "trav6",
+      "valeur": 0.5,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-16",
+      "citation": "Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "san7",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-01-02",
+      "citation": "Debout la France rappelle son attachement à la protection de la vie, de la conception à la mort naturelle",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "soli7",
+      "valeur": 0.5,
+      "source_url": "https://www.debout-la-france.fr/projet/handicap/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Revaloriser l'Allocation aux Adultes Handicapés (AAH) d'environ 300 euros pour les personnes en situation de handicap lourd, afin de l'aligner sur le seuil de pauvreté",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "soli9",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/projet/retraites/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Multiplier par 2 le plafond de revenu pour toucher les allocations familiales, les ouvrir dès le premier enfant",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "cult1",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-16",
+      "citation": "Renforcer la Francophonie (1 Md/an) et consacrer 1% du budget à la culture.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "log1",
+      "valeur": -1,
+      "source_url": "https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708",
+      "source_type": "interview",
+      "source_date": "2026-11-24",
+      "citation": "L'encadrement des loyers ne sert à rien",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "log2",
+      "valeur": 0.5,
+      "source_url": "https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708",
+      "source_type": "interview",
+      "source_date": "2026-11-24",
+      "citation": "L'encadrement des loyers est utile un an ou deux et puis après il dissuade les gens de louer",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "om4",
+      "valeur": 0.5,
+      "source_url": "https://www.debout-la-france.fr/projet/outre-mer/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Le remplacer par une TVA pour les produits importés de l'Hexagone et de l'Union européenne ne concurrençant pas la production locale",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "num1",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/actualite/communique-la-protection-de-nos-enfants-se-joue-sur-le-terrain/",
+      "source_type": "site_officiel",
+      "source_date": "2026-07-22",
+      "citation": "La sécurité des enfants mérite mieux que des effets d'annonce faisant croire qu'on les protégera en interdisant les réseaux sociaux",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "num3",
+      "valeur": 1,
+      "source_url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "num2",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales",
       "a_confirmer": true
     },
     {
@@ -8702,6 +8942,16 @@
       "source_date": "2026-11-21",
       "citation": "suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux",
       "a_confirmer": true
+    },
+    {
+      "candidat": "philippot",
+      "mesure": "num2",
+      "valeur": -1,
+      "source_url": "https://les-patriotes.fr/fuite-de-donnees-letat-doit-immediatement-annuler-la-facturation-electronique-et-le-pass-numerique-prevus-en-septembre-2026/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "l'obligation de fournir une pièce d'identité pour accéder à ses réseaux sociaux",
+      "a_confirmer": false
     },
     {
       "candidat": "retailleau",

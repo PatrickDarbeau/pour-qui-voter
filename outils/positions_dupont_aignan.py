@@ -134,3 +134,24 @@ P.update({
     'ins15': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf', "L'esprit de la Ve République a été trahi par les partis", True, 'programme_pdf', '2026-11-21'),
     'ins16': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf', "L'esprit de la Ve République a été trahi par les partis", True, 'programme_pdf', '2026-11-21'),
 })
+
+# --- Relevé du 28/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'eco10': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf', 'Assainir les finances publiques sans faire souffrir les Français', True, 'programme_pdf', '2026-11-12'),
+    'trav6': (0.5, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf', "Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation", True, 'programme_pdf', '2026-11-16'),
+    'san7': (-1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf', 'Debout la France rappelle son attachement à la protection de la vie, de la conception à la mort naturelle', True, 'programme_pdf', '2026-01-02'),
+    'soli7': (0.5, 'https://www.debout-la-france.fr/projet/handicap/', "Revaloriser l'Allocation aux Adultes Handicapés (AAH) d'environ 300 euros pour les personnes en situation de handicap lourd, afin de l'aligner sur le seuil de pauvreté", False, 'site_officiel', '2026-11-28'),
+    'soli9': (1, 'https://www.debout-la-france.fr/projet/retraites/', 'Multiplier par 2 le plafond de revenu pour toucher les allocations familiales, les ouvrir dès le premier enfant', False, 'site_officiel', '2026-11-28'),
+    'cult1': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf', 'Renforcer la Francophonie (1 Md/an) et consacrer 1% du budget à la culture.', False, 'programme_pdf', '2026-11-16'),
+    'log1': (-1, 'https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708', "L'encadrement des loyers ne sert à rien", True, 'interview', '2026-11-24'),
+    'log2': (0.5, 'https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708', "L'encadrement des loyers est utile un an ou deux et puis après il dissuade les gens de louer", True, 'interview', '2026-11-24'),
+    'om4': (0.5, 'https://www.debout-la-france.fr/projet/outre-mer/', "Le remplacer par une TVA pour les produits importés de l'Hexagone et de l'Union européenne ne concurrençant pas la production locale", False, 'site_officiel', '2026-11-28'),
+    'num1': (-1, 'https://www.debout-la-france.fr/actualite/communique-la-protection-de-nos-enfants-se-joue-sur-le-terrain/', "La sécurité des enfants mérite mieux que des effets d'annonce faisant croire qu'on les protégera en interdisant les réseaux sociaux", False, 'site_officiel', '2026-07-22'),
+    'num3': (1, 'https://www.debout-la-france.fr/projet/affaires-europeennes/', "Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales", False, 'site_officiel', '2026-11-28'),
+    'num2': (-1, 'https://www.debout-la-france.fr/projet/affaires-europeennes/', "Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales", True, 'site_officiel', '2026-11-28'),
+    # Valeurs corrigées
+    'eco9': (1, 'https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf', 'LE DÉFICIT PUBLIC RETOMBE À 3% DÈS 2030', False, 'programme_pdf', '2026-11-16'),
+    'edu4': (1, 'https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/', 'Suppression de Parcoursup', True, 'site_officiel', '2026-10-20'),
+    'ecl9': (1, 'https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/', 'Stopper les projets éoliens qui produisent une énergie intermittente pour un coût faramineux', False, 'site_officiel', '2026-11-27'),
+})

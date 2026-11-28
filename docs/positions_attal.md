@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_attal.py`. Sources consultées le 2026-11-12.*
 
-**50 positions renseignées sur 172 mesures** (20 soutient, 8 en partie, 22 s'oppose) ; les 122 autres valent « ne se prononce pas » (aucun passage trouvé). 28 position(s) marquée(s) « à confirmer » ⚠.
+**59 positions renseignées sur 172 mesures** (22 soutient, 11 en partie, 26 s'oppose) ; les 113 autres valent « ne se prononce pas » (aucun passage trouvé). 29 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -44,7 +44,7 @@
 | Abaisser l'âge légal de départ à la retraite à 62 ans | **S'oppose** ⚠ | « Année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites » ([source](https://attalpresident.fr/programme/mesures/aucune-hausse-impots)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | · | — |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | · | — |
-| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** ⚠ | « Les petites pensions protégées, et l'âge légal remplacé par la durée de cotisation » ([source](https://attalpresident.fr/programme)) |
+| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « Supprimer l'âge légal de départ et ne garder que la durée de cotisation » ([source](https://attalpresident.fr/programme/mesures/retraite-duree-cotisation)) |
 | Introduire une part de capitalisation dans le financement des retraites | **Soutient** | « Introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition » ([source](https://attalpresident.fr/programme/mesures/capitalisation-startups)) |
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « La retraite par répartition ne peut plus reposer sur le seul rapport entre actifs et retraités » ([source](https://attalpresident.fr/programme/mesures/capitalisation-startups)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
-| Légaliser une aide active à mourir strictement encadrée | · | — |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
+| Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
+| Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** ⚠ | « C'est un aboutissement. C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
@@ -72,8 +72,8 @@
 | Bloquer les prix des carburants en période de forte inflation | **S'oppose** ⚠ | « Des aides directes plutôt que des baisses de taxes [sur les carburants] » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | **Soutient** | « Une baisse de taxe générale profite d'abord aux plus aisés » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | **S'oppose** | « Une baisse de taxe générale profite d'abord aux plus aisés » ([source](https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)) |
-| Conditionner le RSA à 15 heures d'activité par semaine | · | — |
-| Verser le RSA sans obligation d'activité | · | — |
+| Conditionner le RSA à 15 heures d'activité par semaine | **Soutient** | « rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA » ([source](https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci)) |
+| Verser le RSA sans obligation d'activité | **S'oppose** ⚠ | « rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA » ([source](https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci)) |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
 | Encadrer les prix d'un panier de produits alimentaires de base | · | — |
@@ -86,7 +86,7 @@
 | Limiter les classes à 24 élèves en primaire | **Soutient** | « moins d'élèves par classe notamment en primaire où nous devons viser moins de 20 élèves par classe » ([source](https://attalpresident.fr/programme/education)) |
 | Augmenter le salaire des enseignants de 15 % | **Soutient en partie** | « 200 à 500 euros nets de plus par mois pour les enseignants » ([source](https://attalpresident.fr/programme/education)) |
 | Rendre l'uniforme obligatoire à l'école | · | — |
-| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | · | — |
+| Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **S'oppose** | « Supprimer Parcoursup ne ferait pas mieux réussir les lycéens dans l'enseignement supérieur » ([source](https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement)) |
 | Renforcer la sélection à l'entrée de l'université | · | — |
 | Rendre le service national universel obligatoire | · | — |
 | Réduire le financement public des écoles privées sous contrat | · | — |
@@ -135,7 +135,7 @@
 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | **S'oppose** | « Refuser le traité Mercosur » ([source](https://attalpresident.fr/programme)) |
 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
 | Interdire la création de nouveaux élevages industriels intensifs | · | — |
-| Faciliter la construction de réserves d'eau pour l'irrigation | · | — |
+| Faciliter la construction de réserves d'eau pour l'irrigation | **Soutient en partie** | « Un soutien aux petites retenues d'eau agricoles, intégrées au paysage » ([source](https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles)) |
 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | · | — |
 
 ## 🏠 Logement et territoires
@@ -204,10 +204,10 @@
 | Développer les peines alternatives à la prison | · | — |
 | Calculer le montant des amendes routières en fonction des revenus | · | — |
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
-| Construire 20 000 places de prison supplémentaires | · | — |
+| Construire 20 000 places de prison supplémentaires | **Soutient en partie** | « la suppression du juge de l'application des peines et des réductions automatiques de peine, ainsi que la construction de nouvelles places de prison » ([source](https://attalpresident.fr/actualites/gabriel-attal-services-publics-ecole-justice-logement-franceinfo)) |
 | Abaisser la majorité pénale à 16 ans | **Soutient en partie** ⚠ | « Ouvrir la comparution immédiate aux mineurs récidivistes » ([source](https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs)) |
 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | **S'oppose** ⚠ | « Les mineurs de 2026 ne sont plus ceux de 1945, mais le droit, lui, n'a pas bougé » ([source](https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs)) |
-| Doubler le budget de la justice sur le quinquennat | · | — |
+| Doubler le budget de la justice sur le quinquennat | **Soutient en partie** ⚠ | « Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement » ([source](https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers)) |
 | Créer une peine de perpétuité réelle, sans possibilité de libération | **Soutient en partie** | « Instaurer la perpétuité réelle pour les prédateurs sexuels en série » ([source](https://attalpresident.fr/programme)) |
 
 ## 🧭 Immigration
@@ -220,7 +220,7 @@
 | Régulariser les travailleurs sans papiers dans les métiers en tension | · | — |
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | · | — |
 | Durcir les conditions du regroupement familial | **Soutient** | « Durcir les exigences de revenus, de logement et de durée de résidence pour demander le regroupement familial » ([source](https://attalpresident.fr/programme/mesures/durcir-regroupement-familial)) |
-| Réserver certaines prestations sociales aux Français (« priorité nationale ») | · | — |
+| Réserver certaines prestations sociales aux Français (« priorité nationale ») | **S'oppose** | « une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen » ([source](https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social)) |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | · | — |
 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | · | — |
 
@@ -256,7 +256,7 @@
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | · | — |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
 | Supprimer l'article 49.3 de la Constitution | · | — |
-| Supprimer le Sénat | **S'oppose** ⚠ | « ramener le nombre de députés à 350 » ([source](https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une)) |
-| Conserver le Sénat | **Soutient** ⚠ | « Notre Parlement est trop pléthorique pour bien fonctionner » ([source](https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une)) |
+| Supprimer le Sénat | **S'oppose** ⚠ | « Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs » ([source](https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes)) |
+| Conserver le Sénat | **Soutient** | « Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs » ([source](https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes)) |
 | Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « le Président de la République doit rester notre clé de voûte » ([source](https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php)) |
 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** ⚠ | « Cessons de croire au mythe de l'homme providentiel et acceptons de partager le pouvoir » ([source](https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php)) |

@@ -26,3 +26,9 @@
 2026-11-21_positions-riner.md | 27/11/2026 | eco5 écartée (aucune mesure) ; 4 positions inchangées — note n°9
 2026-11-21_positions-lepen.md | 28/11/2026 | 6 positions ajoutées (san5, san6, log3, log4, log5, om6), 4 « à confirmer » levés (eco13, retr4, retr5, retr6 : page officielle retraites du 24/11), retr8 resourcée — note n°10
 2026-11-21_positions-zemmour.md | 28/11/2026 | 13 positions ajoutées (eco9, eco10, imm1, retr1-3, retr5, retr6, eu6, eu8, eu9, num2, num3), toutes « à confirmer » ; san1 écartée (déduction) ; plan Knafo non attribué (à arbitrer) — note n°10
+2026-11-21_positions-attal.md | 28/11/2026 | 9 positions ajoutées (san7, san8, soli4, soli5, imm7, jus5, jus8, edu4, agri8) ; « à confirmer » levés pour retr4 et ins14 seulement (les autres citations ne nomment pas la mesure) — note n°11
+2026-11-23_veille-zemmour-riner.md | 28/11/2026 | meeting de Toulon : num2/num3 déjà saisies (note n°10), autres annonces hors catalogue ; Riner sans site ni programme — note n°11
+2026-11-28_positions-arthaud.md | 28/11/2026 | 3 positions ajoutées (sec4, log2, ecl11) ; eco11 écartée (déduction) — note n°11
+2026-11-28_positions-asselineau.md | 28/11/2026 | aucune position nouvelle ; trav1, retr5, retr6, retr7 rétablies par Hermès (déjà conservées le 27/11) — note n°11
+2026-11-28_positions-dupont-aignan.md | 28/11/2026 | 12 positions ajoutées ; eco9, ecl9 (0,5 → 1) et edu4 (−1 → 1) corrigées ; retr1, retr4 (Le Monde), cult9, log3 écartées ; paire om4/om5 à valider — note n°11
+2026-11-28_positions-philippot.md | 28/11/2026 | num2 ajoutée (pétition Pass numérique) ; autres positions inchangées — note n°11

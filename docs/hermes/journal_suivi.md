@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 28/11/2026 à 11:07. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 28/11/2026 à 14:02. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -8,16 +8,16 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 
 | Semaine du | Candidat | Mode | Tâche | Statut chez Hermès | Livrable | Rapatrié | Suite donnée |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28 | arthaud | relevé | `c29ff2a1adee` | 🕒 en file (2ᵉ) | `2026-11-28_positions-arthaud.md` | non | — |
-| 2026-11-28 | asselineau | relevé | `59d1052225b8` | 🕒 en file (3ᵉ) | `2026-11-28_positions-asselineau.md` | non | — |
-| 2026-11-28 | dupont_aignan | relevé | `af7a1f1e4267` | 🕒 en file (4ᵉ) | `2026-11-28_positions-dupont-aignan.md` | non | — |
-| 2026-11-28 | philippot | relevé | `7132225ab909` | 🕒 en file (5ᵉ) | `2026-11-28_positions-philippot.md` | non | — |
-| 2026-11-28 | riner | relevé | `777462e8c6a5` | 🕒 en file (6ᵉ) | `2026-11-28_positions-riner.md` | non | — |
-| 2026-11-28 | ruffin | relevé | `83248b690f82` | 🕒 en file (7ᵉ) | `2026-11-28_positions-ruffin.md` | non | — |
-| 2026-11-28 | tondelier | relevé | `ddf3e3f9b5dd` | 🕒 en file (8ᵉ) | `2026-11-28_positions-tondelier.md` | non | — |
-| 2026-11-28 | roussel | complément | `d6ec868e0223` | 🕒 en file (9ᵉ) | `2026-11-28_positions-roussel.md` | non | — |
-| 2026-11-28 | retailleau | complément | `8994747558a8` | 🕒 en file (10ᵉ) | `2026-11-28_positions-retailleau.md` | non | — |
-| 2026-11-28 | lisnard | complément | `c27e46db55b9` | 🕒 en file (11ᵉ) | `2026-11-28_positions-lisnard.md` | non | — |
+| 2026-11-28 | arthaud | relevé | `c29ff2a1adee` | ✅ livré le 28/11 12:10 (37 Ko) | `2026-11-28_positions-arthaud.md` | oui | 28/11/2026 : 3 positions ajoutées (sec4, log2, ecl11) ; eco11 écartée (déduction) — note n°11 |
+| 2026-11-28 | asselineau | relevé | `59d1052225b8` | ✅ livré le 28/11 12:24 (30 Ko) | `2026-11-28_positions-asselineau.md` | oui | 28/11/2026 : aucune position nouvelle ; trav1, retr5, retr6, retr7 rétablies par Hermès (déjà conservées le 27/11) — note n°11 |
+| 2026-11-28 | dupont_aignan | relevé | `af7a1f1e4267` | ✅ livré le 28/11 12:53 (68 Ko) | `2026-11-28_positions-dupont-aignan.md` | oui | 28/11/2026 : 12 positions ajoutées ; eco9, ecl9 (0,5 → 1) et edu4 (−1 → 1) corrigées ; retr1, retr4 (Le Monde), cult9, log3 écartées ; paire om4/om5 à valider — note n°11 |
+| 2026-11-28 | philippot | relevé | `7132225ab909` | ✅ livré le 28/11 13:12 (45 Ko) | `2026-11-28_positions-philippot.md` | oui | 28/11/2026 : num2 ajoutée (pétition Pass numérique) ; autres positions inchangées — note n°11 |
+| 2026-11-28 | riner | relevé | `777462e8c6a5` | 🕒 en file (1ʳᵉ) | `2026-11-28_positions-riner.md` | non | — |
+| 2026-11-28 | ruffin | relevé | `83248b690f82` | 🕒 en file (2ᵉ) | `2026-11-28_positions-ruffin.md` | non | — |
+| 2026-11-28 | tondelier | relevé | `ddf3e3f9b5dd` | 🕒 en file (3ᵉ) | `2026-11-28_positions-tondelier.md` | non | — |
+| 2026-11-28 | roussel | complément | `d6ec868e0223` | 🕒 en file (4ᵉ) | `2026-11-28_positions-roussel.md` | non | — |
+| 2026-11-28 | retailleau | complément | `8994747558a8` | 🕒 en file (5ᵉ) | `2026-11-28_positions-retailleau.md` | non | — |
+| 2026-11-28 | lisnard | complément | `c27e46db55b9` | 🕒 en file (6ᵉ) | `2026-11-28_positions-lisnard.md` | non | — |
 | 2026-11-21 | arthaud | relevé | `1626c0521f1c` | ✅ livré le 21/11 07:26 (32 Ko) | `2026-11-21_positions-arthaud.md` | oui | 27/11/2026 : 3 positions ajoutées (eco13, retr7, soli1) ; eco14, agri4, agri5, eu1, eu2 écartées (R3) ; source d'eco6 inchangée — note n°9 |
 | 2026-11-21 | asselineau | relevé | `3621c0735026` | ✅ livré le 21/11 08:05 (25 Ko) | `2026-11-21_positions-asselineau.md` | oui | 27/11/2026 : 8 positions ajoutées ; retraits de trav1, retr5, retr6, retr7 non retenus (liste toujours présente sur upr.fr/le-frexit) — note n°9 |
 | 2026-11-21 | dupont_aignan | relevé | `1942c2dd9be6` | ✅ livré le 21/11 08:45 (44 Ko) | `2026-11-21_positions-dupont-aignan.md` | oui | 27/11/2026 : 15 positions ajoutées ; eco10, retr1, retr4, san7, cult9, log3 écartées — note n°9 |
@@ -27,7 +27,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | 2026-11-21 | tondelier | relevé | `05068c3a694a` | ❓ inconnu de la file | `2026-11-21_positions-tondelier.md` | non | — |
 | 2026-11-21 | lepen | complément | `f5332741bb0e` | ✅ livré le 28/11 10:42 (21 Ko) | `2026-11-21_positions-lepen.md` | oui | 28/11/2026 : 6 positions ajoutées (san5, san6, log3, log4, log5, om6), 4 « à confirmer » levés (eco13, retr4, retr5, retr6 : page officielle retraites du 24/11), retr8 resourcée — note n°10 |
 | 2026-11-21 | zemmour | complément | `ac2223d0a067` | ✅ livré le 28/11 11:02 (22 Ko) | `2026-11-21_positions-zemmour.md` | oui | 28/11/2026 : 13 positions ajoutées (eco9, eco10, imm1, retr1-3, retr5, retr6, eu6, eu8, eu9, num2, num3), toutes « à confirmer » ; san1 écartée (déduction) ; plan Knafo non attribué (à arbitrer) — note n°10 |
-| 2026-11-21 | attal | complément | `76d6ba743ab3` | ⏳ en cours | `2026-11-21_positions-attal.md` | non | — |
+| 2026-11-21 | attal | complément | `76d6ba743ab3` | ✅ livré le 28/11 11:31 (37 Ko) | `2026-11-21_positions-attal.md` | oui | 28/11/2026 : 9 positions ajoutées (san7, san8, soli4, soli5, imm7, jus5, jus8, edu4, agri8) ; « à confirmer » levés pour retr4 et ins14 seulement (les autres citations ne nomment pas la mesure) — note n°11 |
 | 2026-11-14 | arthaud | relevé | `50bc66beb2f7` | ✅ livré le 14/11 00:38 (24 Ko) | `2026-11-14_positions-arthaud.md` | oui | 14/11/2026 : 33 citations vérifiées à la source ; 31 positions saisies (Mercosur agri4/agri5 retirées : renvoi dos à dos, pas une position) — note n°5 |
 | 2026-11-14 | asselineau | relevé | `526df27b9342` | ✅ livré le 14/11 01:03 (18 Ko) | `2026-11-14_positions-asselineau.md` | oui | 14/11/2026 : 23 citations vérifiées ; 23 positions saisies — note n°5 |
 | 2026-11-14 | dupont_aignan | relevé | `ffea624618ca` | ✅ livré le 14/11 01:36 (35 Ko) | `2026-11-14_positions-dupont-aignan.md` | oui | 14/11/2026 : 85 positions saisies ; 4 écartées (eco10, san7 : citation introuvable ; retr1, retr4 : Le Monde payant, non vérifiable) — note n°5 |
@@ -42,7 +42,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | Échéance | Tâche | Libellé | Mise en file | Livrable(s) | Suite donnée |
 |---|---|---|---|---|---|
 | 2026-11-18 09:00 | `ea3775d1e075` | PQV-veille-2026-11-18 | 2026-11-18 09:00 | `2026-11-18_veille-lepen-riner.md` | 27/11/2026 : retraites du RN : retr8 ajoutée (−1), citations de retr1/retr5/retr6 actualisées (presse, « à confirmer ») ; retr7 non trouvée ; Riner sans site ni programme — note n°9 |
-| 2026-11-23 09:00 | `1bb4f9f59174` | PQV-veille-2026-11-23 | 2026-11-23 09:00 | 🕒 en file (1ʳᵉ) | — |
+| 2026-11-23 09:00 | `1bb4f9f59174` | PQV-veille-2026-11-23 | 2026-11-23 09:00 | `2026-11-23_veille-zemmour-riner.md` | 28/11/2026 : meeting de Toulon : num2/num3 déjà saisies (note n°10), autres annonces hors catalogue ; Riner sans site ni programme — note n°11 |
 | 2026-11-15 07:00 | `ab0d6ebc3c32` | PQV-actualisation-2026-11-15-lepen | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | 26/11/2026 : synthèse lue ; arbitrages listés dans la note n°8 — note n°8 |
 | 2026-11-15 07:00 | `7efe6ab510c7` | PQV-actualisation-2026-11-15-zemmour | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | 26/11/2026 : synthèse lue ; arbitrages listés dans la note n°8 — note n°8 |
 | 2026-11-15 07:00 | `db1afd1406fe` | PQV-actualisation-2026-11-15-attal | 2026-11-15 07:00 | `2026-11-15_veille-actualisation.md` | 26/11/2026 : synthèse lue ; arbitrages listés dans la note n°8 — note n°8 |

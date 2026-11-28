@@ -2,11 +2,12 @@
 
 *Généré par `python outils/hermes_envoi.py` le 28/11/2026 (données 2026.11.28-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
-## arthaud — Nathalie Arthaud (32 positions sur 172 mesures)
+## arthaud — Nathalie Arthaud (35 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
 | ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-ecologie |
+| ecl11 | Autoriser la vente de voitures thermiques neuves après 2035 | s'oppose | oui | https://www.lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html |
 | eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | s'oppose | oui | https://www.lutte-ouvriere.org/journal/article/salon-made-in-france-foire-candidats-209976.html |
 | eco5 | Baisser les impôts de production des entreprises | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | eco6 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
@@ -23,6 +24,7 @@
 | imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | s'oppose |  | https://www.lutte-ouvriere.org/portail/qui-sommes-nous/travailleurs-francais-immigres-laissons-diviser-164193 |
 | imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | soutient | oui | https://www.lutte-ouvriere.org/portail/qui-sommes-nous/travailleurs-francais-immigres-laissons-diviser-164193 |
 | imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
+| log2 | Supprimer l'encadrement des loyers | s'oppose | oui | https://www.lutte-ouvriere.org/journal/article/loyers-loi-soucieuse-proprietaires-210175.html |
 | log3 | Construire 150 000 logements sociaux par an | en partie | oui | https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose |  | https://www.lutte-ouvriere.org/portail/breves/retraites-campagne-grand-patronat-197487.html |
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
@@ -31,6 +33,7 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | soutient | oui | https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html |
 | san1 | Recruter 20 000 soignants à l'hôpital public | soutient | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
+| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://www.lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | soutient | oui | https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | s'oppose | oui | https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html |
 | trav1 | Augmenter le SMIC de 10 % | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
@@ -75,7 +78,7 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | en partie |  | https://upr.fr/le-frexit |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://upr.fr/le-frexit |
 
-## attal — Gabriel Attal (50 positions sur 172 mesures)
+## attal — Gabriel Attal (59 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -84,6 +87,7 @@
 | agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | en partie |  | https://attalpresident.fr/programme/mesures/prix-planchers-agricoles |
 | agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | soutient |  | https://attalpresident.fr/programme |
 | agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | s'oppose |  | https://attalpresident.fr/programme |
+| agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | en partie |  | https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | soutient |  | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://attalpresident.fr/programme/mesures/plan-messmer-2 |
@@ -98,6 +102,7 @@
 | eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | soutient |  | https://attalpresident.fr/programme |
 | edu1 | Limiter les classes à 24 élèves en primaire | soutient |  | https://attalpresident.fr/programme/education |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://attalpresident.fr/programme/education |
+| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | s'oppose |  | https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement |
 | eu1 | Renforcer l'intégration européenne | soutient | oui | https://attalpresident.fr/programme/frontieres |
 | eu10 | Sortir de la zone euro et revenir à une monnaie nationale | s'oppose | oui | https://doc.parti.re/2026/Discours_Europe.pdf |
 | eu11 | Rester dans la zone euro | soutient | oui | https://doc.parti.re/2026/Discours_Europe.pdf |
@@ -106,31 +111,38 @@
 | eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient |  | https://attalpresident.fr/programme/frontieres |
 | eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | s'oppose | oui | https://attalpresident.fr/programme/frontieres |
 | imm6 | Durcir les conditions du regroupement familial | soutient |  | https://attalpresident.fr/programme/mesures/durcir-regroupement-familial |
+| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | s'oppose |  | https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie | oui | https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle |
-| ins13 | Supprimer le Sénat | s'oppose | oui | https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une |
-| ins14 | Conserver le Sénat | soutient | oui | https://www.cnews.fr/france/2026-08-14/reduction-du-nombre-de-parlementaires-gabriel-attal-reprend-et-ajuste-une |
+| ins13 | Supprimer le Sénat | s'oppose | oui | https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes |
+| ins14 | Conserver le Sénat | soutient |  | https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes |
 | ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php |
 | ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient | oui | https://www.sudouest.fr/politique/gabriel-attal/gabriel-attal-propose-d-inscrire-un-principe-de-non-regression-societale-dans-la-constitution-26028283.php |
+| jus5 | Construire 20 000 places de prison supplémentaires | en partie |  | https://attalpresident.fr/actualites/gabriel-attal-services-publics-ecole-justice-logement-franceinfo |
 | jus6 | Abaisser la majorité pénale à 16 ans | en partie | oui | https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs |
 | jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose | oui | https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs |
+| jus8 | Doubler le budget de la justice sur le quinquennat | en partie | oui | https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers |
 | jus9 | Créer une peine de perpétuité réelle, sans possibilité de libération | en partie |  | https://attalpresident.fr/programme |
 | log1 | Généraliser l'encadrement des loyers dans les zones tendues | s'oppose |  | https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement |
 | num1 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | soutient |  | https://attalpresident.fr/programme/education |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose | oui | https://attalpresident.fr/programme/mesures/aucune-hausse-impots |
-| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose | oui | https://attalpresident.fr/programme |
+| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://attalpresident.fr/programme/mesures/retraite-duree-cotisation |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://attalpresident.fr/programme/mesures/capitalisation-startups |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://attalpresident.fr/programme/mesures/capitalisation-startups |
 | retr9 | Créer un régime de retraite universel par points | soutient | oui | https://www.capital.fr/votre-retraite/pas-d-age-de-depart-la-capitalisation-gabriel-attal-presente-son-programme-pour-les-retraites-1529629 |
+| san7 | Légaliser une aide active à mourir strictement encadrée | soutient |  | https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau |
+| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | s'oppose | oui | https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | s'oppose | oui | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
 | soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | soutient |  | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | s'oppose |  | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
+| soli4 | Conditionner le RSA à 15 heures d'activité par semaine | soutient |  | https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci |
+| soli5 | Verser le RSA sans obligation d'activité | s'oppose | oui | https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci |
 | trav1 | Augmenter le SMIC de 10 % | s'oppose | oui | https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi |
 | trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose | oui | https://attalpresident.fr/programme/travail-salaires |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://attalpresident.fr/programme/travail-salaires |
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient |  | https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://attalpresident.fr/programme/travail-salaires |
 
-## dupont_aignan — Nicolas Dupont-Aignan (100 positions sur 172 mesures)
+## dupont_aignan — Nicolas Dupont-Aignan (112 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -138,6 +150,7 @@
 | agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/01/Agriculture-2026_01-08_Livret.pdf |
 | agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/01/Agriculture-2026_01-08_Livret.pdf |
 | agri6 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/01/Agriculture-2026_01-08_Livret.pdf |
+| cult1 | Porter le budget de la culture à 1 % du budget de l'État | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf |
 | cult3 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | en partie |  | https://www.debout-la-france.fr/projet/culture-patrimoine/ |
 | cult6 | Supprimer le pass Culture | soutient |  | https://www.debout-la-france.fr/projet/culture-patrimoine/ |
 | cult7 | Maintenir et étendre le pass Culture | s'oppose |  | https://www.debout-la-france.fr/projet/culture-patrimoine/ |
@@ -151,8 +164,9 @@
 | ecl6 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
-| ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | soutient |  | https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/ |
 | eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
+| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
 | eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
 | eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
@@ -160,10 +174,10 @@
 | eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
-| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | en partie | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf |
 | edu2 | Augmenter le salaire des enseignants de 15 % | soutient |  | https://www.debout-la-france.fr/projet/instruction-publique/ |
 | edu3 | Rendre l'uniforme obligatoire à l'école | soutient |  | https://www.debout-la-france.fr/projet/instruction-publique/ |
-| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | s'oppose |  | https://www.debout-la-france.fr/projet/instruction-publique/ |
+| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | soutient | oui | https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/ |
 | edu6 | Rendre le service national universel obligatoire | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf |
 | edu8 | Maintenir le financement public de l'enseignement privé sous contrat | soutient | oui | https://www.debout-la-france.fr/projet/instruction-publique/ |
 | eu1 | Renforcer l'intégration européenne | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf |
@@ -201,10 +215,15 @@
 | jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Justice-2026_06-10_Livret.pdf |
 | jus8 | Doubler le budget de la justice sur le quinquennat | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Justice-2026_06-10_Livret.pdf |
 | jus9 | Créer une peine de perpétuité réelle, sans possibilité de libération | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/06/Justice-2026_06-10_Livret.pdf |
+| log1 | Généraliser l'encadrement des loyers dans les zones tendues | s'oppose | oui | https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708 |
+| log2 | Supprimer l'encadrement des loyers | en partie | oui | https://www.pap.fr/actualites/nicolas-dupont-aignan-linterdiction-de-la-location-est-debile/a32708 |
 | log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf |
 | log6 | Faire revenir les autoroutes concédées dans le giron de l'État | soutient |  | https://www.debout-la-france.fr/projet/transport-automobilistes/ |
 | log7 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | s'oppose | oui | https://www.debout-la-france.fr/projet/transport-automobilistes/ |
 | log8 | Garantir un service public de base à moins de 30 minutes de chaque habitant | en partie |  | https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/ |
+| num1 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | s'oppose |  | https://www.debout-la-france.fr/actualite/communique-la-protection-de-nos-enfants-se-joue-sur-le-terrain/ |
+| num2 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | s'oppose | oui | https://www.debout-la-france.fr/projet/affaires-europeennes/ |
+| num3 | Garantir le droit à l'anonymat en ligne | soutient |  | https://www.debout-la-france.fr/projet/affaires-europeennes/ |
 | num4 | Interdire la reconnaissance faciale dans l'espace public | en partie | oui | https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/ |
 | num6 | Augmenter la taxe sur les grandes entreprises du numérique | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | num7 | Privilégier les logiciels libres dans les administrations | soutient |  | https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/ |
@@ -212,6 +231,7 @@
 | num9 | Héberger les données publiques sensibles uniquement chez des prestataires européens | soutient |  | https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/ |
 | om1 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | en partie |  | https://www.debout-la-france.fr/projet/outre-mer/ |
 | om2 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | en partie | oui | https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html |
+| om4 | Supprimer l'octroi de mer | en partie |  | https://www.debout-la-france.fr/projet/outre-mer/ |
 | om5 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | en partie |  | https://www.debout-la-france.fr/projet/outre-mer/ |
 | om6 | Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | soutient | oui | https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html |
 | om7 | Supprimer le droit du sol à Mayotte | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
@@ -224,6 +244,7 @@
 | san3 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | soutient |  | https://www.debout-la-france.fr/projet/sante/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
+| san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf |
 | san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | soutient |  | https://www.debout-la-france.fr/projet/dependance-fin-de-vie/ |
 | sec1 | Recruter 10 000 policiers et gendarmes | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
 | sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
@@ -231,7 +252,10 @@
 | soli1 | Bloquer les prix des carburants en période de forte inflation | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | soli4 | Conditionner le RSA à 15 heures d'activité par semaine | en partie |  | https://www.debout-la-france.fr/projet/sante/ |
+| soli7 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | en partie |  | https://www.debout-la-france.fr/projet/handicap/ |
+| soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://www.debout-la-france.fr/projet/retraites/ |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
+| trav6 | Indexer automatiquement les salaires sur l'inflation | en partie | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf |
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 
@@ -607,7 +631,7 @@
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://www.edouardphilippe.fr/programme/travail |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.edouardphilippe.fr/programme/travail |
 
-## philippot — Florian Philippot (74 positions sur 172 mesures)
+## philippot — Florian Philippot (75 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -662,6 +686,7 @@
 | log7 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | log8 | Garantir un service public de base à moins de 30 minutes de chaque habitant | en partie | oui | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | num1 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | s'oppose |  | https://les-patriotes.fr/macron-veut-interdire-les-reseaux-sociaux-on-refuse/ |
+| num2 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | s'oppose |  | https://les-patriotes.fr/fuite-de-donnees-letat-doit-immediatement-annuler-la-facturation-electronique-et-le-pass-numerique-prevus-en-septembre-2026/ |
 | num4 | Interdire la reconnaissance faciale dans l'espace public | soutient |  | https://les-patriotes.fr/non-a-la-reconnaissance-faciale-et-au-credit-social-en-france/ |
 | num5 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | s'oppose |  | https://les-patriotes.fr/non-a-la-reconnaissance-faciale-et-au-credit-social-en-france/ |
 | num7 | Privilégier les logiciels libres dans les administrations | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |

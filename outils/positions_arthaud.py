@@ -61,3 +61,11 @@ P.update({
     'retr7': (1, 'https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html', 'il faut au moins 2 200 euros, y compris pour les retraités, les chômeurs et les personnes en invalidité', True, 'site_officiel', '2026-11-21'),
     'soli1': (1, 'https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html', 'obliger Total à vendre son carburant à prix coûtant', True, 'site_officiel', '2026-11-21'),
 })
+
+# --- Relevé du 28/11/2026 ---
+P.update({
+    # Positions nouvelles
+    'ecl11': (-1, 'https://www.lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html', 'C’est déjà céder aux desiderata des constructeurs automobiles, qui veulent continuer à produire des voitures thermiques', True, 'site_officiel', '2025-09-17'),
+    'log2': (-1, 'https://www.lutte-ouvriere.org/journal/article/loyers-loi-soucieuse-proprietaires-210175.html', 'Ils avaient déposé une ribambelle d’amendements pour tenter de faire obstruction au nom de la liberté des propriétaires, une liberté de pressurer sans limite les locataires.', True, 'site_officiel', '2026-11-28'),
+    'sec4': (-1, 'https://www.lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html', 'Loi « permis de tuer » : impunité policière renforcée', False, 'site_officiel', '2026-11-25'),
+})

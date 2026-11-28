@@ -95,3 +95,9 @@ P.update({
     'ins13': (1, 'https://les-patriotes.fr/notre-charte-des-patriotes/', 'suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux', False, 'site_officiel', '2026-11-21'),
     'ins14': (-1, 'https://les-patriotes.fr/notre-charte-des-patriotes/', 'suppression du Sénat, des Conseils économiques, sociaux et environnementaux, des Conseils régionaux', True, 'site_officiel', '2026-11-21'),
 })
+
+# --- Relevé du 28/11/2026 ---
+P.update({
+    # Position nouvelle
+    'num2': (-1, 'https://les-patriotes.fr/fuite-de-donnees-letat-doit-immediatement-annuler-la-facturation-electronique-et-le-pass-numerique-prevus-en-septembre-2026/', "l'obligation de fournir une pièce d'identité pour accéder à ses réseaux sociaux", False, 'site_officiel', '2026-11-28'),
+})
