@@ -36,6 +36,8 @@ def positions_actuelles():
          f"*Généré par `python outils/hermes_envoi.py` le {date.today().strftime('%d/%m/%Y')} (données {pack['version']}). "
          "Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*", ""]
     for c in sorted(pack["candidats"], key=lambda x: x["nom"]):
+        if c.get("statut") == "retire":   # candidature retirée : plus de relevé
+            continue
         ps = sorted((p for p in pack["positions"] if p["candidat"] == c["id"] and p["valeur"] != 0), key=lambda p: p["mesure"])
         L += [f"## {c['id']} — {c['prenom']} {c['nom']} ({len(ps)} positions sur {len(mes)} mesures)", ""]
         if not ps:

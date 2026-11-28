@@ -55,9 +55,14 @@ def valider(pack):
         o = m.get("opposee_a")
         if o and o not in mesures:
             erreurs.append(f"Mesure {m['id']} : mesure opposée inconnue {o}")
+    retires = set()
     for c in pack["candidats"]:
         if not c.get("nom"):
             erreurs.append(f"Candidat {c['id']} : nom vide")
+        if c.get("statut") == "retire":
+            retires.add(c["id"])
+            if not (c.get("retrait") or {}).get("date"):
+                alertes.append(f"Candidat {c['id']} : candidature retirée sans date de retrait")
 
     vues = set()
     for p in pack["positions"]:
@@ -93,7 +98,7 @@ def valider(pack):
 
     # Couverture : chaque candidat devrait se prononcer sur chaque mesure active
     actives = {m["id"] for m in pack["mesures"] if m.get("actif", True)}
-    for c in candidats:
+    for c in candidats - retires:   # une candidature retirée n'est plus complétée
         exprimees = {p["mesure"] for p in pack["positions"] if p["candidat"] == c and p["valeur"] != 0}
         taux = len(exprimees & actives) / len(actives) if actives else 0
         if taux < 0.5:
@@ -105,6 +110,8 @@ def valider(pack):
         q = st.get("qualifies") or []
         if len(q) != 2 or len(set(q)) != 2 or not set(q) <= candidats:
             erreurs.append("Second tour actif : il faut exactement deux candidats qualifiés, différents et existants")
+        elif set(q) & retires:
+            erreurs.append("Second tour actif : un candidat qualifié a le statut « retire »")
     for t in themes:
         n = sum(1 for m in pack["mesures"] if m["theme"] == t)
         if n < 2:

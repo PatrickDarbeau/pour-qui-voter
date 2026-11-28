@@ -415,6 +415,10 @@ a.carte.elimine { opacity: .5; filter: grayscale(.7); }
 
 /* Candidats dont les positions ne sont pas encore saisies */
 .en-attente { border-left: 4px solid #b9a36a; }
+/* Candidatures retirées : fiche consultable, hors classement */
+.retrait { border-left: 4px solid var(--tampon); }
+a.carte.retire { opacity: .6; filter: grayscale(.8); }
+a.carte.retire:hover, a.carte.retire:focus-visible { opacity: 1; filter: none; }
 
 /* Consigne d'étape (1 priorités, 2 questionnaire, 3 résultats) */
 .consigne { display: flex; align-items: center; gap: .7rem; margin: .2rem 0 1rem; padding: .6rem .9rem;

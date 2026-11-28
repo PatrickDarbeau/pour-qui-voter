@@ -590,7 +590,15 @@
       "site_officiel": "https://debout.fr",
       "pages_programme": [],
       "programme_url": null,
-      "statut": "declare",
+      "statut": "retire",
+      "retrait": {
+        "date": "2026-11-21",
+        "motif": "Candidature retirée le 21 novembre 2026 par communiqué, après l'échec de son projet de primaire de toute la gauche. Ne soutient aucun autre candidat.",
+        "sources": [
+          "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+          "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature"
+        ]
+      },
       "derniere_collecte": null,
       "sources_profil": [
         "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
@@ -637,6 +645,43 @@
       "consulte_le": "2026-11-12",
       "a_verifier": [
         "Positions relevées le 14/11/2026 par Hermès, citations vérifiées à la source ; brouillon à relire"
+      ]
+    },
+    {
+      "id": "villepin",
+      "prenom": "Dominique",
+      "nom": "de Villepin",
+      "parti": "La France humaniste",
+      "couleur": "#3f6e9e",
+      "biographie": "Ancien Premier ministre (2005-2007) et ancien ministre des Affaires étrangères. Fondateur en juin 2025 du mouvement La France humaniste. Candidature annoncée le 20 novembre 2026 lors d'une conférence de presse à Paris.",
+      "slogan": null,
+      "date_naissance": "1953-11-14",
+      "lieu_naissance": "Rabat (Maroc)",
+      "formation": "Université Paris-X ; université Paris-II ; Sciences Po Paris ; École nationale d'administration (ENA)",
+      "profession": "Diplomate ; avocat",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
+      "wikipedia_consulte": "2026-11-13",
+      "photo": "assets/img/candidats/villepin.jpg",
+      "photo_credit": {
+        "auteur": "Georges Seguin (Okki) (2010)",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+      },
+      "site_officiel": "https://lafrancehumaniste.fr",
+      "pages_programme": [],
+      "programme_url": null,
+      "statut": "declare",
+      "derniere_collecte": null,
+      "sources_profil": [
+        "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+        "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-dominique-de-villepin-est-candidat-29422066.html",
+        "https://fr.wikipedia.org/wiki/Dominique_de_Villepin"
+      ],
+      "consulte_le": "2026-11-12",
+      "a_verifier": [
+        "Candidature ajoutée le 28/11/2026 : positions non encore relevées",
+        "Site de campagne propre au candidat (lafrancehumaniste.fr est le site du mouvement)"
       ]
     },
     {

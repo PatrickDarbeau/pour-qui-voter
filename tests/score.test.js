@@ -56,3 +56,13 @@ console.log("Tous les tests passent.");
     throw new Error("Candidat sans positions mal traité");
   console.log("ok - candidat sans positions hors classement");
 }
+
+// Candidature retirée : jamais classée, ni listée en attente
+{
+  const D3 = { mesures: [{ id: "m1", theme: "t" }], candidats: [{ id: "a" }, { id: "r", statut: "retire" }],
+    positions: [{ candidat: "a", mesure: "m1", valeur: 1 }, { candidat: "r", mesure: "m1", valeur: 1 }] };
+  const r = Score.calculer(D3, { m1: { avis: 1 } }, []);
+  if (r.resultats.map((x) => x.candidat.id).join() !== "a" || r.enAttente.length !== 0)
+    throw new Error("Candidature retirée classée");
+  console.log("ok - candidature retirée hors classement");
+}

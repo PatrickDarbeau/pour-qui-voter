@@ -65,8 +65,11 @@ La liste des mesures se trouve dans le fichier `mesures_par_theme.md` du dossier
 ### philippot — Florian Philippot (Les Patriotes)
 - Parti : `https://les-patriotes.fr` (projet pour la France). Chercher un éventuel site de campagne 2027.
 
-### ruffin — François Ruffin (Debout !)
-- Mouvement : `https://debout.fr`. Site de député (contexte seulement) : `https://francoisruffin.fr`. Chercher un éventuel site de campagne 2027 ou un programme publié après l'échec de la primaire unitaire.
+### villepin — Dominique de Villepin (La France humaniste)
+- Candidature annoncée le 20/11/2026 ; aucune position encore saisie : relevé complet.
+- Mouvement : `https://lafrancehumaniste.fr` (site affiché par le navigateur : la page statique est presque vide). Chercher un éventuel site de campagne 2027 et un programme ; à défaut, les annonces de la conférence de presse du 20/11/2026 (comptes publics, « big bang » fiscal, suppression des niches) rapportées par la presse, « à confirmer ».
+
+*François Ruffin a retiré sa candidature le 21/11/2026 : il n'est plus suivi.*
 
 ### tondelier — Marine Tondelier (Les Écologistes)
 - Site de campagne : `https://marinetondelier.fr` (engagements pour 2027).
@@ -89,7 +92,7 @@ La liste des mesures se trouve dans le fichier `mesures_par_theme.md` du dossier
 
 ## Livrable (un fichier par candidat, dans le dossier de travail)
 
-Nom du fichier : `<date du relevé>_positions-<candidat>.md`, par exemple `2026-11-21_positions-ruffin.md` (tirets à la place des « _ » du nom du candidat).
+Nom du fichier : `<date du relevé>_positions-<candidat>.md`, par exemple `2026-12-05_positions-dupont-aignan.md` (tirets à la place des « _ » du nom du candidat).
 
 
 1. **Résumé** de 5 lignes au plus : sources trouvées, existence d'un programme complet, nombre de positions relevées.

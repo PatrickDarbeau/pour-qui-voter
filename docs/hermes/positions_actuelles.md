@@ -875,72 +875,6 @@
 | trav1 | Augmenter le SMIC de 10 % | soutient | oui | https://www.bfmtv.com/politique/elections/presidentielle/video-nous-demandons-de-porter-le-smic-a-2-200-euros-brut-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070513.html |
 | trav6 | Indexer automatiquement les salaires sur l'inflation | soutient | oui | https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-coup-de-pouce-sur-le-smic-mais-en-meme-temps-une-indexation-des-salaires-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070519.html |
 
-## ruffin — François Ruffin (61 positions sur 172 mesures)
-
-| Réf. | Mesure | Position | À confirmer | Source |
-|---|---|---|---|---|
-| agri1 | Interdire le glyphosate en France | en partie | oui | https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/ |
-| agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | soutient |  | https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/ |
-| agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | soutient |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | s'oppose |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| agri6 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | en partie |  | https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/ |
-| agri7 | Interdire la création de nouveaux élevages industriels intensifs | en partie | oui | https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/ |
-| agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | s'oppose | oui | https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/ |
-| agri9 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | en partie | oui | https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/ |
-| ecl1 | Sortir progressivement du nucléaire | s'oppose | oui | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl10 | Accélérer le développement de l'éolien et du solaire | en partie |  | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl3 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | soutient |  | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl4 | Taxer le kérosène des vols | en partie | oui | https://debout.fr/notre-manifeste/ |
-| ecl5 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | soutient |  | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl6 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | s'oppose | oui | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | soutient |  | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | s'oppose | oui | https://nouspresident.fr/travaillisme-ecologique/ |
-| ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | s'oppose | oui | https://nouspresident.fr/travaillisme-ecologique/ |
-| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | en partie |  | https://nouspresident.fr/nos-plans-daction/ |
-| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | soutient |  | https://nouspresident.fr/plan-de-redressement/ |
-| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | s'oppose | oui | https://nouspresident.fr/plan-de-redressement/ |
-| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | soutient |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | s'oppose | oui | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose | oui | https://nouspresident.fr/nos-plans-daction/ |
-| eco5 | Baisser les impôts de production des entreprises | s'oppose | oui | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | soutient |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| eco8 | Simplifier les aides aux entreprises sans leur ajouter de conditions | s'oppose | oui | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| edu1 | Limiter les classes à 24 élèves en primaire | en partie |  | https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/ |
-| edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/ |
-| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | en partie |  | https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/ |
-| edu7 | Réduire le financement public des écoles privées sous contrat | en partie |  | https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/ |
-| eu1 | Renforcer l'intégration européenne | s'oppose | oui | https://legrandcontinent.eu/fr/2026/02/25/pour-une-declaration-dindependance-la-doctrine-ruffin-sur-leurope |
-| eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient | oui | https://legrandcontinent.eu/fr/2026/02/25/pour-une-declaration-dindependance-la-doctrine-ruffin-sur-leurope |
-| eu4 | Sortir du commandement intégré de l'OTAN | en partie | oui | https://legrandcontinent.eu/fr/2026/02/25/pour-une-declaration-dindependance-la-doctrine-ruffin-sur-leurope |
-| imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | soutient |  | https://debout.fr/notre-manifeste/ |
-| imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | s'oppose | oui | https://debout.fr/notre-manifeste/ |
-| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | s'oppose |  | https://nouspresident.fr/face-a-la-crise-du-logement/ |
-| imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | soutient | oui | https://nouspresident.fr/face-a-la-crise-du-logement/ |
-| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://nouspresident.fr/pour-une-democratie-en-continu-vive-les-etats-generaux/ |
-| ins10 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | soutient |  | https://nouspresident.fr/separation-argent-etat/ |
-| ins11 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | s'oppose | oui | https://nouspresident.fr/separation-argent-etat/ |
-| ins12 | Supprimer l'article 49.3 de la Constitution | en partie | oui | https://nouspresident.fr/pour-une-democratie-en-continu-vive-les-etats-generaux/ |
-| ins7 | Rendre inéligible à vie un élu condamné pour corruption ou enrichissement personnel | en partie |  | https://nouspresident.fr/separation-argent-etat/ |
-| log1 | Généraliser l'encadrement des loyers dans les zones tendues | soutient |  | https://nouspresident.fr/face-a-la-crise-du-logement/ |
-| log2 | Supprimer l'encadrement des loyers | s'oppose |  | https://nouspresident.fr/face-a-la-crise-du-logement/ |
-| log3 | Construire 150 000 logements sociaux par an | soutient |  | https://nouspresident.fr/face-a-la-crise-du-logement/ |
-| log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | s'oppose |  | https://nouspresident.fr/face-a-la-crise-du-logement/ |
-| num7 | Privilégier les logiciels libres dans les administrations | soutient |  | https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/ |
-| num8 | Interdire l'usage du téléphone portable au collège et au lycée | en partie |  | https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/ |
-| num9 | Héberger les données publiques sensibles uniquement chez des prestataires européens | soutient |  | https://nouspresident.fr/plan-data-centers/ |
-| retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | soutient |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |
-| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://debout.fr/notre-manifeste/ |
-| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |
-| soli1 | Bloquer les prix des carburants en période de forte inflation | s'oppose | oui | https://nouspresident.fr/plan-de-redressement/ |
-| soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | soutient |  | https://nouspresident.fr/plan-de-redressement/ |
-| soli6 | Ouvrir le RSA aux jeunes de 18 à 25 ans | soutient |  | https://nouspresident.fr/redonner-aux-jeunes-les-clefs-de-leur-avenir/ |
-| trav1 | Augmenter le SMIC de 10 % | en partie |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |
-| trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | s'oppose | oui | https://nouspresident.fr/statut-travailleurs-essentiels/ |
-| trav6 | Indexer automatiquement les salaires sur l'inflation | soutient |  | https://nouspresident.fr/statut-travailleurs-essentiels/ |
-| trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | soutient |  | https://nouspresident.fr/pour-une-democratie-en-continu-vive-les-etats-generaux/ |
-| trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie | oui | https://debout.fr/notre-manifeste/ |
-
 ## tondelier — Marine Tondelier (147 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
@@ -1129,3 +1063,7 @@
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.ericzemmour.fr/priorites |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.ericzemmour.fr/priorites |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie | oui | https://www.ericzemmour.fr/priorites |
+
+## villepin — Dominique de Villepin (0 positions sur 172 mesures)
+
+Aucune position saisie.

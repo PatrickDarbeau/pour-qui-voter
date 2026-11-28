@@ -12,6 +12,8 @@ portraits : Wikimedia Commons, licences libres, crédits affichés sur la fiche 
 Liste retenue : docs/candidatures_probables.txt (10 candidats, validée le 12/11/2026), complétée le 13/11/2026
 par docs/candidatures_serieuses.txt (+ François Asselineau, Nicolas Dupont-Aignan, Florian Philippot, François Ruffin,
 Marine Tondelier) et Nathalie Arthaud, à la demande de l'éditeur. Couleurs de ces six candidats : proposées le 13/11/2026, à valider.
+Le 28/11/2026, à la demande de l'éditeur : candidature de François Ruffin retirée (statut « retire », fiche et positions
+conservées, affichées sous « Candidatures retirées » et exclues du classement) ; ajout de Dominique de Villepin.
 """
 import json
 import sys
@@ -32,6 +34,8 @@ COULEURS = {
     # Ajouts du 13/11/2026 (proposition, à valider par l'éditeur)
     "arthaud": "#8b0a14", "asselineau": "#057c85", "dupont_aignan": "#1f2f6b", "philippot": "#5a6b7d",
     "ruffin": "#e4572e", "tondelier": "#2e9e44",
+    # Ajout du 28/11/2026 (proposition, à valider par l'éditeur)
+    "villepin": "#3f6e9e",
 }
 
 WIKI = "https://fr.wikipedia.org/wiki/"
@@ -84,6 +88,9 @@ PROFILS = {
     "roussel": {"wikipedia": WIKI + "Fabien_Roussel", "naissance": ("1969-04-16", "Béthune (Pas-de-Calais)"),
                 "formation": "CFPJ (journaliste reporter d'images)",
                 "profession": "Journaliste"},
+    "villepin": {"wikipedia": WIKI + "Dominique_de_Villepin", "naissance": ("1953-11-14", "Rabat (Maroc)"),
+                 "formation": "Université Paris-X ; université Paris-II ; Sciences Po Paris ; École nationale d'administration (ENA)",
+                 "profession": "Diplomate ; avocat"},
     "zemmour": {"wikipedia": WIKI + "Éric_Zemmour", "naissance": ("1958-08-31", "Montreuil (Seine)"),
                 "formation": "Sciences Po Paris",
                 "profession": "Journaliste ; écrivain ; essayiste"},
@@ -131,6 +138,12 @@ CANDIDATS = [
         "site_officiel": "https://debout.fr", "site_type": "mouvement",
         "sources": [FI, "https://debout.fr"],
         "a_verifier": [VERIF_POS, "Site de campagne : debout.fr (mouvement) ; francoisruffin.fr est son site de député"],
+        # Retrait annoncé par communiqué le 21/11/2026 ; consigné le 28/11/2026 à la demande de l'éditeur
+        "statut": "retire",
+        "retrait": {"date": "2026-11-21",
+                    "motif": "Candidature retirée le 21 novembre 2026 par communiqué, après l'échec de son projet de primaire de toute la gauche. Ne soutient aucun autre candidat.",
+                    "sources": ["https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+                                "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature"]},
     },
     {
         "id": "tondelier", "prenom": "Marine", "nom": "Tondelier", "parti": "Les Écologistes",
@@ -225,6 +238,15 @@ CANDIDATS = [
         "a_verifier": ["Programme détaillé (le site présente un manifeste, « VIVRE ! »)"],
     },
     {
+        "id": "villepin", "prenom": "Dominique", "nom": "de Villepin", "parti": "La France humaniste",
+        "biographie": "Ancien Premier ministre (2005-2007) et ancien ministre des Affaires étrangères. Fondateur en juin 2025 du mouvement La France humaniste. Candidature annoncée le 20 novembre 2026 lors d'une conférence de presse à Paris.",
+        "slogan": None,
+        "site_officiel": "https://lafrancehumaniste.fr", "site_type": "mouvement",
+        "sources": ["https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+                    "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-dominique-de-villepin-est-candidat-29422066.html"],
+        "a_verifier": ["Candidature ajoutée le 28/11/2026 : positions non encore relevées", "Site de campagne propre au candidat (lafrancehumaniste.fr est le site du mouvement)"],
+    },
+    {
         "id": "zemmour", "prenom": "Éric", "nom": "Zemmour", "parti": "Reconquête",
         "biographie": "Président de Reconquête, candidat en 2022. Candidature confirmée à l'automne 2026.",
         "slogan": None,
@@ -247,7 +269,7 @@ def main():
         anciens = {x["id"]: x for x in json.loads(sortie.read_text(encoding="utf-8")).get("candidats", [])}
     fiches = []
     assert set(COULEURS) == set(PROFILS) == set(PORTRAITS) == set(ids), "couleur, profil ou portrait manquant"
-    for c in sorted(CANDIDATS, key=lambda x: x["nom"]):
+    for c in sorted(CANDIDATS, key=lambda x: x["nom"].removeprefix("de ").lower()):
         pr, ph = PROFILS[c["id"]], PORTRAITS[c["id"]]
         fiches.append({
             "id": c["id"], "prenom": c["prenom"], "nom": c["nom"], "parti": c["parti"],
@@ -258,7 +280,8 @@ def main():
             "photo": f"assets/img/candidats/{c['id']}.jpg",
             "photo_credit": {"auteur": ph["auteur"], "licence": ph["licence"], "licence_url": ph["licence_url"], "source": ph["page"]},
             "site_officiel": c["site_officiel"],
-            "pages_programme": c.get("pages_programme", []), "programme_url": None, "statut": "declare",
+            "pages_programme": c.get("pages_programme", []), "programme_url": None, "statut": c.get("statut", "declare"),
+            **({"retrait": c["retrait"]} if c.get("retrait") else {}),
             "derniere_collecte": anciens.get(c["id"], {}).get("derniere_collecte"), "sources_profil": c["sources"] + [pr["wikipedia"]], "consulte_le": CONSULTE,
             "a_verifier": c["a_verifier"],
         })

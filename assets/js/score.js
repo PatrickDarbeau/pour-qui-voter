@@ -32,8 +32,9 @@
     );
     // Un candidat sans aucune position saisie n'est pas classé : il est listé à part (enAttente)
     const saisi = (c) => idx[c.id] && Object.values(idx[c.id]).some((p) => p.valeur !== 0);
+    // Une candidature retirée n'est jamais classée (sa fiche reste consultable)
     const retenus = donnees.candidats.filter(
-      (c) => !candidatsRetenus || candidatsRetenus.includes(c.id)
+      (c) => c.statut !== "retire" && (!candidatsRetenus || candidatsRetenus.includes(c.id))
     );
     const candidats = retenus.filter(saisi);
     const enAttente = retenus.filter((c) => !saisi(c));

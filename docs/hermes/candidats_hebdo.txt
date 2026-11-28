@@ -1,10 +1,11 @@
 # Candidats suivis CHAQUE SEMAINE par la veille d'Hermès (un identifiant par ligne, comme dans outils/candidats.py).
 # Candidats sans positions ou presque. Liste fixée le 14/11/2026 : les six candidats ajoutés le 13/11/2026 + Teddy Riner.
+# 28/11/2026 : ruffin retiré de la liste (candidature retirée le 21/11/2026), villepin ajouté (candidature du 20/11/2026).
 # À modifier uniquement à la demande de l'éditeur.
 arthaud
 asselineau
 dupont_aignan
 philippot
 riner
-ruffin
 tondelier
+villepin

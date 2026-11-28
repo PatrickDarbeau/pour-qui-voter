@@ -25,6 +25,11 @@
   const themes = [...D.themes].sort((a, b) => a.ordre - b.ordre);
   const themeParId = Object.fromEntries(themes.map((t) => [t.id, t]));
   const candParId = Object.fromEntries(D.candidats.map((c) => [c.id, c]));
+  // Candidatures retirées : fiches et positions consultables, mais hors classement et hors décompte
+  const estRetire = (c) => c.statut === "retire";
+  const candidatsEnLice = D.candidats.filter((c) => !estRetire(c));
+  const candidatsRetires = D.candidats.filter(estRetire);
+  const dateFr = (iso) => (/^\d{4}-\d{2}-\d{2}$/.test(iso || "") ? new Date(iso + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "");
   const mesuresActives = D.mesures.filter((m) => m.actif !== false);
   // Mode second tour : identifiants des deux qualifiés, ou null
   const T2 = D.second_tour && D.second_tour.actif && Array.isArray(D.second_tour.qualifies)
@@ -149,7 +154,7 @@
       <div class="decompte">${decompte()}
         ${T2
           ? `<div><strong>2</strong> candidats au second tour<br><span class="doux">${T2.map((id) => esc(nomComplet(candParId[id]))).join(" · ")}</span></div>`
-          : `<div><strong>${D.candidats.length}</strong> candidats<br><span class="doux">${mesuresActives.length} mesures, ${themes.length} thèmes</span></div>`}
+          : `<div><strong>${candidatsEnLice.length}</strong> candidats<br><span class="doux">${mesuresActives.length} mesures, ${themes.length} thèmes</span></div>`}
       </div>
       <ol class="etapes">
         <li>Choisissez vos thèmes prioritaires (facultatif).</li>
@@ -324,7 +329,18 @@
   }
 
   function vueCandidats() {
-    const ordre = T2 ? [...D.candidats].sort((a, b) => T2.includes(b.id) - T2.includes(a.id)) : D.candidats;
+    const ordre = T2 ? [...candidatsEnLice].sort((a, b) => T2.includes(b.id) - T2.includes(a.id)) : candidatsEnLice;
+    const retires = candidatsRetires.length ? `<h2 id="retires">Candidatures retirées</h2>
+      <p class="doux">Ces candidats ont retiré leur candidature : ils ne sont plus classés dans les résultats.
+        Leur fiche et les positions relevées avant leur retrait restent consultables.</p>` + candidatsRetires.map((c) => `
+      <a class="carte bulletin ligne-candidat retire" href="#/candidat/${esc(c.id)}">
+        ${portrait(c, "vignette")}
+        <span class="ligne-texte">
+          <strong><span class="pastille" style="background:${couleurBarre(c)}"></span>${esc(nomComplet(c))}</strong>
+          <span class="doux">— ${esc(c.parti)}</span>
+          <span class="badge">Candidature retirée${c.retrait?.date ? ` le ${esc(dateFr(c.retrait.date))}` : ""}</span>
+        </span>
+      </a>`).join("") : "";
     return `<h1>Les candidats</h1>${T2 ? '<p class="doux">Second tour : les deux candidats qualifiés sont en tête ; les autres sont grisés.</p>' : ""}` + ordre.map((c) => {
       const elimine = T2 && !T2.includes(c.id);
       const attente = !D.positions.some((p) => p.candidat === c.id && p.valeur !== 0);
@@ -338,7 +354,7 @@
           <br><em>${c.slogan ? esc(c.slogan) : "&nbsp;"}</em>
         </span>
       </a>`;
-    }).join("");
+    }).join("") + retires;
   }
 
   function vueCandidat(id) {
@@ -374,11 +390,15 @@
           </dl>
         </div>
       </section>
+      ${estRetire(c) ? `<p class="carte retrait">🚫 <strong>Candidature retirée${c.retrait?.date ? ` le ${esc(dateFr(c.retrait.date))}` : ""}</strong>
+        — ce candidat n’est plus classé dans les résultats. Les positions ci-dessous sont celles relevées avant son retrait.
+        ${c.retrait?.motif ? `<br>${esc(c.retrait.motif)}` : ""}
+        ${(c.retrait?.sources || []).length ? `<br><small>Sources : ${c.retrait.sources.map((u, i) => lienExterne(u, `[${i + 1}]`)).join(" ")}</small>` : ""}</p>` : ""}
       <h2>Parcours</h2>
       <p>${esc(c.biographie || "") || NON_RENSEIGNE}</p>
       ${c.wikipedia ? `<p class="doux sources-profil"><small>Naissance, formation et profession : ${lienExterne(c.wikipedia, "Wikipédia")}${c.wikipedia_consulte
         ? `, consulté le ${new Date(c.wikipedia_consulte).toLocaleDateString("fr-FR")}` : ""}.</small></p>` : ""}
-      ${Object.values(pos).some((p) => p.valeur !== 0) ? "" : `<p class="carte en-attente">⏳ Les positions de ce candidat n’ont pas encore été relevées : il n’est pas classé dans les résultats.</p>`}
+      ${estRetire(c) || Object.values(pos).some((p) => p.valeur !== 0) ? "" : `<p class="carte en-attente">⏳ Les positions de ce candidat n’ont pas encore été relevées : il n’est pas classé dans les résultats.</p>`}
       <h2>Positions par thème</h2>
       ${sections}
       <div class="actions">

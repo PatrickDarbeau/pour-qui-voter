@@ -1,8 +1,8 @@
 # Fiches de profil des candidats — brouillon à relire (lot 7, étape 3)
 
-*Généré par `python outils/candidats.py` le 14/11/2026. Sources consultées le 2026-11-12. Listes retenues : `docs/candidatures_probables.txt`, complétée par `docs/candidatures_serieuses.txt` et Nathalie Arthaud.*
+*Généré par `python outils/candidats.py` le 28/11/2026. Sources consultées le 2026-11-12. Listes retenues : `docs/candidatures_probables.txt`, complétée par `docs/candidatures_serieuses.txt` et Nathalie Arthaud.*
 
-**16 candidats.** Biographies limitées à des faits vérifiables et sourcés ; couleurs choisies par l'éditeur (tendance politique). Naissance, formation et profession : Wikipédia, consulté le 2026-11-13.
+**17 candidats.** Biographies limitées à des faits vérifiables et sourcés ; couleurs choisies par l'éditeur (tendance politique). Naissance, formation et profession : Wikipédia, consulté le 2026-11-13.
 
 | Candidat | Parti | Naissance | Formation | Profession | Biographie | Site | Points à vérifier |
 |---|---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | **Fabien Roussel** | Parti communiste français | 16/04/1969, Béthune (Pas-de-Calais) | CFPJ (journaliste reporter d'images) | Journaliste | Secrétaire national du Parti communiste français, candidat en 2022. Candidature validée par les adhérents et officialisée en septembre 2026. | [campagne](https://www.fabienroussel2027.fr) | ☐ Programme détaillé (le site présente un manifeste, « VIVRE ! ») |
 | **François Ruffin** | Debout ! | 18/10/1975, Calais (Pas-de-Calais) | Centre de formation des journalistes (CFJ) ; université de Picardie | Journaliste ; documentariste ; essayiste | Député de la Somme depuis 2017, fondateur du journal Fakir. A quitté le groupe La France insoumise en 2024. Candidat en son nom après l'échec de son initiative de primaire unitaire à gauche. | [mouvement](https://debout.fr) | ☐ Positions relevées le 14/11/2026 par Hermès, citations vérifiées à la source ; brouillon à relire<br>☐ Site de campagne : debout.fr (mouvement) ; francoisruffin.fr est son site de député |
 | **Marine Tondelier** | Les Écologistes | 23/08/1986, Bois-Bernard (Pas-de-Calais) | Sciences Po Lille ; master en gestion des établissements de santé | Collaboratrice parlementaire (2011-2017) ; déléguée générale d'Atmo France (2017-2022) | Secrétaire nationale des Écologistes depuis 2022, conseillère régionale des Hauts-de-France et conseillère municipale d'Hénin-Beaumont. Candidature annoncée en octobre 2025. | [campagne](https://marinetondelier.fr) | ☐ Positions relevées le 14/11/2026 par Hermès, citations vérifiées à la source ; brouillon à relire |
+| **Dominique de Villepin** | La France humaniste | 14/11/1953, Rabat (Maroc) | Université Paris-X ; université Paris-II ; Sciences Po Paris ; École nationale d'administration (ENA) | Diplomate ; avocat | Ancien Premier ministre (2005-2007) et ancien ministre des Affaires étrangères. Fondateur en juin 2025 du mouvement La France humaniste. Candidature annoncée le 20 novembre 2026 lors d'une conférence de presse à Paris. | [mouvement](https://lafrancehumaniste.fr) | ☐ Candidature ajoutée le 28/11/2026 : positions non encore relevées<br>☐ Site de campagne propre au candidat (lafrancehumaniste.fr est le site du mouvement) |
 | **Éric Zemmour** | Reconquête | 31/08/1958, Montreuil (Seine) | Sciences Po Paris | Journaliste ; écrivain ; essayiste | Président de Reconquête, candidat en 2022. Candidature confirmée à l'automne 2026. | [campagne](https://www.ericzemmour.fr) | ☐ Date de la déclaration officielle (17/09 ou 10/11/2026 selon les sources)<br>☐ Programme détaillé (page « Priorités » seulement) |
 
 ## Sources des fiches
@@ -40,6 +41,7 @@
 - **Fabien Roussel** : <https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389> · <https://www.fabienroussel2027.fr> · <https://fr.wikipedia.org/wiki/Fabien_Roussel>
 - **François Ruffin** : <https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html> · <https://debout.fr> · <https://fr.wikipedia.org/wiki/François_Ruffin>
 - **Marine Tondelier** : <https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html> · <https://marinetondelier.fr> · <https://fr.wikipedia.org/wiki/Marine_Tondelier>
+- **Dominique de Villepin** : <https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372> · <https://www.rts.ch/info/monde/2026/article/presidentielle-2027-dominique-de-villepin-est-candidat-29422066.html> · <https://fr.wikipedia.org/wiki/Dominique_de_Villepin>
 - **Éric Zemmour** : <https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871> · <https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle> · <https://fr.wikipedia.org/wiki/Éric_Zemmour>
 
 ## Portraits (Wikimedia Commons)
@@ -61,6 +63,7 @@
 | Fabien Roussel | Zouhair Nakara (2018) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | <https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg> |
 | François Ruffin | Thinkerview (2022) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | <https://commons.wikimedia.org/wiki/File:François_Ruffin_(cropped).jpg> |
 | Marine Tondelier | Selbymay (2023) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | <https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg> |
+| Dominique de Villepin | Georges Seguin (Okki) (2010) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | <https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg> |
 | Éric Zemmour | Anh De France (2022) | [CC0 (domaine public)](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Portrait_d'Éric_Zemmour,_avril_2022.jpg> |
 
 Type de site : *campagne* = site de campagne du candidat ; *parti* ou *mouvement* = site de sa formation, en attendant un site de campagne. Tous les sites ont été vérifiés accessibles le 12/11/2026.
