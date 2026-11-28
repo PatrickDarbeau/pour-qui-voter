@@ -84,3 +84,23 @@ P.update({
     'retr4': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/', "la norme de l'âge légal de 65 ans est un impératif national urgent", False, 'site_officiel', '2026-11-15'),
     'trav2': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/', 'les incitations à travailler davantage doivent stimuler la capacité de croissance française', False, 'site_officiel', '2026-11-15'),
 })
+
+# --- Relevé du 28/11/2026 (complément) ---
+P.update({
+    # Positions nouvelles
+    'trav4': (0.5, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/', 'il se prononce pour la dégressivité, avec, parallèlement, une vraie formation des personnes en difficulté', True, 'site_officiel', '2026-11-28'),
+    'retr9': (0.5, 'https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/', 'faire converger les règles de retraite entre le public et le privé et de mettre fin aux régimes spéciaux', False, 'site_officiel', '2026-11-17'),
+    'soli1': (0.5, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/', "Suspendre pendant six mois l'obligation CEE sur les carburants est la meilleure solution, pour baisser pour tous le prix du carburant", True, 'site_officiel', '2026-09-22'),
+    'soli2': (-1, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/', 'On ne libère pas les automobilistes avec des chèques sans provision', True, 'site_officiel', '2026-04-10'),
+    'agri4': (0.5, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/', "discuter avec les partenaires sud-américains pour sortir l'élevage de l'accord général", True, 'site_officiel', '2026-10-26'),
+    'agri5': (0.5, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/', "il fallait garder l'essentiel de l'accord du Mercosur, qu'il décrit comme un bon accord pour les semenciers", True, 'site_officiel', '2026-10-26'),
+    'num1': (-1, 'https://x.com/davidlisnard/status/2016554703786524732', "L'interdiction des réseaux sociaux aux moins de 15 ans risque de s'avérer inefficace et dangereuse pour les libertés fondamentales", False, 'reseau_social', '2026-01-28'),
+    'imm8': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/immigration/', 'Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans', False, 'site_officiel', '2026-11-28'),
+    'eu1': (-1, 'https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/', "les corbeilles des « compétences » de l'Europe se sont élargies à un trop grand nombre de domaines au détriment de la souveraineté nécessaire des Etats", False, 'site_officiel', '2026-11-28'),
+    'eu6': (0.5, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/', "il faut augmenter le budget de la défense en tout cas. Oui c'est incontournable", False, 'site_officiel', '2026-04-01'),
+    'eu8': (1, 'https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/', "l'urgence pour l'Ukraine, c'est d'envoyer des armes. Déjà de les produire.", True, 'site_officiel', '2024-02-29'),
+    'eu9': (-1, 'https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/', "l'intérêt de la France c'est que la Russie ne gagne pas cette guerre", True, 'site_officiel', '2024-02-29'),
+    # Valeurs corrigées
+    'jus5': (1, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/', 'Nous construirons enfin les vingt mille places de prison', False, 'site_officiel', '2026-11-28'),
+    'trav3': (1, 'https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf', "permettre à tout accord d'entreprise de déroger à la durée légale, à la hausse comme à la baisse", False, 'programme_pdf', '2026-11-28'),
+})

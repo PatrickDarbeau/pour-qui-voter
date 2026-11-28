@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_retailleau.py`. Sources consultées le 2026-11-12.*
 
-**56 positions renseignées sur 172 mesures** (20 soutient, 13 en partie, 23 s'oppose) ; les 116 autres valent « ne se prononce pas » (aucun passage trouvé). 12 position(s) marquée(s) « à confirmer » ⚠.
+**74 positions renseignées sur 172 mesures** (29 soutient, 18 en partie, 27 s'oppose) ; les 98 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -16,10 +16,10 @@
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
-| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
+| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient** | « le déficit repasse sous 3 % en 2031 (2,8 %) et atteint 2,2 % en 2032 » ([source](https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « Gérard Larcher et Bruno Retailleau se sont tous les deux prononcés contre la taxe Zucman » ([source](https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches)) |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « Je propose exactement l'inverse : faire circuler le patrimoine vers les jeunes générations et protéger l'outil de travail » ([source](https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** | « la commande publique sera plus mobilisée comme levier industriel, en s'appuyant sur des critères mieux adaptés » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** | « tout en restant compatibles avec le droit européen. Nous ferons ce que font nos voisins, ni plus ni moins » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 
@@ -59,8 +59,8 @@
 | Réguler l'installation des médecins dans les zones déjà bien dotées | · | — |
 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | · | — |
 | Rembourser intégralement les soins dentaires et optiques | · | — |
-| Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
-| Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
+| Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** ⚠ | « la suppression de l'AME, le resserrement de la PUMa » ([source](https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers)) |
+| Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** ⚠ | « la suppression de l'AME, le resserrement de la PUMa » ([source](https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers)) |
 | Légaliser une aide active à mourir strictement encadrée | **S'oppose** | « Une grande nation ne répond pas à la souffrance par la mort » ([source](https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
@@ -73,7 +73,7 @@
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | · | — |
 | Conditionner le RSA à 15 heures d'activité par semaine | **Soutient en partie** | « justifiant d'au moins quinze heures d'activité hebdomadaires » ([source](https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf)) |
-| Verser le RSA sans obligation d'activité | · | — |
+| Verser le RSA sans obligation d'activité | **Soutient en partie** | « Sans activité ni revenu : 300 euros par mois, complétés par 250 euros dès quinze heures de formation ou de recherche d'emploi » ([source](https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi)) |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | · | — |
 | Encadrer les prix d'un panier de produits alimentaires de base | · | — |
@@ -85,12 +85,12 @@
 |---|---|---|
 | Limiter les classes à 24 élèves en primaire | · | — |
 | Augmenter le salaire des enseignants de 15 % | **Soutient en partie** | « 135 euros nets de plus par mois en début de carrière, jusqu'à 300 euros en milieu » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
-| Rendre l'uniforme obligatoire à l'école | · | — |
+| Rendre l'uniforme obligatoire à l'école | **Soutient en partie** | « l'uniforme généralisé au collège » ([source](https://www.avecretailleau.fr/projet/faq)) |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **S'oppose** | « Parcoursup refondé en outil d'information et de sélection » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
 | Renforcer la sélection à l'entrée de l'université | **Soutient** | « Les universités seront autorisées à choisir leurs étudiants sur des critères transparents » ([source](https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)) |
 | Rendre le service national universel obligatoire | · | — |
-| Réduire le financement public des écoles privées sous contrat | · | — |
-| Maintenir le financement public de l'enseignement privé sous contrat | · | — |
+| Réduire le financement public des écoles privées sous contrat | **S'oppose** ⚠ | « emploie des professeurs agréés et rémunérés par la Nation » ([source](https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et)) |
+| Maintenir le financement public de l'enseignement privé sous contrat | **Soutient** ⚠ | « emploie des professeurs agréés et rémunérés par la Nation » ([source](https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et)) |
 | Rendre la cantine scolaire gratuite pour tous les élèves | · | — |
 
 ## 🎭 Culture
@@ -115,10 +115,10 @@
 | Construire de nouveaux réacteurs nucléaires | **Soutient** | « Nous confirmerons la commande de huit EPR2 supplémentaires dès les deux premières années du mandat » ([source](https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf)) |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
 | Taxer le kérosène des vols | · | — |
-| Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
-| Rester dans le marché européen de l'électricité en réformant le calcul des prix | · | — |
-| Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | · | — |
-| Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
+| Sortir du marché européen de l'électricité pour fixer les prix au niveau national | **Soutient en partie** | « Un prix indexé sur nos coûts de production, plus sur les marchés. » ([source](https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite)) |
+| Rester dans le marché européen de l'électricité en réformant le calcul des prix | **Soutient en partie** | « instaurer un contrat pour différence bidirectionnel entre EDF et les fournisseurs » ([source](https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite)) |
+| Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | **S'oppose** ⚠ | « les fournisseurs qui bénéficient d'un accès à la production nucléaire devront s'engager sur des durées longues » ([source](https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite)) |
+| Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **Soutient** ⚠ | « La participation au mécanisme pourra conditionner l'obtention de la licence de fourniture » ([source](https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **Soutient en partie** | « Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes et reporterons les projets déjà autorisés » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Accélérer le développement de l'éolien et du solaire | **S'oppose** | « Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
@@ -130,7 +130,7 @@
 |---|---|---|
 | Interdire le glyphosate en France | **S'oppose** | « interdictions de principe et d'objectifs arbitraires » ([source](https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)) |
 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | **Soutient** | « Aligner nos règles sur l'Europe, pas au-delà » ([source](https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)) |
-| Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | · | — |
+| Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | **Soutient en partie** | « Sanctuariser la part non négociable liée aux matières premières » ([source](https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations)) |
 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient en partie** | « l'imposition systématique de clauses de réciprocité dans tous les accords commerciaux » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | · | — |
 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
@@ -173,7 +173,7 @@
 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | · | — |
 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
 | Garantir le droit à l'anonymat en ligne | · | — |
-| Interdire la reconnaissance faciale dans l'espace public | **S'oppose** ⚠ | « Refuser a priori ces technologies quand nos voisins les utilisent, c'est a[ccepter un retard] » ([source](https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf)) |
+| Interdire la reconnaissance faciale dans l'espace public | **Soutient en partie** | « interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse » ([source](https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle)) |
 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | **Soutient en partie** | « nous autoriserons, dans un cadre légal et contrôlé, l'usage de la vision par ordinateur pour certains objectifs de sécurité » ([source](https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf)) |
 | Augmenter la taxe sur les grandes entreprises du numérique | · | — |
 | Privilégier les logiciels libres dans les administrations | · | — |
@@ -214,14 +214,14 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Organiser un référendum sur l'immigration | **Soutient en partie** | « il y a des questions interdites aux Français : la politique pénale, la politique migratoire » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
+| Organiser un référendum sur l'immigration | **Soutient** | « lancement du référendum sur la maîtrise de l'immigration » ([source](https://www.avecretailleau.fr/projet/faq)) |
 | Supprimer le droit du sol sur l'ensemble du territoire | **Soutient** | « abolir le droit du sol et revenir à l'assimilation pour qu'il n'y ait plus de naturalisations automatiques » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 | Maintenir le droit du sol dans les conditions actuelles | **S'oppose** ⚠ | « abolir le droit du sol » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
-| Régulariser les travailleurs sans papiers dans les métiers en tension | · | — |
-| Limiter les régularisations de sans-papiers aux cas exceptionnels | · | — |
-| Durcir les conditions du regroupement familial | · | — |
+| Régulariser les travailleurs sans papiers dans les métiers en tension | **S'oppose** | « Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension » ([source](https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques)) |
+| Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** | « Ne subsistera qu'une voie exceptionnelle, très étroite, pour les victimes d'exploitation » ([source](https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques)) |
+| Durcir les conditions du regroupement familial | **Soutient** | « Porter la présence requise à deux ans avant de faire venir sa famille, relever les ressources exigées » ([source](https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle)) |
 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** | « la fin des aides sociales automatiques pour les étrangers » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
-| Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** ⚠ | « La fin des aides sociales automatiques pour les étrangers […] serait appliquée aujourd'hui » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
+| Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** | « Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail » ([source](https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour)) |
 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient** | « Expulser tous ceux qui n'ont rien à faire en France » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 
 ## 🇪🇺 Europe et international
@@ -235,8 +235,8 @@
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
 | Porter le budget de la défense à 3 % du PIB | · | — |
 | Rétablir un service militaire obligatoire | · | — |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
-| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** ⚠ | « Bruno Retailleau soutient l'aide militaire française pour l'Ukraine » ([source](https://www.20minutes.fr/diaporama/diaporama-4264443-images-guerre-ukraine-aider-aider-kiev-pensent-candidats-presidentielle-2027)) |
+| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** ⚠ | « quand on veut la paix, il faut se préparer militairement » ([source](https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-quand-on-veut-la-paix-il-faut-se-preparer-militairement-explique-bruno-retailleau-candidat-lr-a-la-presidentielle-qui-maintient-l-aide-a-kiev_VN-202611030976.html)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
 | Rester dans la zone euro | · | — |
 

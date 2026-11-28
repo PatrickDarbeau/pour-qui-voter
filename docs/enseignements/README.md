@@ -17,3 +17,4 @@ Une note datée est rédigée après **chaque recensement de sources et chaque s
 | 28/11/2026 | [n°11 — complément d'Attal, veille du 23/11 et relevés du 28/11 (Arthaud, Asselineau, Dupont-Aignan, Philippot) : 988 positions](2026-11-28_recensement_11.md) | [analyse](2026-11-28_analyse_comparative_11.md) |
 | 28/11/2026 | [n°12 — relevés du 28/11 de Riner et de Ruffin vérifiés et saisis : 995 positions](2026-11-28_recensement_12.md) | [analyse](2026-11-28_analyse_comparative_12.md) |
 | 28/11/2026 | [n°13 — relevés du 28/11 de Tondelier et de Roussel vérifiés et saisis : 1 018 positions](2026-11-28_recensement_13.md) | [analyse](2026-11-28_analyse_comparative_13.md) |
+| 28/11/2026 | [n°14 — relevés du 28/11 de Retailleau et de Lisnard vérifiés et saisis : 1 048 positions](2026-11-28_recensement_14.md) | [analyse](2026-11-28_analyse_comparative_14.md) |

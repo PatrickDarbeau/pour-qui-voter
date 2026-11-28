@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lisnard.py`. Sources consultées le 2026-11-12.*
 
-**55 positions renseignées sur 172 mesures** (20 soutient, 11 en partie, 24 s'oppose) ; les 117 autres valent « ne se prononce pas » (aucun passage trouvé). 10 position(s) marquée(s) « à confirmer » ⚠.
+**67 positions renseignées sur 172 mesures** (23 soutient, 15 en partie, 29 s'oppose) ; les 105 autres valent « ne se prononce pas » (aucun passage trouvé). 16 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -29,8 +29,8 @@
 |---|---|---|
 | Augmenter le SMIC de 10 % | · | — |
 | Réduire la durée légale du travail à 32 heures par semaine | **S'oppose** | « les incitations à travailler davantage doivent stimuler la capacité de croissance française » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
-| Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | **Soutient en partie** ⚠ | « La simplification et l'assouplissement des règles du code du Travail » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
-| Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | · | — |
+| Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | **Soutient** | « permettre à tout accord d'entreprise de déroger à la durée légale, à la hausse comme à la baisse » ([source](https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf)) |
+| Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | **Soutient en partie** ⚠ | « il se prononce pour la dégressivité, avec, parallèlement, une vraie formation des personnes en difficulté » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/)) |
 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | · | — |
 | Indexer automatiquement les salaires sur l'inflation | · | — |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | · | — |
@@ -49,7 +49,7 @@
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « Faire évoluer tous les autres régimes vers la capitalisation » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
-| Créer un régime de retraite universel par points | · | — |
+| Créer un régime de retraite universel par points | **Soutient en partie** | « faire converger les règles de retraite entre le public et le privé et de mettre fin aux régimes spéciaux » ([source](https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/)) |
 
 ## 🩺 Santé
 
@@ -69,8 +69,8 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Bloquer les prix des carburants en période de forte inflation | · | — |
-| Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
+| Bloquer les prix des carburants en période de forte inflation | **Soutient en partie** ⚠ | « Suspendre pendant six mois l'obligation CEE sur les carburants est la meilleure solution, pour baisser pour tous le prix du carburant » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/)) |
+| Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | **S'oppose** ⚠ | « On ne libère pas les automobilistes avec des chèques sans provision » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/)) |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | · | — |
 | Conditionner le RSA à 15 heures d'activité par semaine | · | — |
 | Verser le RSA sans obligation d'activité | · | — |
@@ -131,8 +131,8 @@
 | Interdire le glyphosate en France | **S'oppose** | « l'usage raisonné des phytosanitaires sur base scientifique » ([source](https://www.unenouvelleenergie.fr/notre-programme/agriculture/)) |
 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | **Soutient** | « En finir avec les surtranspositions françaises, l'alignement réglementaire avec le marché commun » ([source](https://www.unenouvelleenergie.fr/notre-programme/agriculture/)) |
 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | · | — |
-| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | · | — |
-| Soutenir les accords de libre-échange, dont celui avec le Mercosur | · | — |
+| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient en partie** ⚠ | « discuter avec les partenaires sud-américains pour sortir l'élevage de l'accord général » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/)) |
+| Soutenir les accords de libre-échange, dont celui avec le Mercosur | **Soutient en partie** ⚠ | « il fallait garder l'essentiel de l'accord du Mercosur, qu'il décrit comme un bon accord pour les semenciers » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/)) |
 | Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
 | Interdire la création de nouveaux élevages industriels intensifs | · | — |
 | Faciliter la construction de réserves d'eau pour l'irrigation | **Soutient** | « Oui aux bassines, lorsqu'elles sont techniquement justifiées et localement décidées » ([source](https://www.unenouvelleenergie.fr/notre-programme/agriculture/)) |
@@ -170,7 +170,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Interdire l'accès aux réseaux sociaux aux moins de 15 ans | · | — |
+| Interdire l'accès aux réseaux sociaux aux moins de 15 ans | **S'oppose** | « L'interdiction des réseaux sociaux aux moins de 15 ans risque de s'avérer inefficace et dangereuse pour les libertés fondamentales » ([source](https://x.com/davidlisnard/status/2016554703786524732)) |
 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
 | Garantir le droit à l'anonymat en ligne | · | — |
 | Interdire la reconnaissance faciale dans l'espace public | · | — |
@@ -204,7 +204,7 @@
 | Développer les peines alternatives à la prison | **Soutient en partie** | « Le recours plus effectif des peines alternatives à la prison » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Calculer le montant des amendes routières en fonction des revenus | · | — |
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
-| Construire 20 000 places de prison supplémentaires | **Soutient en partie** | « L'augmentation des places de prison » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
+| Construire 20 000 places de prison supplémentaires | **Soutient** | « Nous construirons enfin les vingt mille places de prison » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/)) |
 | Abaisser la majorité pénale à 16 ans | **Soutient** | « Abaisser la majorité pénale à 16 ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/securite/)) |
 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | **S'oppose** | « Inverser le principe de l'excuse de minorité dès 13 ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/securite/)) |
 | Doubler le budget de la justice sur le quinquennat | **Soutient en partie** | « Donner un budget décent à la justice […] Il faut rattraper la moyenne européenne » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
@@ -221,22 +221,22 @@
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** | « Supprimer toute possibilité d'être régularisé après être entré clandestinement sur le territoire » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Durcir les conditions du regroupement familial | **Soutient** | « Conditionner le regroupement familial à des critères de ressources et des tests d'intégration » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** | « Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
-| Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | · | — |
+| Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** | « Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** | « Le retour des "déboutés" doit être réglé par de meilleures procédures et des accords avec les pays d'origine » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 
 ## 🇪🇺 Europe et international
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Renforcer l'intégration européenne | · | — |
+| Renforcer l'intégration européenne | **S'oppose** | « les corbeilles des « compétences » de l'Europe se sont élargies à un trop grand nombre de domaines au détriment de la souveraineté nécessaire des Etats » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
 | Rendre des compétences aux États membres de l'Union européenne | **Soutient** | « Redéfinir les compétences […] et les compétences qui doivent rester de niveau national ou régional » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
 | Organiser un référendum sur la sortie de l'Union européenne | **S'oppose** | « Nous n'avons pas vocation à sortir de l'Europe » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | · | — |
+| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** | « il faut augmenter le budget de la défense en tout cas. Oui c'est incontournable » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/)) |
 | Rétablir un service militaire obligatoire | · | — |
-| Maintenir ou augmenter l'aide militaire à l'Ukraine | · | — |
-| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
+| Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** ⚠ | « l'urgence pour l'Ukraine, c'est d'envoyer des armes. Déjà de les produire. » ([source](https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)) |
+| Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** ⚠ | « l'intérêt de la France c'est que la Russie ne gagne pas cette guerre » ([source](https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
 | Rester dans la zone euro | · | — |
 

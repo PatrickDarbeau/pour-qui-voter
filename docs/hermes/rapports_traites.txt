@@ -36,3 +36,5 @@
 2026-11-28_positions-ruffin.md | 28/11/2026 | 5 positions ajoutées (eco11, eco12, eco13, eco14, soli6) ; trav1 maintenue à 0,5 (R2) ; agri2 écartée (sans citation) — note n°12
 2026-11-28_positions-tondelier.md | 28/11/2026 | 16 positions ajoutées, om6 corrigée (0,5 → 1) ; ins15/ins16 écartées (passage sous « première République écologique ») ; ancienne URL du programme conservée (nouvelle en 404) — note n°13
 2026-11-28_positions-roussel.md | 28/11/2026 | 7 positions ajoutées (eco6, trav1, trav6, agri4, agri5, sec1, sec7) — note n°13
+2026-11-28_positions-retailleau.md | 28/11/2026 | 18 positions ajoutées, num4 (−1 → 0,5) et imm1 (0,5 → 1) corrigées, imm8 levée ; eco10 et san2 écartées ; source d'agri8/agri9 conservée — note n°14
+2026-11-28_positions-lisnard.md | 28/11/2026 | 12 positions ajoutées (5 citations reprises sur les pages Questions réécrites), jus5 et trav3 corrigées (0,5 → 1) ; trav1, retr7, trav5, san7, san8 écartées — note n°14

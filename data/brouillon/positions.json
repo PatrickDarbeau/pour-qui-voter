@@ -3454,12 +3454,12 @@
     {
       "candidat": "lisnard",
       "mesure": "trav3",
-      "valeur": 0.5,
-      "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "La simplification et l'assouplissement des règles du code du Travail",
-      "a_confirmer": true
+      "valeur": 1,
+      "source_url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-28",
+      "citation": "permettre à tout accord d'entreprise de déroger à la durée légale, à la hausse comme à la baisse",
+      "a_confirmer": false
     },
     {
       "candidat": "lisnard",
@@ -3724,11 +3724,11 @@
     {
       "candidat": "lisnard",
       "mesure": "jus5",
-      "valeur": 0.5,
-      "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+      "valeur": 1,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "L'augmentation des places de prison",
+      "source_date": "2026-11-28",
+      "citation": "Nous construirons enfin les vingt mille places de prison",
       "a_confirmer": false
     },
     {
@@ -3959,6 +3959,126 @@
       "source_type": "programme_pdf",
       "source_date": "2026-11-15",
       "citation": "Le référendum d'initiative populaire sera vraiment institué et rendu praticable, avec un seuil de signatures atteignable",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "trav4",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "il se prononce pour la dégressivité, avec, parallèlement, une vraie formation des personnes en difficulté",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "retr9",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-17",
+      "citation": "faire converger les règles de retraite entre le public et le privé et de mettre fin aux régimes spéciaux",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "soli1",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+      "source_type": "site_officiel",
+      "source_date": "2026-09-22",
+      "citation": "Suspendre pendant six mois l'obligation CEE sur les carburants est la meilleure solution, pour baisser pour tous le prix du carburant",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "soli2",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+      "source_type": "site_officiel",
+      "source_date": "2026-04-10",
+      "citation": "On ne libère pas les automobilistes avec des chèques sans provision",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "agri4",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-26",
+      "citation": "discuter avec les partenaires sud-américains pour sortir l'élevage de l'accord général",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "agri5",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-26",
+      "citation": "il fallait garder l'essentiel de l'accord du Mercosur, qu'il décrit comme un bon accord pour les semenciers",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "num1",
+      "valeur": -1,
+      "source_url": "https://x.com/davidlisnard/status/2016554703786524732",
+      "source_type": "reseau_social",
+      "source_date": "2026-01-28",
+      "citation": "L'interdiction des réseaux sociaux aux moins de 15 ans risque de s'avérer inefficace et dangereuse pour les libertés fondamentales",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "imm8",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eu1",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "les corbeilles des « compétences » de l'Europe se sont élargies à un trop grand nombre de domaines au détriment de la souveraineté nécessaire des Etats",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eu6",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+      "source_type": "site_officiel",
+      "source_date": "2026-04-01",
+      "citation": "il faut augmenter le budget de la défense en tout cas. Oui c'est incontournable",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eu8",
+      "valeur": 1,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
+      "source_type": "site_officiel",
+      "source_date": "2024-02-29",
+      "citation": "l'urgence pour l'Ukraine, c'est d'envoyer des armes. Déjà de les produire.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eu9",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
+      "source_type": "site_officiel",
+      "source_date": "2024-02-29",
+      "citation": "l'intérêt de la France c'est que la Russie ne gagne pas cette guerre",
       "a_confirmer": true
     },
     {
@@ -6844,12 +6964,12 @@
     {
       "candidat": "retailleau",
       "mesure": "num4",
-      "valeur": -1,
-      "source_url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+      "valeur": 0.5,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Refuser a priori ces technologies quand nos voisins les utilisent, c'est a[ccepter un retard]",
-      "a_confirmer": true
+      "source_date": "2026-10-15",
+      "citation": "interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse",
+      "a_confirmer": false
     },
     {
       "candidat": "retailleau",
@@ -6945,20 +7065,20 @@
       "candidat": "retailleau",
       "mesure": "imm8",
       "valeur": -1,
-      "source_url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "La fin des aides sociales automatiques pour les étrangers […] serait appliquée aujourd'hui",
-      "a_confirmer": true
+      "source_date": "2026-11-28",
+      "citation": "Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail",
+      "a_confirmer": false
     },
     {
       "candidat": "retailleau",
       "mesure": "imm1",
-      "valeur": 0.5,
-      "source_url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/faq",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "il y a des questions interdites aux Français : la politique pénale, la politique migratoire",
+      "source_date": "2026-11-28",
+      "citation": "lancement du référendum sur la maîtrise de l'immigration",
       "a_confirmer": false
     },
     {
@@ -7150,6 +7270,186 @@
       "source_date": "2026-11-15",
       "citation": "Expulser tous ceux qui n'ont rien à faire en France",
       "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "eco9",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "le déficit repasse sous 3 % en 2031 (2,8 %) et atteint 2,2 % en 2032",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "eco12",
+      "valeur": 1,
+      "source_url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+      "source_type": "interview",
+      "source_date": "2026-08-26",
+      "citation": "Je propose exactement l'inverse : faire circuler le patrimoine vers les jeunes générations et protéger l'outil de travail",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "ecl5",
+      "valeur": 0.5,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Un prix indexé sur nos coûts de production, plus sur les marchés.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "ecl6",
+      "valeur": 0.5,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "instaurer un contrat pour différence bidirectionnel entre EDF et les fournisseurs",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "ecl7",
+      "valeur": -1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "les fournisseurs qui bénéficient d'un accès à la production nucléaire devront s'engager sur des durées longues",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "ecl8",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "La participation au mécanisme pourra conditionner l'obtention de la licence de fourniture",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "agri3",
+      "valeur": 0.5,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Sanctuariser la part non négociable liée aux matières premières",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "san5",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "la suppression de l'AME, le resserrement de la PUMa",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "san6",
+      "valeur": -1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "la suppression de l'AME, le resserrement de la PUMa",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "soli5",
+      "valeur": 0.5,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "Sans activité ni revenu : 300 euros par mois, complétés par 250 euros dès quinze heures de formation ou de recherche d'emploi",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "edu3",
+      "valeur": 0.5,
+      "source_url": "https://www.avecretailleau.fr/projet/faq",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "l'uniforme généralisé au collège",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "edu8",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "emploie des professeurs agréés et rémunérés par la Nation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "edu7",
+      "valeur": -1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-28",
+      "citation": "emploie des professeurs agréés et rémunérés par la Nation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "imm4",
+      "valeur": -1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "imm5",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "Ne subsistera qu'une voie exceptionnelle, très étroite, pour les victimes d'exploitation",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "imm6",
+      "valeur": 1,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "Porter la présence requise à deux ans avant de faire venir sa famille, relever les ressources exigées",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "eu8",
+      "valeur": 1,
+      "source_url": "https://www.20minutes.fr/diaporama/diaporama-4264443-images-guerre-ukraine-aider-aider-kiev-pensent-candidats-presidentielle-2027",
+      "source_type": "presse",
+      "source_date": "2026-11-28",
+      "citation": "Bruno Retailleau soutient l'aide militaire française pour l'Ukraine",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "eu9",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-quand-on-veut-la-paix-il-faut-se-preparer-militairement-explique-bruno-retailleau-candidat-lr-a-la-presidentielle-qui-maintient-l-aide-a-kiev_VN-202611030976.html",
+      "source_type": "presse",
+      "source_date": "2026-11-03",
+      "citation": "quand on veut la paix, il faut se préparer militairement",
+      "a_confirmer": true
     },
     {
       "candidat": "riner",

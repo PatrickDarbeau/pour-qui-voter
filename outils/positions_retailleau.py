@@ -101,3 +101,31 @@ P.update({
     'num5': (0.5, 'https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf', "nous autoriserons, dans un cadre légal et contrôlé, l'usage de la vision par ordinateur pour certains objectifs de sécurité", False, 'programme_pdf', '2026-11-15'),
     'soli4': (0.5, 'https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf', "justifiant d'au moins quinze heures d'activité hebdomadaires", False, 'programme_pdf', '2026-11-15'),
 })
+
+# --- Relevé du 28/11/2026 (complément) ---
+P.update({
+    # Positions nouvelles (site de campagne avecretailleau.fr)
+    'eco9': (1, 'https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md', 'le déficit repasse sous 3 % en 2031 (2,8 %) et atteint 2,2 % en 2032', False, 'site_officiel', '2026-11-12'),
+    'eco12': (1, 'https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/', "Je propose exactement l'inverse : faire circuler le patrimoine vers les jeunes générations et protéger l'outil de travail", True, 'interview', '2026-08-26'),
+    'ecl5': (0.5, 'https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite', 'Un prix indexé sur nos coûts de production, plus sur les marchés.', False, 'site_officiel', '2026-11-28'),
+    'ecl6': (0.5, 'https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite', 'instaurer un contrat pour différence bidirectionnel entre EDF et les fournisseurs', False, 'site_officiel', '2026-11-28'),
+    'ecl7': (-1, 'https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite', "les fournisseurs qui bénéficient d'un accès à la production nucléaire devront s'engager sur des durées longues", True, 'site_officiel', '2026-11-28'),
+    'ecl8': (1, 'https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite', "La participation au mécanisme pourra conditionner l'obtention de la licence de fourniture", True, 'site_officiel', '2026-11-28'),
+    'agri3': (0.5, 'https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations', 'Sanctuariser la part non négociable liée aux matières premières', False, 'site_officiel', '2026-11-28'),
+    'san5': (1, 'https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers', "la suppression de l'AME, le resserrement de la PUMa", True, 'site_officiel', '2026-11-12'),
+    'san6': (-1, 'https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers', "la suppression de l'AME, le resserrement de la PUMa", True, 'site_officiel', '2026-11-12'),
+    'soli5': (0.5, 'https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi', "Sans activité ni revenu : 300 euros par mois, complétés par 250 euros dès quinze heures de formation ou de recherche d'emploi", False, 'site_officiel', '2026-11-28'),
+    'edu3': (0.5, 'https://www.avecretailleau.fr/projet/faq', "l'uniforme généralisé au collège", False, 'site_officiel', '2026-11-28'),
+    'edu8': (1, 'https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et', 'emploie des professeurs agréés et rémunérés par la Nation', True, 'site_officiel', '2026-11-28'),
+    'edu7': (-1, 'https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et', 'emploie des professeurs agréés et rémunérés par la Nation', True, 'site_officiel', '2026-11-28'),
+    'imm4': (-1, 'https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques', "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension", False, 'site_officiel', '2026-11-12'),
+    'imm5': (1, 'https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques', "Ne subsistera qu'une voie exceptionnelle, très étroite, pour les victimes d'exploitation", False, 'site_officiel', '2026-11-12'),
+    'imm6': (1, 'https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle', 'Porter la présence requise à deux ans avant de faire venir sa famille, relever les ressources exigées', False, 'site_officiel', '2026-11-12'),
+    'eu8': (1, 'https://www.20minutes.fr/diaporama/diaporama-4264443-images-guerre-ukraine-aider-aider-kiev-pensent-candidats-presidentielle-2027', "Bruno Retailleau soutient l'aide militaire française pour l'Ukraine", True, 'presse', '2026-11-28'),
+    'eu9': (-1, 'https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-quand-on-veut-la-paix-il-faut-se-preparer-militairement-explique-bruno-retailleau-candidat-lr-a-la-presidentielle-qui-maintient-l-aide-a-kiev_VN-202611030976.html', 'quand on veut la paix, il faut se préparer militairement', True, 'presse', '2026-11-03'),
+    # Valeurs corrigées
+    'num4': (0.5, 'https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle', "interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse", False, 'site_officiel', '2026-10-15'),
+    'imm1': (1, 'https://www.avecretailleau.fr/projet/faq', "lancement du référendum sur la maîtrise de l'immigration", False, 'site_officiel', '2026-11-28'),
+    # « À confirmer » levé (citation qui nomme la mesure)
+    'imm8': (-1, 'https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour', "Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail", False, 'site_officiel', '2026-11-28'),
+})

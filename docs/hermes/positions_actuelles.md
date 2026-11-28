@@ -373,12 +373,14 @@
 | sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | soutient |  | https://rassemblementnational.fr/ |
 
-## lisnard — David Lisnard (55 positions sur 172 mesures)
+## lisnard — David Lisnard (67 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
 | agri1 | Interdire le glyphosate en France | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | agri2 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
+| agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | en partie | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/ |
+| agri5 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | en partie | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/ |
 | agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | agri9 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/agriculture/ |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/ |
@@ -396,8 +398,12 @@
 | edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | edu7 | Réduire le financement public des écoles privées sous contrat | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/education/ |
 | edu8 | Maintenir le financement public de l'enseignement privé sous contrat | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/education/ |
+| eu1 | Renforcer l'intégration européenne | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/ |
 | eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose |  | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
+| eu6 | Porter le budget de la défense à 3 % du PIB | en partie |  | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/ |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient | oui | https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/ |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | s'oppose | oui | https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/ |
 | imm1 | Organiser un référendum sur l'immigration | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | imm2 | Supprimer le droit du sol sur l'ensemble du territoire | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | imm3 | Maintenir le droit du sol dans les conditions actuelles | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
@@ -405,6 +411,7 @@
 | imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | imm6 | Durcir les conditions du regroupement familial | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
+| imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie | oui | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
 | ins13 | Supprimer le Sénat | s'oppose | oui | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
@@ -413,25 +420,30 @@
 | ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient |  | https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf |
 | jus1 | Instaurer des peines planchers | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/securite/ |
 | jus2 | Développer les peines alternatives à la prison | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
-| jus5 | Construire 20 000 places de prison supplémentaires | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| jus5 | Construire 20 000 places de prison supplémentaires | soutient |  | https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/ |
 | jus6 | Abaisser la majorité pénale à 16 ans | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/securite/ |
 | jus7 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/securite/ |
 | jus8 | Doubler le budget de la justice sur le quinquennat | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | log5 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| num1 | Interdire l'accès aux réseaux sociaux aux moins de 15 ans | s'oppose |  | https://x.com/davidlisnard/status/2016554703786524732 |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr2 | Porter l'âge légal de départ à la retraite à 65 ans | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| retr9 | Créer un régime de retraite universel par points | en partie |  | https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/ |
 | san2 | Réguler l'installation des médecins dans les zones déjà bien dotées | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | san3 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | sec1 | Recruter 10 000 policiers et gendarmes | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| soli1 | Bloquer les prix des carburants en période de forte inflation | en partie | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/ |
+| soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | s'oppose | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/ |
 | trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
-| trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
+| trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | soutient |  | https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf |
+| trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | en partie | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/ |
 
 ## melenchon — Jean-Luc Mélenchon (135 positions sur 172 mesures)
 
@@ -711,34 +723,49 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 
-## retailleau — Bruno Retailleau (56 positions sur 172 mesures)
+## retailleau — Bruno Retailleau (74 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
 | agri1 | Interdire le glyphosate en France | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf |
 | agri2 | Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | soutient |  | https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf |
+| agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | en partie |  | https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations |
 | agri4 | S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | en partie |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | agri8 | Faciliter la construction de réserves d'eau pour l'irrigation | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | agri9 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://republicains.fr/nos-propositions/ |
 | ecl10 | Accélérer le développement de l'éolien et du solaire | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf |
+| ecl5 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | en partie |  | https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite |
+| ecl6 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | en partie |  | https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite |
+| ecl7 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | s'oppose | oui | https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite |
+| ecl8 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | soutient | oui | https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite |
 | ecl9 | Instaurer un moratoire sur les nouvelles éoliennes | en partie |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | s'oppose | oui | https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches |
+| eco12 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | soutient | oui | https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/ |
 | eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | eco5 | Baisser les impôts de production des entreprises | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
+| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | soutient |  | https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md |
 | edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
+| edu3 | Rendre l'uniforme obligatoire à l'école | en partie |  | https://www.avecretailleau.fr/projet/faq |
 | edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
 | edu5 | Renforcer la sélection à l'entrée de l'université | soutient |  | https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf |
+| edu7 | Réduire le financement public des écoles privées sous contrat | s'oppose | oui | https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et |
+| edu8 | Maintenir le financement public de l'enseignement privé sous contrat | soutient | oui | https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et |
 | eu1 | Renforcer l'intégration européenne | s'oppose |  | https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/ |
 | eu2 | Rendre des compétences aux États membres de l'Union européenne | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | eu3 | Organiser un référendum sur la sortie de l'Union européenne | s'oppose |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
-| imm1 | Organiser un référendum sur l'immigration | en partie |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient | oui | https://www.20minutes.fr/diaporama/diaporama-4264443-images-guerre-ukraine-aider-aider-kiev-pensent-candidats-presidentielle-2027 |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-quand-on-veut-la-paix-il-faut-se-preparer-militairement-explique-bruno-retailleau-candidat-lr-a-la-presidentielle-qui-maintient-l-aide-a-kiev_VN-202611030976.html |
+| imm1 | Organiser un référendum sur l'immigration | soutient |  | https://www.avecretailleau.fr/projet/faq |
 | imm2 | Supprimer le droit du sol sur l'ensemble du territoire | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | imm3 | Maintenir le droit du sol dans les conditions actuelles | s'oppose | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| imm4 | Régulariser les travailleurs sans papiers dans les métiers en tension | s'oppose |  | https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques |
+| imm5 | Limiter les régularisations de sans-papiers aux cas exceptionnels | soutient |  | https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques |
+| imm6 | Durcir les conditions du regroupement familial | soutient |  | https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle |
 | imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | en partie |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
-| imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | s'oppose | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
+| imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | s'oppose |  | https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour |
 | imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | soutient |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | en partie |  | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
 | ins15 | Changer de Constitution pour fonder une VIe République | s'oppose | oui | https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/ |
@@ -750,7 +777,7 @@
 | log2 | Supprimer l'encadrement des loyers | soutient |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf |
 | log4 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | en partie |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf |
 | log5 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf |
-| num4 | Interdire la reconnaissance faciale dans l'espace public | s'oppose | oui | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
+| num4 | Interdire la reconnaissance faciale dans l'espace public | en partie |  | https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle |
 | num5 | Autoriser la reconnaissance faciale dans l'espace public pour la sécurité | en partie |  | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
 | num9 | Héberger les données publiques sensibles uniquement chez des prestataires européens | soutient |  | https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf |
 | retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
@@ -760,11 +787,14 @@
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
+| san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers |
+| san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose | oui | https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers |
 | san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose |  | https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/ |
 | sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
 | sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
 | sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
 | soli4 | Conditionner le RSA à 15 heures d'activité par semaine | en partie |  | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
+| soli5 | Verser le RSA sans obligation d'activité | en partie |  | https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi |
 | soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | trav2 | Réduire la durée légale du travail à 32 heures par semaine | s'oppose |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | soutient |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
