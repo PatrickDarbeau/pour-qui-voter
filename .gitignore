@@ -8,3 +8,6 @@ dist/
 
 # Documents privés (audit de sécurité…) : jamais publiés
 prive/
+
+# Fichiers de dossier Windows (étiquettes, icônes)
+desktop.ini
