@@ -1,7 +1,7 @@
 # Note d'enseignements n°1 — premier recensement et saisie de 5 programmes
 
 **Date** : 13/11/2026 · **Lot** : 7 (étapes 3 à 5 bis) · **Périmètre** : catalogue de 158 mesures (17 thèmes), 10 candidatures retenues, positions saisies pour 5 candidats (Glucksmann, Lisnard, Mélenchon, Philippe, Retailleau) — 296 positions, sources archivées le 12/11/2026.
-**Analyse chiffrée associée** : [2026-11-13_analyse_comparative.md](2026-11-13_analyse_comparative.md) (`python outils/comparer.py`).
+**Analyse chiffrée associée** : [2026-11-13_analyse_comparative_1.md](2026-11-13_analyse_comparative_1.md) (`python outils/comparer.py`).
 
 > Note de travail interne. Elle décrit la qualité de la méthode et des données, pas la valeur des programmes.
 
