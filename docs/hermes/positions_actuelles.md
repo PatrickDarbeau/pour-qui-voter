@@ -1,6 +1,6 @@
 # Positions déjà saisies dans le comparateur
 
-*Généré par `python outils/hermes_envoi.py` le 28/11/2026 (données 2026.11.28-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
+*Généré par `python outils/hermes_envoi.py` le 29/11/2026 (données 2026.11.29-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
 ## arthaud — Nathalie Arthaud (35 positions sur 172 mesures)
 
@@ -1064,6 +1064,64 @@
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.ericzemmour.fr/priorites |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie | oui | https://www.ericzemmour.fr/priorites |
 
-## villepin — Dominique de Villepin (0 positions sur 172 mesures)
+## villepin — Dominique de Villepin (57 positions sur 172 mesures)
 
-Aucune position saisie.
+| Réf. | Mesure | Position | À confirmer | Source |
+|---|---|---|---|---|
+| agri1 | Interdire le glyphosate en France | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html |
+| agri3 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html |
+| cult3 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html |
+| cult4 | Limiter à un seul grand média (télévision, radio ou presse nationale) le nombre de médias détenus par une même personne | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html |
+| cult9 | Créer un régime de protection sociale propre aux artistes-auteurs | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html |
+| ecl1 | Sortir progressivement du nucléaire | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| ecl2 | Construire de nouveaux réacteurs nucléaires | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| ecl5 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html |
+| eco1 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| eco10 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | s'oppose | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| eco11 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| eco13 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html |
+| eco14 | Laisser la commande publique ouverte à toutes les entreprises européennes | soutient | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html |
+| eco2 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html |
+| eco5 | Baisser les impôts de production des entreprises | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html |
+| eco7 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html |
+| eco9 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| edu1 | Limiter les classes à 24 élèves en primaire | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html |
+| edu2 | Augmenter le salaire des enseignants de 15 % | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html |
+| edu4 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html |
+| edu8 | Maintenir le financement public de l'enseignement privé sous contrat | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html |
+| eu5 | Maintenir la pleine participation de la France à l'OTAN | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html |
+| eu6 | Porter le budget de la défense à 3 % du PIB | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html |
+| eu8 | Maintenir ou augmenter l'aide militaire à l'Ukraine | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html |
+| eu9 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html |
+| imm7 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html |
+| imm8 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | soutient | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html |
+| imm9 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html |
+| ins1 | Instaurer le référendum d'initiative citoyenne (RIC) | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html |
+| ins11 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html |
+| ins15 | Changer de Constitution pour fonder une VIe République | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html |
+| ins16 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html |
+| ins3 | Prendre en compte le vote blanc, avec annulation de l'élection s'il arrive en tête | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html |
+| ins4 | Compter le vote blanc à part, sans effet sur le résultat | s'oppose | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html |
+| jus2 | Développer les peines alternatives à la prison | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html |
+| jus8 | Doubler le budget de la justice sur le quinquennat | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html |
+| log3 | Construire 150 000 logements sociaux par an | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html |
+| log6 | Faire revenir les autoroutes concédées dans le giron de l'État | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html |
+| log8 | Garantir un service public de base à moins de 30 minutes de chaque habitant | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html |
+| num8 | Interdire l'usage du téléphone portable au collège et au lycée | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html |
+| om2 | Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html |
+| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr2 | Porter l'âge légal de départ à la retraite à 65 ans | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr3 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| retr9 | Créer un régime de retraite universel par points | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
+| san4 | Rembourser intégralement les soins dentaires et optiques | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html |
+| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html |
+| san9 | Supprimer les franchises médicales restant à la charge des patients | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html |
+| sec7 | Recréer une police de proximité | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html |
+| soli1 | Bloquer les prix des carburants en période de forte inflation | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |
+| trav6 | Indexer automatiquement les salaires sur l'inflation | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html |
+| trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |

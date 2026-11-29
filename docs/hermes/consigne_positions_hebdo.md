@@ -66,8 +66,9 @@ La liste des mesures se trouve dans le fichier `mesures_par_theme.md` du dossier
 - Parti : `https://les-patriotes.fr` (projet pour la France). Chercher un éventuel site de campagne 2027.
 
 ### villepin — Dominique de Villepin (La France humaniste)
-- Candidature annoncée le 20/11/2026 ; aucune position encore saisie : relevé complet.
-- Mouvement : `https://lafrancehumaniste.fr` (site affiché par le navigateur : la page statique est presque vide). Chercher un éventuel site de campagne 2027 et un programme ; à défaut, les annonces de la conférence de presse du 20/11/2026 (comptes publics, « big bang » fiscal, suppression des niches) rapportées par la presse, « à confirmer ».
+- Candidature annoncée le 20/11/2026 ; premier relevé saisi le 29/11/2026 (57 positions, note n°15) : mode « complément ».
+- Programme « Réussir à nouveau » (258 propositions, 20/11/2026) : `https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html` à `chapitre-25.html`. Signaler toute proposition modifiée ou ajoutée.
+- Chercher en priorité, dans les entretiens et émissions (texte publié), les sujets absents du programme : drogues, droit du sol, regroupement familial, proportionnelle, Mercosur, voitures thermiques après 2035, zone euro, Sénat, AME.
 
 *François Ruffin a retiré sa candidature le 21/11/2026 : il n'est plus suivi.*
 

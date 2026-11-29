@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "2026.11.28-test",
-  "date": "2026-11-28",
+  "version": "2026.11.29-test",
+  "date": "2026-11-29",
   "origine": "officiel",
   "demo": false,
   "brouillon": true,
@@ -2337,7 +2337,7 @@
       "parti": "La France humaniste",
       "couleur": "#3f6e9e",
       "biographie": "Ancien Premier ministre (2005-2007) et ancien ministre des Affaires étrangères. Fondateur en juin 2025 du mouvement La France humaniste. Candidature annoncée le 20 novembre 2026 lors d'une conférence de presse à Paris.",
-      "slogan": null,
+      "slogan": "Réussir à nouveau",
       "date_naissance": "1953-11-14",
       "lieu_naissance": "Rabat (Maroc)",
       "formation": "Université Paris-X ; université Paris-II ; Sciences Po Paris ; École nationale d'administration (ENA)",
@@ -2363,8 +2363,7 @@
       ],
       "consulte_le": "2026-11-12",
       "a_verifier": [
-        "Candidature ajoutée le 28/11/2026 : positions non encore relevées",
-        "Site de campagne propre au candidat (lafrancehumaniste.fr est le site du mouvement)"
+        "Site de campagne propre au candidat (lafrancehumaniste.fr, site du mouvement, publie le programme « Réussir à nouveau » du 20/11/2026)"
       ]
     },
     {
@@ -12569,6 +12568,576 @@
       "a_confirmer": true
     },
     {
+      "candidat": "villepin",
+      "mesure": "eco1",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "En rétablissant l'Impôt sur la Fortune, suivant un barème proche de celui de 2016",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco2",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "un impôt unique sur le patrimoine intégrant un rétablissement des barèmes de l'Impôt sur la Fortune",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco5",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Supprimer les impôts de production dans le cadre de la simplification fiscale",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco7",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "intégrant l'ensemble des aides à l'entreprise et les conditionnant à des engagements sociaux, économiques et environnementaux",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco9",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %)",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco10",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "En fixant par loi organique une règle pluriannuelle pour les déficits",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco11",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco13",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Défendre un « Buy European Act » pour permettre l'orientation de la commande publique en fonction de critères de souveraineté et de durabilité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco14",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Défendre un « Buy European Act » pour permettre l'orientation de la commande publique en fonction de critères de souveraineté et de durabilité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "trav6",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "en réindexant le point d'indice sur l'inflation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "trav7",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "en réservant 30 % des sièges dans les conseils d'administration des entreprises de plus de 1 000 salariés",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr1",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Chacun part à l'âge qu'il souhaite en fonction d'une formule de calcul universelle",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr2",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Chacun part à l'âge qu'il souhaite en fonction d'une formule de calcul universelle",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr3",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Chacun part à l'âge qu'il souhaite en fonction d'une formule de calcul universelle",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr4",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Chacun part à l'âge qu'il souhaite en fonction d'une formule de calcul universelle",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr5",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "un étage de solidarité nationale sous forme d'une retraite par capitalisation publique à rendement fixe dans le cadre du Fonds France",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr6",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "un étage de solidarité nationale sous forme d'une retraite par capitalisation publique à rendement fixe dans le cadre du Fonds France",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr8",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "La pénibilité, les écarts d'espérance de vie suivant les voies professionnelles sont pris en compte de façon transparente par des points additionnels",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "retr9",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "un étage de solidarité professionnelle, majoritaire, par points, fidèle au principe de la retraite par répartition et géré par les partenaires sociaux",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "san4",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "san8",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Généraliser la possibilité d'une prise en charge palliative de qualité pour toutes les personnes en fin de vie",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "san9",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "soli1",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "soli2",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "edu1",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "garantissant des classes à plus faibles effectifs là où la priorité sociale est la plus grande",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "edu2",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Revaloriser les métiers pédagogiques d'au moins 10 %",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "edu4",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "la plateforme Parcoursup sera recalibrée en instrument d'aide à la décision à disposition des conseillers d'orientation",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "edu8",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Le privé, largement financé sur fonds publics, doit prendre toute sa part de la mixité sociale",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "num8",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "l'interdiction effective des téléphones portables dans l'enceinte des établissements",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "cult3",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Allouer une fraction constante de 4 % de l'impôt sur le revenu au financement de l'audiovisuel public",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "cult4",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Contrôler les entreprises multimédia par la refonte des seuils de concentration sectoriels",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "cult9",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Créer un statut des artistes assurant aux créateurs un revenu garanti de 1 000 euros par mois",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ecl1",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Il faudra poursuivre le programme des six EPR2",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ecl2",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Il faudra poursuivre le programme des six EPR2",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ecl5",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "des prix proches du coût de production du parc électrique français, nucléaire et renouvelable, au lieu de dépendre des prix du marché européen",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "agri1",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Réduire de moitié l'usage des phytosanitaires d'ici 2030",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "agri3",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "contrats de long terme fixant volumes et prix en tenant compte des coûts de production",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "log3",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "lançant des chantiers nationaux de production de 100 000 logements sociaux par an",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "log6",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "log8",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "assurer une infrastructure de services publics et citoyens essentiels dans un rayon de vingt minutes",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "om2",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Des évolutions sont possibles allant jusqu'à l'autonomie lorsque les populations le souhaitent librement, démocratiquement et en toute transparence",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "sec7",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Créer une véritable politique de la sécurité de proximité en renforçant les polices municipales",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "jus2",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "en développant le bracelet électronique comme complément à l'incarcération",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "jus8",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Décupler des capacités de traitement des tribunaux par l'accélération du programme de recrutement de magistrats",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "imm7",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "ni des préférences nationales qui changeraient le régime mais n'en ont pas, en réalité les moyens légaux",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "imm8",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "ni des préférences nationales qui changeraient le régime mais n'en ont pas, en réalité les moyens légaux",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "imm9",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "visant à augmenter fortement la réadmission de personnes sous OQTF par les pays d'origine",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eu5",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Réformer l'Organisation du Traité de l'Atlantique Nord pour y inscrire un pilier de défense européen, membre immédiat de l'Alliance",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eu6",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eu8",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "une pérennisation de l'effort de soutien financier et de défense à l'Ukraine",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eu9",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "une pérennisation de l'effort de soutien financier et de défense à l'Ukraine",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins1",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Créer le dispositif du référendum citoyen en permettant sur pétition d'une proportion significative d'électeurs",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins3",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "assorti d'une reconnaissance et d'une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins4",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "assorti d'une reconnaissance et d'une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins11",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Créer un pouvoir autonome de sanction administrative de la HATVP pour certaines mobilités irrégulières",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins15",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "pas d'inventer des ordonnances imaginaires, des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins16",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Les institutions de la Constitution de 1958 donnent justement les moyens au Président de la République",
+      "a_confirmer": false
+    },
+    {
       "candidat": "zemmour",
       "mesure": "imm4",
       "valeur": -1,
@@ -12890,6 +13459,6 @@
     }
   ],
   "journal": [
-    "Pack de test : 172 mesures, 17 candidats dont 16 avec positions en brouillon à relire ; positions non encore saisies : de Villepin."
+    "Pack de test : 172 mesures, 17 candidats dont 17 avec positions en brouillon à relire ; positions non encore saisies : aucun."
   ]
 }

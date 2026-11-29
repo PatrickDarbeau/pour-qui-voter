@@ -34,7 +34,7 @@ COULEURS = {
     # Ajouts du 13/11/2026 (proposition, à valider par l'éditeur)
     "arthaud": "#8b0a14", "asselineau": "#057c85", "dupont_aignan": "#1f2f6b", "philippot": "#5a6b7d",
     "ruffin": "#e4572e", "tondelier": "#2e9e44",
-    # Ajout du 28/11/2026 (proposition, à valider par l'éditeur)
+    # Ajout du 28/11/2026 (validée par l'éditeur le 28/11/2026)
     "villepin": "#3f6e9e",
 }
 
@@ -240,11 +240,11 @@ CANDIDATS = [
     {
         "id": "villepin", "prenom": "Dominique", "nom": "de Villepin", "parti": "La France humaniste",
         "biographie": "Ancien Premier ministre (2005-2007) et ancien ministre des Affaires étrangères. Fondateur en juin 2025 du mouvement La France humaniste. Candidature annoncée le 20 novembre 2026 lors d'une conférence de presse à Paris.",
-        "slogan": None,
+        "slogan": "Réussir à nouveau",
         "site_officiel": "https://lafrancehumaniste.fr", "site_type": "mouvement",
         "sources": ["https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
                     "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-dominique-de-villepin-est-candidat-29422066.html"],
-        "a_verifier": ["Candidature ajoutée le 28/11/2026 : positions non encore relevées", "Site de campagne propre au candidat (lafrancehumaniste.fr est le site du mouvement)"],
+        "a_verifier": ["Site de campagne propre au candidat (lafrancehumaniste.fr, site du mouvement, publie le programme « Réussir à nouveau » du 20/11/2026)"],
     },
     {
         "id": "zemmour", "prenom": "Éric", "nom": "Zemmour", "parti": "Reconquête",

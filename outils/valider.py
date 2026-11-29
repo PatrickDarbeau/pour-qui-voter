@@ -25,7 +25,10 @@ PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "j
                     # Positions intermédiaires explicites (relevés du 28/11 de Retailleau et Lisnard),
                     # examinées le 28/11/2026, à valider par l'éditeur (note n°14)
                     ("retailleau", "soli4"), ("retailleau", "ecl5"), ("retailleau", "num4"),
-                    ("lisnard", "agri4")}
+                    ("lisnard", "agri4"),
+                    # Troisième option (aucun âge légal de départ), premier relevé de Villepin,
+                    # examinée le 29/11/2026, à valider par l'éditeur (note n°15)
+                    ("villepin", "retr1")}
 
 
 def valider(pack):

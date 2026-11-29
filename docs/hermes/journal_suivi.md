@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 28/11/2026 à 23:25. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 29/11/2026 à 11:41. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -18,6 +18,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | 2026-11-28 | roussel | complément | `d6ec868e0223` | ✅ livré le 28/11 16:43 (24 Ko) | `2026-11-28_positions-roussel.md` | oui | 28/11/2026 : 7 positions ajoutées (eco6, trav1, trav6, agri4, agri5, sec1, sec7) — note n°13 |
 | 2026-11-28 | retailleau | complément | `8994747558a8` | ✅ livré le 28/11 17:04 (39 Ko) | `2026-11-28_positions-retailleau.md` | oui | 28/11/2026 : 18 positions ajoutées, num4 (−1 → 0,5) et imm1 (0,5 → 1) corrigées, imm8 levée ; eco10 et san2 écartées ; source d'agri8/agri9 conservée — note n°14 |
 | 2026-11-28 | lisnard | complément | `c27e46db55b9` | ✅ livré le 28/11 17:19 (30 Ko) | `2026-11-28_positions-lisnard.md` | oui | 28/11/2026 : 12 positions ajoutées (5 citations reprises sur les pages Questions réécrites), jus5 et trav3 corrigées (0,5 → 1) ; trav1, retr7, trav5, san7, san8 écartées — note n°14 |
+| 2026-11-28 | villepin | relevé | `631a52491c63` | ✅ livré le 29/11 00:10 (53 Ko) | `2026-11-28_positions-villepin.md` | oui | 29/11/2026 : premier relevé : 57 positions saisies (60 citations retrouvées mot pour mot) ; eco14 (−1 → 1) et ins4 (0,5 → −1) corrigées ; trav1, retr7, soli6 écartées — note n°15 |
 | 2026-11-21 | arthaud | relevé | `1626c0521f1c` | ✅ livré le 21/11 07:26 (32 Ko) | `2026-11-21_positions-arthaud.md` | oui | 27/11/2026 : 3 positions ajoutées (eco13, retr7, soli1) ; eco14, agri4, agri5, eu1, eu2 écartées (R3) ; source d'eco6 inchangée — note n°9 |
 | 2026-11-21 | asselineau | relevé | `3621c0735026` | ✅ livré le 21/11 08:05 (25 Ko) | `2026-11-21_positions-asselineau.md` | oui | 27/11/2026 : 8 positions ajoutées ; retraits de trav1, retr5, retr6, retr7 non retenus (liste toujours présente sur upr.fr/le-frexit) — note n°9 |
 | 2026-11-21 | dupont_aignan | relevé | `1942c2dd9be6` | ✅ livré le 21/11 08:45 (44 Ko) | `2026-11-21_positions-dupont-aignan.md` | oui | 27/11/2026 : 15 positions ajoutées ; eco10, retr1, retr4, san7, cult9, log3 écartées — note n°9 |
