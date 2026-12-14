@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 14/12/2026 à 17:20. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 14/12/2026 à 19:20. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -11,10 +11,10 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | 2026-12-12 | arthaud | relevé | `321b697a7738` | ✅ livré le 12/12 07:20 (49 Ko) | `2026-12-12_positions-arthaud.md` | oui | — |
 | 2026-12-12 | asselineau | relevé | `f42425559b5e` | ✅ livré le 12/12 07:41 (47 Ko) | `2026-12-12_positions-asselineau.md` | oui | — |
 | 2026-12-12 | dupont_aignan | relevé | `142ac0a2ca03` | ✅ livré le 12/12 08:12 (81 Ko) | `2026-12-12_positions-dupont-aignan.md` | oui | — |
-| 2026-12-12 | philippot | relevé | `7788cb87b56b` | ⚠️ terminé (error) le 12/12 08:25, **sans livrable** | `2026-12-12_positions-philippot.md` | non | — |
-| 2026-12-12 | riner | relevé | `b4d125f0265b` | ⚠️ terminé (error) le 12/12 08:35, **sans livrable** | `2026-12-12_positions-riner.md` | non | — |
+| 2026-12-12 | philippot | relevé | `7788cb87b56b` | ✅ livré le 14/12 17:37 (53 Ko) | `2026-12-12_positions-philippot.md` | oui | — |
+| 2026-12-12 | riner | relevé | `b4d125f0265b` | ✅ livré le 14/12 17:53 (32 Ko) | `2026-12-12_positions-riner.md` | oui | — |
 | 2026-12-12 | tondelier | relevé | `df6a9166eb35` | ⚠️ terminé (error) le 12/12 08:45, **sans livrable** | `2026-12-12_positions-tondelier.md` | non | — |
-| 2026-12-12 | villepin | relevé | `3ef4f7dcb3c4` | ⚠️ terminé (error) le 12/12 08:55, **sans livrable** | `2026-12-12_positions-villepin.md` | non | — |
+| 2026-12-12 | villepin | relevé | `3ef4f7dcb3c4` | ✅ livré le 14/12 18:16 (78 Ko) | `2026-12-12_positions-villepin.md` | oui | — |
 | 2026-12-12 | lepen | complément | `91d52ab7a011` | ⚠️ terminé (error) le 12/12 09:05, **sans livrable** | `2026-12-12_positions-lepen.md` | non | — |
 | 2026-12-12 | zemmour | complément | `de5367a10a3d` | ⚠️ terminé (error) le 12/12 09:15, **sans livrable** | `2026-12-12_positions-zemmour.md` | non | — |
 | 2026-12-12 | attal | complément | `d50581723459` | ⚠️ terminé (error) le 12/12 09:25, **sans livrable** | `2026-12-12_positions-attal.md` | non | — |
