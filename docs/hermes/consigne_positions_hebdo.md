@@ -72,9 +72,7 @@ La liste des mesures se trouve dans le fichier `mesures_par_theme.md` du dossier
 
 *François Ruffin a retiré sa candidature le 21/11/2026 : il n'est plus suivi.*
 
-### tondelier — Marine Tondelier (Les Écologistes)
-- Site de campagne : `https://marinetondelier.fr` (engagements pour 2027).
-- Parti : `https://lesecologistes.fr` (projet, motions, programme 2027).
+*Marine Tondelier a retiré sa candidature le 13/12/2026 (accord des Écologistes avec La France insoumise, au profit de Jean-Luc Mélenchon) : elle n'est plus suivie.*
 
 ### riner — Teddy Riner (sans étiquette, « La France qu'on veut »)
 - Site de campagne annoncé : `https://riner2027.fr` (erreur 530 le 13/11/2026 ; contact `contact@riner2027.fr` affiché sur son compte Instagram vérifié). Tester `https://riner2027.fr` et `https://www.riner2027.fr` ; s'ils répondent, vérifier les mentions légales.

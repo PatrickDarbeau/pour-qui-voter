@@ -152,6 +152,13 @@ CANDIDATS = [
         "site_officiel": "https://marinetondelier.fr", "site_type": "campagne",
         "sources": [FI, "https://marinetondelier.fr"],
         "a_verifier": [VERIF_POS],
+        # Accord de coalition avec LFI annoncé le 30/11/2026, approuvé par les adhérents le 13/12/2026 ;
+        # consigné le 14/12/2026 à la demande de l'éditeur
+        "statut": "retire",
+        "retrait": {"date": "2026-12-13",
+                    "motif": "Candidature retirée au profit de Jean-Luc Mélenchon : l'accord de coalition entre Les Écologistes et La France insoumise, annoncé le 30 novembre 2026, a été approuvé le 13 décembre 2026 par 67 % des adhérents.",
+                    "sources": ["https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+                                "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"]},
     },
     {
         "id": "attal", "prenom": "Gabriel", "nom": "Attal", "parti": "Renaissance",

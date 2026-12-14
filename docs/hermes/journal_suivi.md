@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 14/12/2026 à 17:08. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 14/12/2026 à 17:20. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -23,7 +23,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 | 2026-12-05 | dupont_aignan | relevé | `02d7228cec2b` | ✅ livré le 05/12 07:54 (73 Ko) | `2026-12-05_positions-dupont-aignan.md` | oui | — |
 | 2026-12-05 | philippot | relevé | `c7f5fa277cfe` | ✅ livré le 05/12 08:11 (48 Ko) | `2026-12-05_positions-philippot.md` | oui | — |
 | 2026-12-05 | riner | relevé | `a4bd2e544b9a` | ✅ livré le 05/12 08:29 (34 Ko) | `2026-12-05_positions-riner.md` | oui | — |
-| 2026-12-05 | tondelier | relevé | `de30138af298` | ✅ livré le 05/12 08:47 (71 Ko) | `2026-12-05_positions-tondelier.md` | oui | — |
+| 2026-12-05 | tondelier | relevé | `de30138af298` | ✅ livré le 05/12 08:47 (71 Ko) | `2026-12-05_positions-tondelier.md` | oui | 14/12/2026 : non saisi : candidature retirée le 13/12/2026 (accord Écologistes–LFI, au profit de Mélenchon) |
 | 2026-12-05 | villepin | relevé | `300c0b692611` | ⚠️ terminé (error) le 05/12 09:00, **sans livrable** | `2026-12-05_positions-villepin.md` | non | — |
 | 2026-12-05 | philippe | complément | `c23ee8567711` | ⚠️ terminé (error) le 05/12 09:10, **sans livrable** | `2026-12-05_positions-philippe.md` | non | — |
 | 2026-12-05 | glucksmann | complément | `1f3ac3dbf170` | ⚠️ terminé (error) le 05/12 09:20, **sans livrable** | `2026-12-05_positions-glucksmann.md` | non | — |

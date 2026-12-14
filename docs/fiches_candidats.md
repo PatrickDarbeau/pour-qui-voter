@@ -1,6 +1,6 @@
 # Fiches de profil des candidats — brouillon à relire (lot 7, étape 3)
 
-*Généré par `python outils/candidats.py` le 29/11/2026. Sources consultées le 2026-11-12. Listes retenues : `docs/candidatures_probables.txt`, complétée par `docs/candidatures_serieuses.txt` et Nathalie Arthaud.*
+*Généré par `python outils/candidats.py` le 14/12/2026. Sources consultées le 2026-11-12. Listes retenues : `docs/candidatures_probables.txt`, complétée par `docs/candidatures_serieuses.txt` et Nathalie Arthaud.*
 
 **17 candidats.** Biographies limitées à des faits vérifiables et sourcés ; couleurs choisies par l'éditeur (tendance politique). Naissance, formation et profession : Wikipédia, consulté le 2026-11-13.
 
