@@ -158,7 +158,8 @@ P.update({
 
 # --- Relevés des 05/12 et 12/12/2026 (vérifiés le 15/12/2026, citations retrouvées mot pour mot) ---
 # cult9 écartée (le régime des intermittents n'est pas celui des artistes-auteurs) ; log3 écartée
-# (400 000 logements par an, sans part de logements sociaux). eco1 : arbitrage de l'éditeur (note n°16).
+# (400 000 logements par an, sans part de logements sociaux). eco1 maintenue à −1 « à confirmer »
+# (arbitrage du 15/12/2026, note n°16 : la page « Sciences » de 2024 cède devant la brochure Logement de 2026).
 ECOW = "https://www.debout-la-france.fr/projet/economie/"
 AGE62 = "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois."
 P.update({

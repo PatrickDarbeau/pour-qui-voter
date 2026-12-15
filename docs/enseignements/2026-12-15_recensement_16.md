@@ -76,15 +76,19 @@ Pour Villepin, Hermès repropose trav1, retr7 et soli6, ainsi que les anciennes 
    - C'est la structure même de la mesure eco1.
    - Mais la page n'a pas été modifiée depuis 2024 (R6).
    - Faut-il passer eco1 à 0,5 ou à 1, ou la laisser vide ?
-2. **Dupont-Aignan om2 0,5 → −1** (appliqué) : « les statuts d'autonomie à la noix […] ça doit cesser ». L'ancienne valeur reposait sur l'ouverture à un référendum d'indépendance, qui est un autre objet.
+   - **Arbitré le 15/12/2026 : eco1 maintenue à −1 « à confirmer »**. Le document officiel le plus récent (brochure Logement de septembre 2026) parle de l'IFI, qu'il réforme sans rétablir d'impôt sur la fortune ; la page de 2024 est antérieure à la campagne (R6). Une source de campagne explicite (2027) pourra trancher plus tard.
+2. **Dupont-Aignan om2 0,5 → −1** (appliqué) : « les statuts d'autonomie à la noix […] ça doit cesser ». L'ancienne valeur reposait sur l'ouverture à un référendum d'indépendance, qui est un autre objet. **Arbitré le 15/12/2026 : −1 validé.**
 3. **Paires déclarées dans `PAIRES_EXAMINEES`** :
    - Le Pen ecl5/ecl6 (0,5/0,5 : prix de l'électricité fixé en France mais renégocié avec les partenaires) ;
    - Le Pen om4/om5 (0,5/0,5 : octroi de mer recentré, ni supprimé ni maintenu) ;
    - Attal retr1/retr2 (−1/−1 : troisième option, durée de cotisation seule) ;
    - Mélenchon eu8/eu9 (0,5/0,5 : soutien hors missiles longue portée, priorité à la diplomatie).
-4. **Sources postérieures à la date du relevé** (Philippe, *Grand Continent* du 11/12 : 9 positions « à confirmer ») : la règle retenue ici est de dater la position de sa source, pas du relevé. Est-ce validé ?
-5. **Mélenchon cult1 = 1** : 1 % du PIB de dépense publique culturelle est plus ambitieux que 1 % du budget de l'État (R2).
-6. **Riner eco9 = 0,5** (déduite) : la citation porte sur la dette, pas sur le déficit. C'est la même lecture que pour Lisnard (« réduction des déficits », sans chiffre).
+   - **Arbitré le 15/12/2026 : les quatre paires sont validées.**
+4. **Sources postérieures à la date du relevé** (Philippe, *Grand Continent* du 11/12 : 9 positions « à confirmer ») : la règle retenue ici est de dater la position de sa source, pas du relevé. Est-ce validé ? **Arbitré le 15/12/2026 : validé** ; la règle est ajoutée à R6.
+5. **Mélenchon cult1 = 1** : 1 % du PIB de dépense publique culturelle est plus ambitieux que 1 % du budget de l'État (R2). **Arbitré le 15/12/2026 : 1 validé.**
+6. **Riner eco9 = 0,5** (déduite) : la citation porte sur la dette, pas sur le déficit. C'est la même lecture que pour Lisnard (« réduction des déficits », sans chiffre). **Arbitré le 15/12/2026 : 0,5 validé.**
+
+Tous les arbitrages de la note n°16 sont rendus.
 
 Les arbitrages des notes n°10, n°11, n°14 et n°15 restent ouverts.
 
