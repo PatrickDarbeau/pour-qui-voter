@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 15/12/2026 à 15:33. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 15/12/2026 à 15:48. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -8,26 +8,26 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 
 | Semaine du | Candidat | Mode | Tâche | Statut chez Hermès | Livrable | Rapatrié | Suite donnée |
 |---|---|---|---|---|---|---|---|
-| 2026-12-12 | arthaud | relevé | `321b697a7738` | ✅ livré le 12/12 07:20 (49 Ko) | `2026-12-12_positions-arthaud.md` | oui | — |
-| 2026-12-12 | asselineau | relevé | `f42425559b5e` | ✅ livré le 12/12 07:41 (47 Ko) | `2026-12-12_positions-asselineau.md` | oui | — |
-| 2026-12-12 | dupont_aignan | relevé | `142ac0a2ca03` | ✅ livré le 12/12 08:12 (81 Ko) | `2026-12-12_positions-dupont-aignan.md` | oui | — |
-| 2026-12-12 | philippot | relevé | `7788cb87b56b` | ✅ livré le 14/12 17:37 (53 Ko) | `2026-12-12_positions-philippot.md` | oui | — |
-| 2026-12-12 | riner | relevé | `b4d125f0265b` | ✅ livré le 14/12 17:53 (32 Ko) | `2026-12-12_positions-riner.md` | oui | — |
+| 2026-12-12 | arthaud | relevé | `321b697a7738` | ✅ livré le 12/12 07:20 (49 Ko) | `2026-12-12_positions-arthaud.md` | oui | 15/12/2026 : eco11 écartée ; corroborations sans changement — note n°16 |
+| 2026-12-12 | asselineau | relevé | `f42425559b5e` | ✅ livré le 12/12 07:41 (47 Ko) | `2026-12-12_positions-asselineau.md` | oui | 15/12/2026 : aucune position nouvelle ; citation d'eu11 corrigée — note n°16 |
+| 2026-12-12 | dupont_aignan | relevé | `142ac0a2ca03` | ✅ livré le 12/12 08:12 (81 Ko) | `2026-12-12_positions-dupont-aignan.md` | oui | 15/12/2026 : retr1 (0,5) et retr4 (−1) ajoutées ; cult9, log3 écartées ; eco1 soumise à l'éditeur — note n°16 |
+| 2026-12-12 | philippot | relevé | `7788cb87b56b` | ✅ livré le 14/12 17:37 (53 Ko) | `2026-12-12_positions-philippot.md` | oui | 15/12/2026 : aucune position nouvelle — note n°16 |
+| 2026-12-12 | riner | relevé | `b4d125f0265b` | ✅ livré le 14/12 17:53 (32 Ko) | `2026-12-12_positions-riner.md` | oui | 15/12/2026 : aucune nouveauté (positions saisies avec le relevé du 05/12) — note n°16 |
 | 2026-12-12 | tondelier | relevé | `df6a9166eb35` | ⚠️ terminé (error) le 12/12 08:45, **sans livrable** | `2026-12-12_positions-tondelier.md` | non | — |
-| 2026-12-12 | villepin | relevé | `3ef4f7dcb3c4` | ✅ livré le 14/12 18:16 (78 Ko) | `2026-12-12_positions-villepin.md` | oui | — |
-| 2026-12-12 | lepen | complément | `91d52ab7a011` | ✅ livré le 14/12 22:48 (34 Ko) | `2026-12-12_positions-lepen.md` | oui | — |
-| 2026-12-12 | zemmour | complément | `de5367a10a3d` | ✅ livré le 14/12 23:03 (25 Ko) | `2026-12-12_positions-zemmour.md` | oui | — |
-| 2026-12-12 | attal | complément | `d50581723459` | ✅ livré le 14/12 23:25 (40 Ko) | `2026-12-12_positions-attal.md` | oui | — |
-| 2026-12-05 | arthaud | relevé | `3046cb937c70` | ✅ livré le 05/12 07:15 (42 Ko) | `2026-12-05_positions-arthaud.md` | oui | — |
-| 2026-12-05 | asselineau | relevé | `279accb9d081` | ✅ livré le 05/12 07:32 (40 Ko) | `2026-12-05_positions-asselineau.md` | oui | — |
-| 2026-12-05 | dupont_aignan | relevé | `02d7228cec2b` | ✅ livré le 05/12 07:54 (73 Ko) | `2026-12-05_positions-dupont-aignan.md` | oui | — |
-| 2026-12-05 | philippot | relevé | `c7f5fa277cfe` | ✅ livré le 05/12 08:11 (48 Ko) | `2026-12-05_positions-philippot.md` | oui | — |
-| 2026-12-05 | riner | relevé | `a4bd2e544b9a` | ✅ livré le 05/12 08:29 (34 Ko) | `2026-12-05_positions-riner.md` | oui | — |
+| 2026-12-12 | villepin | relevé | `3ef4f7dcb3c4` | ✅ livré le 14/12 18:16 (78 Ko) | `2026-12-12_positions-villepin.md` | oui | 15/12/2026 : ecl10, agri2, agri4, agri6, imm3 ajoutées ; ecl11/ecl12 écartées ; décisions de la note n°15 maintenues — note n°16 |
+| 2026-12-12 | lepen | complément | `91d52ab7a011` | ✅ livré le 14/12 22:48 (34 Ko) | `2026-12-12_positions-lepen.md` | oui | 15/12/2026 : 19 positions ajoutées, om4/om5/om6 modifiées ; eco9 ramenée à 0,5 ; eu9 écartée — note n°16 |
+| 2026-12-12 | zemmour | complément | `de5367a10a3d` | ✅ livré le 14/12 23:03 (25 Ko) | `2026-12-12_positions-zemmour.md` | oui | 15/12/2026 : 12 positions ajoutées (presse, à confirmer) ; san1 écartée — note n°16 |
+| 2026-12-12 | attal | complément | `d50581723459` | ✅ livré le 14/12 23:25 (40 Ko) | `2026-12-12_positions-attal.md` | oui | 15/12/2026 : 12 positions ajoutées — note n°16 |
+| 2026-12-05 | arthaud | relevé | `3046cb937c70` | ✅ livré le 05/12 07:15 (42 Ko) | `2026-12-05_positions-arthaud.md` | oui | 15/12/2026 : aucune position nouvelle ; remplacé par le relevé du 12/12 — note n°16 |
+| 2026-12-05 | asselineau | relevé | `279accb9d081` | ✅ livré le 05/12 07:32 (40 Ko) | `2026-12-05_positions-asselineau.md` | oui | 15/12/2026 : ecl5, ecl6, ecl11, ecl12 ajoutées (déduites, à confirmer) — note n°16 |
+| 2026-12-05 | dupont_aignan | relevé | `02d7228cec2b` | ✅ livré le 05/12 07:54 (73 Ko) | `2026-12-05_positions-dupont-aignan.md` | oui | 15/12/2026 : om2 0,5 → −1 ; repris par le relevé du 12/12 — note n°16 |
+| 2026-12-05 | philippot | relevé | `c7f5fa277cfe` | ✅ livré le 05/12 08:11 (48 Ko) | `2026-12-05_positions-philippot.md` | oui | 15/12/2026 : aucune position nouvelle — note n°16 |
+| 2026-12-05 | riner | relevé | `a4bd2e544b9a` | ✅ livré le 05/12 08:29 (34 Ko) | `2026-12-05_positions-riner.md` | oui | 15/12/2026 : eco9, san1, jus5, jus8, eu6 ajoutées (à confirmer) ; eco5 écartée — note n°16 |
 | 2026-12-05 | tondelier | relevé | `de30138af298` | ✅ livré le 05/12 08:47 (71 Ko) | `2026-12-05_positions-tondelier.md` | oui | 14/12/2026 : non saisi : candidature retirée le 13/12/2026 (accord Écologistes–LFI, au profit de Mélenchon) |
 | 2026-12-05 | villepin | relevé | `300c0b692611` | ⚠️ terminé (error) le 05/12 09:00, **sans livrable** | `2026-12-05_positions-villepin.md` | non | — |
-| 2026-12-05 | philippe | complément | `c23ee8567711` | ✅ livré le 15/12 03:41 (35 Ko) | `2026-12-05_positions-philippe.md` | oui | — |
-| 2026-12-05 | glucksmann | complément | `1f3ac3dbf170` | ✅ livré le 15/12 04:04 (26 Ko) | `2026-12-05_positions-glucksmann.md` | oui | — |
-| 2026-12-05 | melenchon | complément | `395a09dc5e45` | ✅ livré le 15/12 04:27 (27 Ko) | `2026-12-05_positions-melenchon.md` | oui | — |
+| 2026-12-05 | philippe | complément | `c23ee8567711` | ✅ livré le 15/12 03:41 (35 Ko) | `2026-12-05_positions-philippe.md` | oui | 15/12/2026 : 18 positions ajoutées (9 tirées du Grand Continent du 11/12, à confirmer), jus7 levée ; san1, edu4, ecl11, ecl12, eu1, eu2 écartées ; retrait d'imm7 refusé (citation toujours en ligne) — note n°16 |
+| 2026-12-05 | glucksmann | complément | `1f3ac3dbf170` | ✅ livré le 15/12 04:04 (26 Ko) | `2026-12-05_positions-glucksmann.md` | oui | 15/12/2026 : retr5, retr6, edu6, eco14 ajoutées ; eco13 levée ; trav1 laissée à 0,5 — note n°16 |
+| 2026-12-05 | melenchon | complément | `395a09dc5e45` | ✅ livré le 15/12 04:27 (27 Ko) | `2026-12-05_positions-melenchon.md` | oui | 15/12/2026 : 11 positions ajoutées, 7 « à confirmer » levés, citation d'eu7 remplacée ; imm9 écartée — note n°16 |
 | 2026-11-28 | arthaud | relevé | `c29ff2a1adee` | ✅ livré le 28/11 12:10 (37 Ko) | `2026-11-28_positions-arthaud.md` | oui | 28/11/2026 : 3 positions ajoutées (sec4, log2, ecl11) ; eco11 écartée (déduction) — note n°11 |
 | 2026-11-28 | asselineau | relevé | `59d1052225b8` | ✅ livré le 28/11 12:24 (30 Ko) | `2026-11-28_positions-asselineau.md` | oui | 28/11/2026 : aucune position nouvelle ; trav1, retr5, retr6, retr7 rétablies par Hermès (déjà conservées le 27/11) — note n°11 |
 | 2026-11-28 | dupont_aignan | relevé | `af7a1f1e4267` | ✅ livré le 28/11 12:53 (68 Ko) | `2026-11-28_positions-dupont-aignan.md` | oui | 28/11/2026 : 12 positions ajoutées ; eco9, ecl9 (0,5 → 1) et edu4 (−1 → 1) corrigées ; retr1, retr4 (Le Monde), cult9, log3 écartées ; paire om4/om5 à valider — note n°11 |

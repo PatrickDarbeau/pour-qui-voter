@@ -64,3 +64,31 @@ P.update({
     'num3': (1, MTG, "L'anonymat sur internet, c'est le secret de l'isoloir", True, 'presse', '2026-11-21'),
     'num2': (-1, MTG, "L'anonymat sur internet, c'est le secret de l'isoloir", True, 'presse', '2026-11-21'),
 })
+
+# --- Complément du 12/12/2026 (vérifié le 15/12/2026, citations retrouvées mot pour mot) ---
+# Toutes de presse (« à confirmer », R5). san1 de nouveau écartée (postes de soignants « sanctuarisés » : ce n'est
+# pas une opposition au recrutement, note n°10). cult2/cult3 sourcées par 20 Minutes (Ouest-France refuse le téléchargement).
+E1 = ("https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-"
+      "de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655")
+M20 = "https://www.20minutes.fr/politique/4268554-20261208-presidentielle-2027-huit-candidats-expliquent-rapports-presse-lors-grand-oral"
+DEP = ("https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-"
+       "ce-que-les-candidats-proposent-sur-lenergie-13692459.php")
+CHOM = "Au lieu de 18 mois d'indemnisation, on réduit à un an"
+PRIV = "Eric Zemmour a défendu la privatisation totale de l'audiovisuel public"
+NUC = "Il veut favoriser le nucléaire \"à tout prix\" et stopper toute nouvelle implantation d'éoliennes"
+SRU = "la suppression de la loi SRU"
+LD = "une «présomption de légitime défense aux policiers»"
+P.update({
+    'eco5': (1, E1, "il supprimerait «les impôts de production pour les entreprises»", True, 'presse', '2026-11-26'),
+    'trav4': (1, E1, CHOM, True, 'presse', '2026-11-26'),
+    'trav5': (-1, E1, CHOM, True, 'presse', '2026-11-26'),
+    'cult2': (1, M20, PRIV, True, 'presse', '2026-12-08'),
+    'cult3': (-1, M20, PRIV, True, 'presse', '2026-12-08'),
+    'ecl1': (-1, DEP, NUC, True, 'presse', '2026-12-09'),
+    'ecl2': (0.5, DEP, NUC, True, 'presse', '2026-12-09'),
+    'ecl9': (1, DEP, NUC, True, 'presse', '2026-12-09'),
+    'log4': (1, E1, SRU, True, 'presse', '2026-11-26'),
+    'log5': (-1, E1, SRU, True, 'presse', '2026-11-26'),
+    'sec4': (1, E1, LD, True, 'presse', '2026-11-26'),
+    'sec5': (-1, E1, LD, True, 'presse', '2026-11-26'),
+})

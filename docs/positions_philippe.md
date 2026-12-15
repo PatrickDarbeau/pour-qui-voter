@@ -2,14 +2,14 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_philippe.py`. Sources consultées le 2026-11-12.*
 
-**53 positions renseignées sur 172 mesures** (24 soutient, 11 en partie, 18 s'oppose) ; les 119 autres valent « ne se prononce pas » (aucun passage trouvé). 3 position(s) marquée(s) « à confirmer » ⚠.
+**71 positions renseignées sur 172 mesures** (29 soutient, 17 en partie, 25 s'oppose) ; les 101 autres valent « ne se prononce pas » (aucun passage trouvé). 9 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Rétablir un impôt sur la fortune, avec un crédit d'impôt pour l'investissement dans les PME | **S'oppose** | « Ne créer aucun nouvel impôt pendant cinq ans. » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |
-| Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
+| Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | **Soutient en partie** | « Édouard Philippe veut supprimer l'impôt sur la fortune immobilière (IFI) sur ces logements » ([source](https://www.edouardphilippe.fr/programme/logement)) |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
 | Baisser les impôts de production des entreprises | **Soutient** | « 50 milliards d'euros d'impôts de production en moins contre 50 milliards d'euros d'aides en moins » ([source](https://www.edouardphilippe.fr/programme/entreprises)) |
@@ -56,7 +56,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Recruter 20 000 soignants à l'hôpital public | · | — |
-| Réguler l'installation des médecins dans les zones déjà bien dotées | · | — |
+| Réguler l'installation des médecins dans les zones déjà bien dotées | **Soutient en partie** | « En cas d'échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d'un confrère » ([source](https://www.edouardphilippe.fr/programme/sante)) |
 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | · | — |
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
@@ -85,10 +85,10 @@
 |---|---|---|
 | Limiter les classes à 24 élèves en primaire | **Soutient en partie** | « Diminuer la taille des classes en maternelle et en primaire. » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
 | Augmenter le salaire des enseignants de 15 % | **Soutient** | « Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
-| Rendre l'uniforme obligatoire à l'école | · | — |
+| Rendre l'uniforme obligatoire à l'école | **S'oppose** | « Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d'établissement auront la liberté d'imposer l'uniforme » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | · | — |
-| Renforcer la sélection à l'entrée de l'université | · | — |
-| Rendre le service national universel obligatoire | · | — |
+| Renforcer la sélection à l'entrée de l'université | **Soutient** | « Il assume la sélection à l'université : chaque université décidera de son mode de sélection » ([source](https://www.edouardphilippe.fr/programme/ecole)) |
+| Rendre le service national universel obligatoire | **Soutient** | « Édouard Philippe veut rétablir un service national obligatoire et universel » ([source](https://www.edouardphilippe.fr/programme/defense)) |
 | Réduire le financement public des écoles privées sous contrat | · | — |
 | Maintenir le financement public de l'enseignement privé sous contrat | · | — |
 | Rendre la cantine scolaire gratuite pour tous les élèves | · | — |
@@ -115,8 +115,8 @@
 | Construire de nouveaux réacteurs nucléaires | **Soutient** | « Le lancement de 8 réacteurs EPR supplémentaires en plus des 6 déjà prévus » ([source](https://www.edouardphilippe.fr/programme/energie)) |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
 | Taxer le kérosène des vols | · | — |
-| Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
-| Rester dans le marché européen de l'électricité en réformant le calcul des prix | · | — |
+| Sortir du marché européen de l'électricité pour fixer les prix au niveau national | **S'oppose** ⚠ | « Je ne pense pas qu'il faille sortir du marché européen de l'électricité. Je pense qu'il faut beaucoup plus d'interconnexions entre les États » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
+| Rester dans le marché européen de l'électricité en réformant le calcul des prix | **Soutient** ⚠ | « Je ne pense pas qu'il faille sortir du marché européen de l'électricité. Je pense qu'il faut beaucoup plus d'interconnexions entre les États » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | · | — |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
@@ -142,9 +142,9 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Généraliser l'encadrement des loyers dans les zones tendues | · | — |
+| Généraliser l'encadrement des loyers dans les zones tendues | **S'oppose** | « Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l'encadrement des loyers » ([source](https://www.edouardphilippe.fr/programme/logement)) |
 | Supprimer l'encadrement des loyers | · | — |
-| Construire 150 000 logements sociaux par an | · | — |
+| Construire 150 000 logements sociaux par an | **Soutient en partie** | « redonner des marges de manœuvre au logement social, en contrepartie d'objectifs élevés de production à négocier avec les bailleurs » ([source](https://www.edouardphilippe.fr/programme/logement)) |
 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
 | Faire revenir les autoroutes concédées dans le giron de l'État | · | — |
@@ -170,7 +170,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Interdire l'accès aux réseaux sociaux aux moins de 15 ans | · | — |
+| Interdire l'accès aux réseaux sociaux aux moins de 15 ans | **Soutient** | « Réécrire la loi d'interdiction des réseaux sociaux aux moins de 15 ans » ([source](https://www.edouardphilippe.fr/programme/protection-de-l-enfance)) |
 | Obliger les utilisateurs de réseaux sociaux à vérifier leur identité | · | — |
 | Garantir le droit à l'anonymat en ligne | · | — |
 | Interdire la reconnaissance faciale dans l'espace public | **S'oppose** | « Édouard Philippe est-il pour la reconnaissance faciale ? Oui, de façon ciblée » ([source](https://www.edouardphilippe.fr/programme/securite)) |
@@ -206,7 +206,7 @@
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
 | Construire 20 000 places de prison supplémentaires | **Soutient** | « Construire 30 000 places de prison pour les peines courtes avec une loi d'accélération des prisons » ([source](https://www.edouardphilippe.fr/programme/justice)) |
 | Abaisser la majorité pénale à 16 ans | **Soutient en partie** | « Pour le trafic de drogue, oui. Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic et créer la comparution immédiate des mineurs pour ces infractions. » ([source](https://www.edouardphilippe.fr/programme/justice)) |
-| Maintenir la justice spécifique des mineurs et l'excuse de minorité | **Soutient en partie** ⚠ | « établissements de réinsertion et de soin pour les mineurs condamnés » ([source](https://www.edouardphilippe.fr/programme/justice)) |
+| Maintenir la justice spécifique des mineurs et l'excuse de minorité | **Soutient en partie** | « Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic […] Il n'abandonnera jamais pour autant ces jeunes » ([source](https://www.edouardphilippe.fr/programme/justice)) |
 | Doubler le budget de la justice sur le quinquennat | · | — |
 | Créer une peine de perpétuité réelle, sans possibilité de libération | · | — |
 
@@ -214,9 +214,9 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Organiser un référendum sur l'immigration | · | — |
-| Supprimer le droit du sol sur l'ensemble du territoire | · | — |
-| Maintenir le droit du sol dans les conditions actuelles | · | — |
+| Organiser un référendum sur l'immigration | **Soutient en partie** ⚠ | « fixer tous les deux ans le nombre, ou l'objectif, de délivrance de tel type de titre de séjour puissent relever de la loi référendaire » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
+| Supprimer le droit du sol sur l'ensemble du territoire | **S'oppose** | « Sans revenir sur le droit du sol, Édouard Philippe veut que l'acquisition de la nationalité française ne soit plus jamais automatique » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
+| Maintenir le droit du sol dans les conditions actuelles | **Soutient en partie** | « Sans revenir sur le droit du sol, Édouard Philippe veut que l'acquisition de la nationalité française ne soit plus jamais automatique » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
 | Régulariser les travailleurs sans papiers dans les métiers en tension | **S'oppose** | « Pas de régularisation massive. » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** | « aucun État européen ne pourrait engager seul une régularisation massive au-delà d'un seuil défini ensemble » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
 | Durcir les conditions du regroupement familial | **Soutient** | « Un moratoire sur le regroupement familial » ([source](https://www.edouardphilippe.fr/programme/immigration)) |
@@ -233,7 +233,7 @@
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | · | — |
+| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** | « Édouard Philippe veut une nouvelle loi de programmation militaire (LPM), celle de la massification » ([source](https://www.edouardphilippe.fr/programme/defense)) |
 | Rétablir un service militaire obligatoire | **Soutient en partie** | « Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire » ([source](https://www.edouardphilippe.fr/programme/defense)) |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « Soutenir pleinement l'Ukraine qui a vocation à intégrer l'OTAN » ([source](https://www.edouardphilippe.fr/programme/defense)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | · | — |
@@ -255,8 +255,8 @@
 | Rendre publiques les rémunérations des hauts fonctionnaires | · | — |
 | Interdire aux hauts fonctionnaires de rejoindre une entreprise qu'ils ont contrôlée (« pantouflage ») | · | — |
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | · | — |
-| Supprimer l'article 49.3 de la Constitution | · | — |
-| Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
-| Changer de Constitution pour fonder une VIe République | · | — |
+| Supprimer l'article 49.3 de la Constitution | **S'oppose** ⚠ | « dès lors qu'un instrument existe, il peut être utilisé, avec responsabilité, et avec parcimonie quand il est contraignant » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
+| Supprimer le Sénat | **S'oppose** ⚠ | « Je suis partisan du bicamérisme, et je pense qu'il est absolument indispensable » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
+| Conserver le Sénat | **Soutient** ⚠ | « Je suis partisan du bicamérisme, et je pense qu'il est absolument indispensable » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
+| Changer de Constitution pour fonder une VIe République | **S'oppose** ⚠ | « on peut vouloir les préserver, et considérer que l'équilibre qu'elles dessinent, le système qu'elles forment, doit être défendu. C'est ce que je crois » ([source](https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/)) |
 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** ⚠ | « Inscrire dans la Constitution une "règle d'or" budgétaire adoptée par référendum dès le début du quinquennat. » ([source](https://www.edouardphilippe.fr/programme/comptes-publics)) |

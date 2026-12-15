@@ -40,3 +40,20 @@
 2026-11-28_positions-lisnard.md | 28/11/2026 | 12 positions ajoutées (5 citations reprises sur les pages Questions réécrites), jus5 et trav3 corrigées (0,5 → 1) ; trav1, retr7, trav5, san7, san8 écartées — note n°14
 2026-11-28_positions-villepin.md | 29/11/2026 | premier relevé : 57 positions saisies (60 citations retrouvées mot pour mot) ; eco14 (−1 → 1) et ins4 (0,5 → −1) corrigées ; trav1, retr7, soli6 écartées — note n°15
 2026-12-05_positions-tondelier.md | 14/12/2026 | non saisi : candidature retirée le 13/12/2026 (accord Écologistes–LFI, au profit de Mélenchon)
+2026-12-05_positions-arthaud.md | 15/12/2026 | aucune position nouvelle ; remplacé par le relevé du 12/12 — note n°16
+2026-12-05_positions-asselineau.md | 15/12/2026 | ecl5, ecl6, ecl11, ecl12 ajoutées (déduites, à confirmer) — note n°16
+2026-12-05_positions-dupont-aignan.md | 15/12/2026 | om2 0,5 → −1 ; repris par le relevé du 12/12 — note n°16
+2026-12-05_positions-philippot.md | 15/12/2026 | aucune position nouvelle — note n°16
+2026-12-05_positions-riner.md | 15/12/2026 | eco9, san1, jus5, jus8, eu6 ajoutées (à confirmer) ; eco5 écartée — note n°16
+2026-12-05_positions-philippe.md | 15/12/2026 | 18 positions ajoutées (9 tirées du Grand Continent du 11/12, à confirmer), jus7 levée ; san1, edu4, ecl11, ecl12, eu1, eu2 écartées ; retrait d'imm7 refusé (citation toujours en ligne) — note n°16
+2026-12-05_positions-glucksmann.md | 15/12/2026 | retr5, retr6, edu6, eco14 ajoutées ; eco13 levée ; trav1 laissée à 0,5 — note n°16
+2026-12-05_positions-melenchon.md | 15/12/2026 | 11 positions ajoutées, 7 « à confirmer » levés, citation d'eu7 remplacée ; imm9 écartée — note n°16
+2026-12-12_positions-arthaud.md | 15/12/2026 | eco11 écartée ; corroborations sans changement — note n°16
+2026-12-12_positions-asselineau.md | 15/12/2026 | aucune position nouvelle ; citation d'eu11 corrigée — note n°16
+2026-12-12_positions-dupont-aignan.md | 15/12/2026 | retr1 (0,5) et retr4 (−1) ajoutées ; cult9, log3 écartées ; eco1 soumise à l'éditeur — note n°16
+2026-12-12_positions-philippot.md | 15/12/2026 | aucune position nouvelle — note n°16
+2026-12-12_positions-riner.md | 15/12/2026 | aucune nouveauté (positions saisies avec le relevé du 05/12) — note n°16
+2026-12-12_positions-villepin.md | 15/12/2026 | ecl10, agri2, agri4, agri6, imm3 ajoutées ; ecl11/ecl12 écartées ; décisions de la note n°15 maintenues — note n°16
+2026-12-12_positions-lepen.md | 15/12/2026 | 19 positions ajoutées, om4/om5/om6 modifiées ; eco9 ramenée à 0,5 ; eu9 écartée — note n°16
+2026-12-12_positions-zemmour.md | 15/12/2026 | 12 positions ajoutées (presse, à confirmer) ; san1 écartée — note n°16
+2026-12-12_positions-attal.md | 15/12/2026 | 12 positions ajoutées — note n°16

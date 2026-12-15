@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "2026.12.14-test",
-  "date": "2026-12-14",
+  "version": "2026.12.15-test",
+  "date": "2026-12-15",
   "origine": "officiel",
   "demo": false,
   "brouillon": true,
@@ -3051,8 +3051,8 @@
       "valeur": -1,
       "source_url": "https://upr.fr/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-21",
-      "citation": "Triple libération : EU, €, OTAN",
+      "source_date": "2026-12-12",
+      "citation": "Triple libération : UE, €, OTAN",
       "a_confirmer": false
     },
     {
@@ -3073,6 +3073,46 @@
       "source_type": "interview",
       "source_date": "2026-11-21",
       "citation": "ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "ecl5",
+      "valeur": 0.5,
+      "source_url": "https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-27",
+      "citation": "a fait adopter le marché européen de l'énergie qui sabote totalement nos intérêts nationaux les plus fondamentaux",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "ecl6",
+      "valeur": -1,
+      "source_url": "https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-27",
+      "citation": "a fait adopter le marché européen de l'énergie qui sabote totalement nos intérêts nationaux les plus fondamentaux",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "ecl11",
+      "valeur": 0.5,
+      "source_url": "https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-27",
+      "citation": "l'interdiction des voitures thermiques à partir de 2035, ce qui revient à détruire la plus grande partie de l'industrie automobile ouest-européenne",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "asselineau",
+      "mesure": "ecl12",
+      "valeur": -1,
+      "source_url": "https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-27",
+      "citation": "l'interdiction des voitures thermiques à partir de 2035, ce qui revient à détruire la plus grande partie de l'industrie automobile ouest-européenne",
       "a_confirmer": true
     },
     {
@@ -3663,6 +3703,126 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-21",
       "citation": "Un soutien aux petites retenues d'eau agricoles, intégrées au paysage",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "retr2",
+      "valeur": -1,
+      "source_url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-27",
+      "citation": "Supprimer l'âge légal de départ et ne garder que la durée de cotisation",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "retr3",
+      "valeur": -1,
+      "source_url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "source_type": "site_officiel",
+      "source_date": "2026-08-27",
+      "citation": "Supprimer l'âge légal de départ et ne garder que la durée de cotisation",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "retr8",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-12",
+      "citation": "Les mères célibataires, les carrières hachées, les métiers pénibles et les carrières longues seront protégés.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "cult3",
+      "valeur": 0.5,
+      "source_url": "https://doc.attal.app/programme.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-02",
+      "citation": "défendre l'exception culturelle française et assumer un audiovisuel public fort",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "cult7",
+      "valeur": 1,
+      "source_url": "https://doc.attal.app/programme.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-02",
+      "citation": "conforter le pass Culture, pour que chacun accède aux livres, aux spectacles et au patrimoine",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "ecl12",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-10",
+      "citation": "Gabriel Attal propose un virage massif vers la voiture électrique.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "om6",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-02",
+      "citation": "Lancer un plan d'investissement sur dix ans pour l'eau potable, le logement, les écoles, la santé et les déchets",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "sec1",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/reservistes-police-gendarmerie-voie-publique",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-02",
+      "citation": "Mobiliser 47 000 réservistes de la police et de la gendarmerie en priorité sur la voie publique.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "sec7",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/police-municipale-armee-villes-10-000-habitants",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-02",
+      "citation": "Une police municipale armée et formée dans chaque ville de plus de 10 000 habitants.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "attal",
+      "mesure": "jus1",
+      "valeur": 1,
+      "source_url": "https://doc.attal.app/programme.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-02",
+      "citation": "Réduire à quatre les types de peines avec des seuils minimaux.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "jus2",
+      "valeur": 0.5,
+      "source_url": "https://doc.attal.app/programme.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-02",
+      "citation": "Des travaux d'intérêt général exécutés dans les 3 mois en cas d'incivilité ou de délit",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "attal",
+      "mesure": "imm9",
+      "valeur": 0.5,
+      "source_url": "https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-02",
+      "citation": "Une décision d'expulsion doit être exécutée.",
       "a_confirmer": false
     },
     {
@@ -4298,11 +4458,11 @@
     {
       "candidat": "dupont_aignan",
       "mesure": "om2",
-      "valeur": 0.5,
+      "valeur": -1,
       "source_url": "https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html",
       "source_type": "presse",
-      "source_date": "2026-11-14",
-      "citation": "s'il y a un Outre-mer qui veut être indépendant, on fait un référendum, cela ne me choque pas",
+      "source_date": "2026-11-04",
+      "citation": "les statuts d'autonomie à la noix où on confie toujours plus de pouvoirs avec l'argent du contribuable français, ça doit cesser",
       "a_confirmer": true
     },
     {
@@ -4784,6 +4944,26 @@
       "source_date": "2026-11-28",
       "citation": "Rétablir l'anonymat et l'interdiction du stockage des données comme libertés fondamentales",
       "a_confirmer": true
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "retr1",
+      "valeur": 0.5,
+      "source_url": "https://www.debout-la-france.fr/projet/economie/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "dupont_aignan",
+      "mesure": "retr4",
+      "valeur": -1,
+      "source_url": "https://www.debout-la-france.fr/projet/economie/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
+      "a_confirmer": false
     },
     {
       "candidat": "glucksmann",
@@ -5299,11 +5479,11 @@
       "candidat": "glucksmann",
       "mesure": "eco13",
       "valeur": 0.5,
-      "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+      "source_url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
       "source_type": "programme_pdf",
-      "source_date": "2026-11-15",
-      "citation": "des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe",
-      "a_confirmer": true
+      "source_date": "2026-10-15",
+      "citation": "en orientant la commande publique française avec des critères durables et souverains et un indice d'achat local",
+      "a_confirmer": false
     },
     {
       "candidat": "glucksmann",
@@ -5384,6 +5564,46 @@
       "source_date": "2026-11-15",
       "citation": "nous verserons un chèque énergie de 500 euros pour six millions de familles",
       "a_confirmer": false
+    },
+    {
+      "candidat": "glucksmann",
+      "mesure": "retr5",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/colere-lyceenne-retraites-guerre-en-ukraine-ce-qu-il-faut-retenir-du-dernier-debat-entre-les-candidats-de-la-primaire-sociale-democrate-sur-bfmtv_AN-202610040470.html",
+      "source_type": "presse",
+      "source_date": "2026-10-04",
+      "citation": "Nous abrogerons la réforme injuste de 2023 et il n'y aura pas de capitalisation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "glucksmann",
+      "mesure": "retr6",
+      "valeur": 1,
+      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/colere-lyceenne-retraites-guerre-en-ukraine-ce-qu-il-faut-retenir-du-dernier-debat-entre-les-candidats-de-la-primaire-sociale-democrate-sur-bfmtv_AN-202610040470.html",
+      "source_type": "presse",
+      "source_date": "2026-10-04",
+      "citation": "Nous abrogerons la réforme injuste de 2023 et il n'y aura pas de capitalisation",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "glucksmann",
+      "mesure": "edu6",
+      "valeur": 1,
+      "source_url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+      "source_type": "presse",
+      "source_date": "2026-08-24",
+      "citation": "Tous les jeunes Français et toutes les jeunes Françaises consacreront dix mois de leur vie à la nation.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "glucksmann",
+      "mesure": "eco14",
+      "valeur": 1,
+      "source_url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-10-15",
+      "citation": "Porter une loi « Acheter européen » […] pour prioriser les productions européennes dans les marchés publics",
+      "a_confirmer": true
     },
     {
       "candidat": "lepen",
@@ -5508,22 +5728,22 @@
     {
       "candidat": "lepen",
       "mesure": "om4",
-      "valeur": 1,
-      "source_url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/694.pdf",
-      "source_type": "programme_pdf",
-      "source_date": "2026-11-15",
-      "citation": "La loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer est abrogée à compter du 1er janvier 2027",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "L'octroi de mer, cette surtaxe injuste, ne visera plus que les produits qui concurrencent la production locale",
       "a_confirmer": false
     },
     {
       "candidat": "lepen",
       "mesure": "om5",
-      "valeur": -1,
-      "source_url": "https://www.lemonde.fr/politique/article/2026/10/06/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-2032_6788959_823448.html",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Appelé à mettre fin à l'octroi de mer",
-      "a_confirmer": true
+      "source_date": "2026-11-27",
+      "citation": "L'octroi de mer, cette surtaxe injuste, ne visera plus que les produits qui concurrencent la production locale",
+      "a_confirmer": false
     },
     {
       "candidat": "lepen",
@@ -5818,12 +6038,202 @@
     {
       "candidat": "lepen",
       "mesure": "om6",
-      "valeur": 0.5,
-      "source_url": "https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national",
+      "valeur": 1,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "source_type": "site_officiel",
-      "source_date": "2026-10-08",
-      "citation": "faire de l'accès à l'eau une grande cause publique et transpartisane",
+      "source_date": "2026-11-27",
+      "citation": "L'État pilotera un plan d'urgence pour l'eau, évalué chaque année devant le Parlement",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "eco9",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-06",
+      "citation": "Un équilibre primaire en 18 mois, puis un excédent primaire début 2029",
       "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "san4",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-06",
+      "citation": "Les économies supplémentaires serviront à financer […] l'accès aux soins dentaires, optiques et auditifs",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "san7",
+      "valeur": -1,
+      "source_url": "https://www.bfmtv.com/politique/parlement/marine-le-pen-sophia-chikirou-gabriel-attal-qu-ont-vote-les-deputes-sur-le-texte-creant-un-droit-a-l-aide-a-mourir_AN-202607160390.html",
+      "source_type": "presse",
+      "source_date": "2026-07-16",
+      "citation": "Parmi les députés RN opposés à l'aide à mourir, on retrouve, sans surprise ici non plus, Marine Le Pen",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "ecl5",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-14",
+      "citation": "Marine Le Pen renégociera avec nos partenaires la fixation du prix de l'électricité. La France fixera elle-même son prix intérieur",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "ecl6",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-14",
+      "citation": "Marine Le Pen renégociera avec nos partenaires la fixation du prix de l'électricité. La France fixera elle-même son prix intérieur",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "agri3",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-14",
+      "citation": "une politique agricole qui garantit des prix rémunérateurs et donne la priorité à l'installation des jeunes",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "agri4",
+      "valeur": 1,
+      "source_url": "https://www.europe1.fr/international/accord-ue-mercosur-cest-un-acte-de-violence-majeur-contre-lagriculture-tranche-marine-le-pen-875698",
+      "source_type": "presse",
+      "source_date": "2025-12-18",
+      "citation": "l'accord Mercosur constitue \"vraiment un acte d'agression majeure contre l'agriculture\"",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "agri5",
+      "valeur": -1,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "L'exception agriculturelle sortira l'agriculture des accords de libre-échange qui sacrifient les producteurs",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "agri6",
+      "valeur": 0.5,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "Les produits locaux seront prioritaires dans les cantines et les hôpitaux",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "om2",
+      "valeur": -1,
+      "source_url": "https://www.franceinfo.fr/france/outremer/marine-le-pen-promet-une-grande-loi-programme-pour-l-outre-mer_8303604.html",
+      "source_type": "presse",
+      "source_date": "2026-11-27",
+      "citation": "pas de réforme institutionnelle pour leur accorder davantage d'autonomie",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "om3",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/france/outremer/marine-le-pen-promet-une-grande-loi-programme-pour-l-outre-mer_8303604.html",
+      "source_type": "presse",
+      "source_date": "2026-11-27",
+      "citation": "pas de réforme institutionnelle pour leur accorder davantage d'autonomie",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "om7",
+      "valeur": 1,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "Le programme prévoit l'abrogation du droit du sol",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "om9",
+      "valeur": 1,
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "un bouclier tarifaire garantira un prix de continuité, avec une vraie transparence des tarifs",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "imm2",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/politique/front-national/presidentielle-2027-richard-ferrand-balaie-la-promesse-de-marine-le-pen-d-une-revision-de-la-constitution-par-referendum_8235298.html",
+      "source_type": "presse",
+      "source_date": "2026-10-13",
+      "citation": "elle consultera les électeurs pour instaurer la préférence nationale et abroger le droit du sol",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "imm3",
+      "valeur": -1,
+      "source_url": "https://www.franceinfo.fr/politique/front-national/presidentielle-2027-richard-ferrand-balaie-la-promesse-de-marine-le-pen-d-une-revision-de-la-constitution-par-referendum_8235298.html",
+      "source_type": "presse",
+      "source_date": "2026-10-13",
+      "citation": "elle consultera les électeurs pour instaurer la préférence nationale et abroger le droit du sol",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "imm6",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/politique/front-national/presidentielle-2027-richard-ferrand-balaie-la-promesse-de-marine-le-pen-d-une-revision-de-la-constitution-par-referendum_8235298.html",
+      "source_type": "presse",
+      "source_date": "2026-10-13",
+      "citation": "comme la fin du droit du sol et du regroupement familial",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "eu7",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/trente-ans-apres-sa-suppression-le-service-national-redevient-un-enjeu-politique-pour-la-presidentielle_8289488.html",
+      "source_type": "presse",
+      "source_date": "2026-11-19",
+      "citation": "Marine Le Pen veut un service militaire obligatoire de trois mois",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "eu8",
+      "valeur": 0.5,
+      "source_url": "https://www.lexpress.fr/politique/rn/marine-le-pen-et-la-fin-de-laide-a-lukraine-de-la-crainte-de-lescalade-a-largument-budgetaire-HJO3KZ2CD5GWBKTCXYBE7ZJ3NA/",
+      "source_type": "presse",
+      "source_date": "2026-10-15",
+      "citation": "on peut continuer à leur apporter du matériel pour pouvoir se défendre",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lepen",
+      "mesure": "ins2",
+      "valeur": 1,
+      "source_url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+      "source_type": "site_officiel",
+      "source_date": "2026-10-25",
+      "citation": "nous établirons un mode de scrutin proportionnel, avec prime majoritaire pour permettre de dégager des majorités",
+      "a_confirmer": false
     },
     {
       "candidat": "lisnard",
@@ -6621,9 +7031,9 @@
       "valeur": -1,
       "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "En majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà",
-      "a_confirmer": true
+      "source_date": "2026-11-06",
+      "citation": "en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières",
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -6859,11 +7269,11 @@
       "candidat": "melenchon",
       "mesure": "edu2",
       "valeur": 0.5,
-      "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+      "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Revaloriser l'ensemble des personnels de l'Éducation nationale",
-      "a_confirmer": true
+      "source_date": "2026-11-06",
+      "citation": "Revaloriser la valeur du point d'indice des fonctionnaires de 10 %",
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -7091,9 +7501,9 @@
       "valeur": -1,
       "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Créer un pôle public de l'énergie […] en renationalisant Engie",
-      "a_confirmer": true
+      "source_date": "2026-11-06",
+      "citation": "Annuler la libéralisation du marché de l'électricité et du gaz",
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -7211,9 +7621,9 @@
       "valeur": 1,
       "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "[Encadrer les loyers] à la baisse dans les grandes villes",
-      "a_confirmer": true
+      "source_date": "2026-11-06",
+      "citation": "Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes",
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -7221,9 +7631,9 @@
       "valeur": -1,
       "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "[Encadrer les loyers] à la baisse dans les grandes villes",
-      "a_confirmer": true
+      "source_date": "2026-11-06",
+      "citation": "Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes",
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -7801,9 +8211,9 @@
       "valeur": 1,
       "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
+      "source_date": "2026-11-06",
       "citation": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même",
-      "a_confirmer": true
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -7811,9 +8221,9 @@
       "valeur": -1,
       "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
+      "source_date": "2026-11-06",
       "citation": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même",
-      "a_confirmer": true
+      "a_confirmer": false
     },
     {
       "candidat": "melenchon",
@@ -7821,8 +8231,8 @@
       "valeur": 0.5,
       "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "un service citoyen obligatoire avant l'âge de 25 ans […] comprend également une formation militaire initiale (avec droit d'objection de conscience)",
+      "source_date": "2026-11-06",
+      "citation": "Nous proposons à la place un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois",
       "a_confirmer": true
     },
     {
@@ -7844,6 +8254,116 @@
       "source_date": "2026-11-15",
       "citation": "instaurer un seuil de votes exprimés pour valider une élection",
       "a_confirmer": true
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "eco2",
+      "valeur": -1,
+      "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) incluant un volet climatique visant à taxer les gros pollueurs",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "trav7",
+      "valeur": 1,
+      "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Renforcer la représentation des salariés dans les instances de décision des grandes entreprises à hauteur d'un tiers au moins",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "soli4",
+      "valeur": -1,
+      "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Abroger la loi dite « France Travail » et l'obligation de réaliser 15 heures d'activité hebdomadaire contre un revenu de remplacement",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "soli5",
+      "valeur": 1,
+      "source_url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-16",
+      "citation": "Nous abrogeons les dispositions de la loi pour le plein emploi qui conditionnent le RSA à une durée minimale d'activité et renforcent les sanctions contre les allocataires",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "cult1",
+      "valeur": 1,
+      "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Porter la dépense publique consacrée à l'art, à la culture et à la création à 1 % du produit intérieur brut (PIB) par an",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "om3",
+      "valeur": -1,
+      "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Organiser une conférence sur l'avenir institutionnel des territoires insulaires et éloignés",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "om8",
+      "valeur": 0.5,
+      "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l'ensemble du territoire national",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "num1",
+      "valeur": -1,
+      "source_url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-19",
+      "citation": "Le numérique est un espace où les enfants sont exposés à des risques, mais la solution ne peut en aucun cas être de les exclure",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "jus8",
+      "valeur": 0.5,
+      "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires : magistrats, greffiers, agents de la protection judiciaire de la jeunesse",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "eu8",
+      "valeur": 0.5,
+      "source_url": "https://lafranceinsoumise.fr/2026/11/09/mise-au-point-sur-la-position-de-la-france-insoumise-et-son-candidat-sur-la-guerre-en-ukraine/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-09",
+      "citation": "Les seules exceptions, assumées, renvoient aux votes impliquant la livraison de missiles longue portée",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "ins7",
+      "valeur": 0.5,
+      "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-06",
+      "citation": "Faire appliquer la loi rendant inéligible toute personne condamnée pour corruption",
+      "a_confirmer": false
     },
     {
       "candidat": "philippe",
@@ -8231,9 +8751,9 @@
       "valeur": 0.5,
       "source_url": "https://www.edouardphilippe.fr/programme/justice",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "établissements de réinsertion et de soin pour les mineurs condamnés",
-      "a_confirmer": true
+      "source_date": "2026-11-18",
+      "citation": "Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic […] Il n'abandonnera jamais pour autant ces jeunes",
+      "a_confirmer": false
     },
     {
       "candidat": "philippe",
@@ -8373,6 +8893,186 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-15",
       "citation": "Inscrire dans la Constitution une \"règle d'or\" budgétaire adoptée par référendum dès le début du quinquennat.",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "eco2",
+      "valeur": 0.5,
+      "source_url": "https://www.edouardphilippe.fr/programme/logement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Édouard Philippe veut supprimer l'impôt sur la fortune immobilière (IFI) sur ces logements",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "san2",
+      "valeur": 0.5,
+      "source_url": "https://www.edouardphilippe.fr/programme/sante",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "En cas d'échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d'un confrère",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "edu3",
+      "valeur": -1,
+      "source_url": "https://www.edouardphilippe.fr/programme/ecole",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d'établissement auront la liberté d'imposer l'uniforme",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "edu5",
+      "valeur": 1,
+      "source_url": "https://www.edouardphilippe.fr/programme/ecole",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Il assume la sélection à l'université : chaque université décidera de son mode de sélection",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "edu6",
+      "valeur": 1,
+      "source_url": "https://www.edouardphilippe.fr/programme/defense",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Édouard Philippe veut rétablir un service national obligatoire et universel",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "ecl5",
+      "valeur": -1,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "Je ne pense pas qu'il faille sortir du marché européen de l'électricité. Je pense qu'il faut beaucoup plus d'interconnexions entre les États",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "ecl6",
+      "valeur": 1,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "Je ne pense pas qu'il faille sortir du marché européen de l'électricité. Je pense qu'il faut beaucoup plus d'interconnexions entre les États",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "log1",
+      "valeur": -1,
+      "source_url": "https://www.edouardphilippe.fr/programme/logement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l'encadrement des loyers",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "log3",
+      "valeur": 0.5,
+      "source_url": "https://www.edouardphilippe.fr/programme/logement",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "redonner des marges de manœuvre au logement social, en contrepartie d'objectifs élevés de production à négocier avec les bailleurs",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "num1",
+      "valeur": 1,
+      "source_url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Réécrire la loi d'interdiction des réseaux sociaux aux moins de 15 ans",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "imm1",
+      "valeur": 0.5,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "fixer tous les deux ans le nombre, ou l'objectif, de délivrance de tel type de titre de séjour puissent relever de la loi référendaire",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "imm2",
+      "valeur": -1,
+      "source_url": "https://www.edouardphilippe.fr/programme/immigration",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Sans revenir sur le droit du sol, Édouard Philippe veut que l'acquisition de la nationalité française ne soit plus jamais automatique",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "imm3",
+      "valeur": 0.5,
+      "source_url": "https://www.edouardphilippe.fr/programme/immigration",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Sans revenir sur le droit du sol, Édouard Philippe veut que l'acquisition de la nationalité française ne soit plus jamais automatique",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "eu6",
+      "valeur": 0.5,
+      "source_url": "https://www.edouardphilippe.fr/programme/defense",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-18",
+      "citation": "Édouard Philippe veut une nouvelle loi de programmation militaire (LPM), celle de la massification",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "ins12",
+      "valeur": -1,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "dès lors qu'un instrument existe, il peut être utilisé, avec responsabilité, et avec parcimonie quand il est contraignant",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "ins13",
+      "valeur": -1,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "Je suis partisan du bicamérisme, et je pense qu'il est absolument indispensable",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "ins14",
+      "valeur": 1,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "Je suis partisan du bicamérisme, et je pense qu'il est absolument indispensable",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "philippe",
+      "mesure": "ins15",
+      "valeur": -1,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+      "source_type": "interview",
+      "source_date": "2026-12-11",
+      "citation": "on peut vouloir les préserver, et considérer que l'équilibre qu'elles dessinent, le système qu'elles forment, doit être défendu. C'est ce que je crois",
       "a_confirmer": true
     },
     {
@@ -9923,6 +10623,56 @@
       "source_type": "presse",
       "source_date": "2026-11-25",
       "citation": "s'il faut, je vais m'asseoir avec la Russie et Zelensky demain",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "riner",
+      "mesure": "eco9",
+      "valeur": 0.5,
+      "source_url": "https://www.riner2027.fr/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "riner",
+      "mesure": "san1",
+      "valeur": 0.5,
+      "source_url": "https://www.riner2027.fr/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "riner",
+      "mesure": "jus5",
+      "valeur": 0.5,
+      "source_url": "https://www.midilibre.fr/2026/11/27/presidentielle-2027-dire-que-les-prisons-sont-des-hotels-cinq-etoiles-ce-nest-pas-vrai-teddy-riner-a-visite-la-prison-de-beziers-13674368.php",
+      "source_type": "presse",
+      "source_date": "2026-11-27",
+      "citation": "Il faut respecter les détenus en mettant plus de places de prison",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "riner",
+      "mesure": "jus8",
+      "valeur": 0.5,
+      "source_url": "https://www.riner2027.fr/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "affirmer l'autorité et donner à la justice les moyens de son efficacité",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "riner",
+      "mesure": "eu6",
+      "valeur": 0.5,
+      "source_url": "https://www.riner2027.fr/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture",
       "a_confirmer": true
     },
     {
@@ -13146,6 +13896,56 @@
       "a_confirmer": false
     },
     {
+      "candidat": "villepin",
+      "mesure": "ecl10",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-14",
+      "citation": "6 EPR2, éolien en mer industrialisé, électrification massive des usages",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "agri2",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/articles/sur-la-loi-duplomb.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-07-20",
+      "citation": "Une loi dangereuse pour notre environnement, dangereuse pour la santé des Français",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "agri4",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-02-25",
+      "citation": "Le Mercosur, traité fantôme ressurgi du passé, est aujourd'hui le symbole d'une Europe décalée",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "agri6",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-02-25",
+      "citation": "organiser des débouchés de souveraineté, cantines, hôpitaux, administrations, pour des produits agricoles français",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "imm3",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "L'hospitalité, c'est l'identité profonde et universelle de notre nation, fondée sur le droit du sol",
+      "a_confirmer": true
+    },
+    {
       "candidat": "zemmour",
       "mesure": "imm4",
       "valeur": -1,
@@ -13463,6 +14263,126 @@
       "source_type": "presse",
       "source_date": "2026-11-21",
       "citation": "L'anonymat sur internet, c'est le secret de l'isoloir",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "eco5",
+      "valeur": 1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "il supprimerait «les impôts de production pour les entreprises»",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "trav4",
+      "valeur": 1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "Au lieu de 18 mois d'indemnisation, on réduit à un an",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "trav5",
+      "valeur": -1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "Au lieu de 18 mois d'indemnisation, on réduit à un an",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "cult2",
+      "valeur": 1,
+      "source_url": "https://www.20minutes.fr/politique/4268554-20261208-presidentielle-2027-huit-candidats-expliquent-rapports-presse-lors-grand-oral",
+      "source_type": "presse",
+      "source_date": "2026-12-08",
+      "citation": "Eric Zemmour a défendu la privatisation totale de l'audiovisuel public",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "cult3",
+      "valeur": -1,
+      "source_url": "https://www.20minutes.fr/politique/4268554-20261208-presidentielle-2027-huit-candidats-expliquent-rapports-presse-lors-grand-oral",
+      "source_type": "presse",
+      "source_date": "2026-12-08",
+      "citation": "Eric Zemmour a défendu la privatisation totale de l'audiovisuel public",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "ecl1",
+      "valeur": -1,
+      "source_url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php",
+      "source_type": "presse",
+      "source_date": "2026-12-09",
+      "citation": "Il veut favoriser le nucléaire \"à tout prix\" et stopper toute nouvelle implantation d'éoliennes",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "ecl2",
+      "valeur": 0.5,
+      "source_url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php",
+      "source_type": "presse",
+      "source_date": "2026-12-09",
+      "citation": "Il veut favoriser le nucléaire \"à tout prix\" et stopper toute nouvelle implantation d'éoliennes",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "ecl9",
+      "valeur": 1,
+      "source_url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php",
+      "source_type": "presse",
+      "source_date": "2026-12-09",
+      "citation": "Il veut favoriser le nucléaire \"à tout prix\" et stopper toute nouvelle implantation d'éoliennes",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "log4",
+      "valeur": 1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "la suppression de la loi SRU",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "log5",
+      "valeur": -1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "la suppression de la loi SRU",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "sec4",
+      "valeur": 1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "une «présomption de légitime défense aux policiers»",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "sec5",
+      "valeur": -1,
+      "source_url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+      "source_type": "presse",
+      "source_date": "2026-11-26",
+      "citation": "une «présomption de légitime défense aux policiers»",
       "a_confirmer": true
     }
   ],

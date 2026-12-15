@@ -155,3 +155,15 @@ P.update({
     'edu4': (1, 'https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/', 'Suppression de Parcoursup', True, 'site_officiel', '2026-10-20'),
     'ecl9': (1, 'https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/', 'Stopper les projets éoliens qui produisent une énergie intermittente pour un coût faramineux', False, 'site_officiel', '2026-11-27'),
 })
+
+# --- Relevés des 05/12 et 12/12/2026 (vérifiés le 15/12/2026, citations retrouvées mot pour mot) ---
+# cult9 écartée (le régime des intermittents n'est pas celui des artistes-auteurs) ; log3 écartée
+# (400 000 logements par an, sans part de logements sociaux). eco1 : arbitrage de l'éditeur (note n°16).
+ECOW = "https://www.debout-la-france.fr/projet/economie/"
+AGE62 = "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois."
+P.update({
+    'retr1': (0.5, ECOW, AGE62, False, 'site_officiel', '2026-11-18'),
+    'retr4': (-1, ECOW, AGE62, False, 'site_officiel', '2026-11-18'),
+    # om2 : 0,5 → −1 (relevé du 05/12) ; l'ouverture à un référendum d'indépendance est un autre objet
+    'om2': (-1, S0, "les statuts d'autonomie à la noix où on confie toujours plus de pouvoirs avec l'argent du contribuable français, ça doit cesser", True, 'presse', '2026-11-04'),
+})

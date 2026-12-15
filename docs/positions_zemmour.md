@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_zemmour.py`. Sources consultées le 2026-11-12.*
 
-**32 positions renseignées sur 172 mesures** (12 soutient, 5 en partie, 15 s'oppose) ; les 140 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
+**44 positions renseignées sur 172 mesures** (18 soutient, 6 en partie, 20 s'oppose) ; les 128 autres valent « ne se prononce pas » (aucun passage trouvé). 35 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -12,7 +12,7 @@
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | **S'oppose** ⚠ | « La fin des droits de succession et de l'impôt sur la fortune » ([source](https://www.ericzemmour.fr/priorites)) |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
-| Baisser les impôts de production des entreprises | · | — |
+| Baisser les impôts de production des entreprises | **Soutient** ⚠ | « il supprimerait «les impôts de production pour les entreprises» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
@@ -30,8 +30,8 @@
 | Augmenter le SMIC de 10 % | · | — |
 | Réduire la durée légale du travail à 32 heures par semaine | · | — |
 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | · | — |
-| Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | · | — |
-| Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | · | — |
+| Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | **Soutient** ⚠ | « Au lieu de 18 mois d'indemnisation, on réduit à un an » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
+| Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | **S'oppose** ⚠ | « Au lieu de 18 mois d'indemnisation, on réduit à un an » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
 | Indexer automatiquement les salaires sur l'inflation | · | — |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | · | — |
 | Supprimer les cotisations salariales sur les heures supplémentaires | · | — |
@@ -98,8 +98,8 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Porter le budget de la culture à 1 % du budget de l'État | · | — |
-| Privatiser une partie de l'audiovisuel public | · | — |
-| Maintenir l'audiovisuel public entièrement public, avec un financement dédié | · | — |
+| Privatiser une partie de l'audiovisuel public | **Soutient** ⚠ | « Eric Zemmour a défendu la privatisation totale de l'audiovisuel public » ([source](https://www.20minutes.fr/politique/4268554-20261208-presidentielle-2027-huit-candidats-expliquent-rapports-presse-lors-grand-oral)) |
+| Maintenir l'audiovisuel public entièrement public, avec un financement dédié | **S'oppose** ⚠ | « Eric Zemmour a défendu la privatisation totale de l'audiovisuel public » ([source](https://www.20minutes.fr/politique/4268554-20261208-presidentielle-2027-huit-candidats-expliquent-rapports-presse-lors-grand-oral)) |
 | Limiter à un seul grand média (télévision, radio ou presse nationale) le nombre de médias détenus par une même personne | · | — |
 | Assouplir les règles anti-concentration pour renforcer les groupes de médias français | · | — |
 | Supprimer le pass Culture | · | — |
@@ -111,15 +111,15 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Sortir progressivement du nucléaire | · | — |
-| Construire de nouveaux réacteurs nucléaires | · | — |
+| Sortir progressivement du nucléaire | **S'oppose** ⚠ | « Il veut favoriser le nucléaire "à tout prix" et stopper toute nouvelle implantation d'éoliennes » ([source](https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php)) |
+| Construire de nouveaux réacteurs nucléaires | **Soutient en partie** ⚠ | « Il veut favoriser le nucléaire "à tout prix" et stopper toute nouvelle implantation d'éoliennes » ([source](https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php)) |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
 | Taxer le kérosène des vols | · | — |
 | Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
 | Rester dans le marché européen de l'électricité en réformant le calcul des prix | · | — |
 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | · | — |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
-| Instaurer un moratoire sur les nouvelles éoliennes | · | — |
+| Instaurer un moratoire sur les nouvelles éoliennes | **Soutient** ⚠ | « Il veut favoriser le nucléaire "à tout prix" et stopper toute nouvelle implantation d'éoliennes » ([source](https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php)) |
 | Accélérer le développement de l'éolien et du solaire | · | — |
 | Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient** | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « en abrogeant l'interdiction de vendre des voitures thermiques neuves dès 2035 » ([source](https://x.com/ZemmourEric/status/2110433104515281205)) |
@@ -145,8 +145,8 @@
 | Généraliser l'encadrement des loyers dans les zones tendues | · | — |
 | Supprimer l'encadrement des loyers | · | — |
 | Construire 150 000 logements sociaux par an | · | — |
-| Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
-| Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
+| Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | **Soutient** ⚠ | « la suppression de la loi SRU » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
+| Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | **S'oppose** ⚠ | « la suppression de la loi SRU » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
 | Faire revenir les autoroutes concédées dans le giron de l'État | · | — |
 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | · | — |
 | Garantir un service public de base à moins de 30 minutes de chaque habitant | · | — |
@@ -187,8 +187,8 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **Soutient** ⚠ | « une «présomption de légitime défense aux policiers» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
+| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **S'oppose** ⚠ | « une «présomption de légitime défense aux policiers» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

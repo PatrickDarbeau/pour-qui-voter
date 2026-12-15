@@ -105,3 +105,23 @@ P.update({
     'ins14': (1, 'https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes', "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs", False, 'site_officiel', '2026-08-02'),
     'ins13': (-1, 'https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes', "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs", True, 'site_officiel', '2026-08-02'),
 })
+
+# --- Complément du 12/12/2026 (vérifié le 15/12/2026, 11 citations retrouvées mot pour mot) ---
+# retr2/retr3 : troisième option (suppression de l'âge légal), comme retr1/retr4 ; paire déclarée dans valider.py.
+AP = "https://attalpresident.fr/"
+PDF = "https://doc.attal.app/programme.pdf"
+SANS_AGE = "Supprimer l'âge légal de départ et ne garder que la durée de cotisation"
+P.update({
+    'retr2': (-1, AP + "programme/mesures/retraite-duree-cotisation", SANS_AGE, False, 'site_officiel', '2026-08-27'),
+    'retr3': (-1, AP + "programme/mesures/retraite-duree-cotisation", SANS_AGE, False, 'site_officiel', '2026-08-27'),
+    'retr8': (0.5, AP + "actualites/gabriel-attal-1000-euros-chaque-bebe", "Les mères célibataires, les carrières hachées, les métiers pénibles et les carrières longues seront protégés.", True, 'site_officiel', '2026-12-12'),
+    'cult3': (0.5, PDF, "défendre l'exception culturelle française et assumer un audiovisuel public fort", False, 'programme_pdf', '2026-12-02'),
+    'cult7': (1, PDF, "conforter le pass Culture, pour que chacun accède aux livres, aux spectacles et au patrimoine", False, 'programme_pdf', '2026-12-02'),
+    'ecl12': (0.5, AP + "programme/mesures/voiture-electrique-dix-mille-euros", "Gabriel Attal propose un virage massif vers la voiture électrique.", True, 'site_officiel', '2026-10-10'),
+    'om6': (0.5, AP + "programme/mesures/plan-investissement-dix-ans-outre-mer", "Lancer un plan d'investissement sur dix ans pour l'eau potable, le logement, les écoles, la santé et les déchets", False, 'site_officiel', '2026-12-02'),
+    'sec1': (0.5, AP + "programme/mesures/reservistes-police-gendarmerie-voie-publique", "Mobiliser 47 000 réservistes de la police et de la gendarmerie en priorité sur la voie publique.", True, 'site_officiel', '2026-12-02'),
+    'sec7': (0.5, AP + "programme/mesures/police-municipale-armee-villes-10-000-habitants", "Une police municipale armée et formée dans chaque ville de plus de 10 000 habitants.", True, 'site_officiel', '2026-12-02'),
+    'jus1': (1, PDF, "Réduire à quatre les types de peines avec des seuils minimaux.", False, 'programme_pdf', '2026-12-02'),
+    'jus2': (0.5, PDF, "Des travaux d'intérêt général exécutés dans les 3 mois en cas d'incivilité ou de délit", False, 'programme_pdf', '2026-12-02'),
+    'imm9': (0.5, AP + "programme/mesures/places-de-retention-3-000-en-plus-2030", "Une décision d'expulsion doit être exécutée.", False, 'site_officiel', '2026-12-02'),
+})

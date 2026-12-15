@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_asselineau.py`. Sources consultées le 2026-11-14.*
 
-**31 positions renseignées sur 172 mesures** (9 soutient, 10 en partie, 12 s'oppose) ; les 141 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
+**35 positions renseignées sur 172 mesures** (9 soutient, 12 en partie, 14 s'oppose) ; les 137 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -115,14 +115,14 @@
 | Construire de nouveaux réacteurs nucléaires | · | — |
 | Interdire les vols intérieurs lorsqu'un trajet en train de moins de 4 heures existe | · | — |
 | Taxer le kérosène des vols | · | — |
-| Sortir du marché européen de l'électricité pour fixer les prix au niveau national | · | — |
-| Rester dans le marché européen de l'électricité en réformant le calcul des prix | · | — |
+| Sortir du marché européen de l'électricité pour fixer les prix au niveau national | **Soutient en partie** ⚠ | « a fait adopter le marché européen de l'énergie qui sabote totalement nos intérêts nationaux les plus fondamentaux » ([source](https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027)) |
+| Rester dans le marché européen de l'électricité en réformant le calcul des prix | **S'oppose** ⚠ | « a fait adopter le marché européen de l'énergie qui sabote totalement nos intérêts nationaux les plus fondamentaux » ([source](https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027)) |
 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | **Soutient** | « si les demandes de l'Union européenne étaient acceptées par la France, il s'agirait ni plus ni moins d'un démantèlement pur et simple d'EDF » ([source](https://upr.fr/essentiels/lincroyable-histoire-de-larenh-liee-au-demantelement-du-service-public-dedf)) |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **S'oppose** ⚠ | « EDF ne peut que perdre et les sociétés concurrentes ne peuvent que gagner » ([source](https://upr.fr/essentiels/lincroyable-histoire-de-larenh-liee-au-demantelement-du-service-public-dedf)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
 | Accélérer le développement de l'éolien et du solaire | · | — |
-| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
-| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient en partie** ⚠ | « l'interdiction des voitures thermiques à partir de 2035, ce qui revient à détruire la plus grande partie de l'industrie automobile ouest-européenne » ([source](https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « l'interdiction des voitures thermiques à partir de 2035, ce qui revient à détruire la plus grande partie de l'industrie automobile ouest-européenne » ([source](https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -238,7 +238,7 @@
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **S'oppose** | « arrêt immédiat de tout versement d'aides financières et militaires à l'Ukraine dès sa prise de fonction » ([source](https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient** | « arrêt immédiat de tout versement d'aides financières et militaires à l'Ukraine dès sa prise de fonction » ([source](https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | **Soutient** | « Libérons-nous de l'UE, de l'€, de l'OTAN » ([source](https://upr.fr/)) |
-| Rester dans la zone euro | **S'oppose** | « Triple libération : EU, €, OTAN » ([source](https://upr.fr/)) |
+| Rester dans la zone euro | **S'oppose** | « Triple libération : UE, €, OTAN » ([source](https://upr.fr/)) |
 
 ## 🏛️ Institutions et démocratie
 

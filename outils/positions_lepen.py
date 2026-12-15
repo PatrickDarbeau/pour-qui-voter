@@ -109,3 +109,47 @@ P.update({
     # Source officielle, position toujours déduite (« à confirmer » maintenu)
     'retr8': (-1, RETR, 'Les critères de pénibilité, sont souvent trop complexes et très peu de Français ont eu recours à leur compte pénibilité', True, 'site_officiel', '2026-11-24'),
 })
+
+# --- Complément du 12/12/2026 (vérifié le 15/12/2026, 23 citations retrouvées mot pour mot) ---
+# eco9 ramenée à 0,5 : l'équilibre puis l'excédent « primaires » ne disent pas « déficit sous 3 % » (R2, conversion).
+# eu9 écartée : elle cesserait l'aide financière mais continuerait d'« apporter du matériel » (pas d'arrêt des livraisons).
+# agri5 sourcée sur le programme Outre-mer plutôt que sur la presse.
+ML = "https://marinelepen.com/actualites/"
+BUDG = ML + "marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+BXL = ML + "deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+OM = ML + "la-france-au-grand-large-une-vision-pour-loutre-mer"
+FIOM = "https://www.franceinfo.fr/france/outremer/marine-le-pen-promet-une-grande-loi-programme-pour-l-outre-mer_8303604.html"
+FIREF = ("https://www.franceinfo.fr/politique/front-national/presidentielle-2027-richard-ferrand-balaie-la-promesse-"
+         "de-marine-le-pen-d-une-revision-de-la-constitution-par-referendum_8235298.html")
+LEXP = ("https://www.lexpress.fr/politique/rn/marine-le-pen-et-la-fin-de-laide-a-lukraine-de-la-crainte-de-lescalade-"
+        "a-largument-budgetaire-HJO3KZ2CD5GWBKTCXYBE7ZJ3NA/")
+OCTROI = "L'octroi de mer, cette surtaxe injuste, ne visera plus que les produits qui concurrencent la production locale"
+PRIX = "Marine Le Pen renégociera avec nos partenaires la fixation du prix de l'électricité. La France fixera elle-même son prix intérieur"
+P.update({
+    'eco9': (0.5, BUDG, "Un équilibre primaire en 18 mois, puis un excédent primaire début 2029", True, 'site_officiel', '2026-10-06'),
+    'san4': (0.5, BUDG, "Les économies supplémentaires serviront à financer […] l'accès aux soins dentaires, optiques et auditifs", False, 'site_officiel', '2026-10-06'),
+    'san7': (-1, "https://www.bfmtv.com/politique/parlement/marine-le-pen-sophia-chikirou-gabriel-attal-qu-ont-vote-les-deputes-sur-le-texte-creant-un-droit-a-l-aide-a-mourir_AN-202607160390.html",
+             "Parmi les députés RN opposés à l'aide à mourir, on retrouve, sans surprise ici non plus, Marine Le Pen", True, 'presse', '2026-07-16'),
+    'ecl5': (0.5, BXL, PRIX, False, 'site_officiel', '2026-10-14'),
+    'ecl6': (0.5, BXL, PRIX, False, 'site_officiel', '2026-10-14'),
+    'agri3': (0.5, BXL, "une politique agricole qui garantit des prix rémunérateurs et donne la priorité à l'installation des jeunes", False, 'site_officiel', '2026-10-14'),
+    'agri4': (1, "https://www.europe1.fr/international/accord-ue-mercosur-cest-un-acte-de-violence-majeur-contre-lagriculture-tranche-marine-le-pen-875698",
+              "l'accord Mercosur constitue \"vraiment un acte d'agression majeure contre l'agriculture\"", True, 'presse', '2025-12-18'),
+    'agri5': (-1, OM, "L'exception agriculturelle sortira l'agriculture des accords de libre-échange qui sacrifient les producteurs", False, 'site_officiel', '2026-11-27'),
+    'agri6': (0.5, OM, "Les produits locaux seront prioritaires dans les cantines et les hôpitaux", True, 'site_officiel', '2026-11-27'),
+    'om2': (-1, FIOM, "pas de réforme institutionnelle pour leur accorder davantage d'autonomie", True, 'presse', '2026-11-27'),
+    'om3': (1, FIOM, "pas de réforme institutionnelle pour leur accorder davantage d'autonomie", True, 'presse', '2026-11-27'),
+    # om4/om5 : 1/−1 → 0,5/0,5 (octroi de mer recentré, ni supprimé ni maintenu) ; paire déclarée dans valider.py
+    'om4': (0.5, OM, OCTROI, False, 'site_officiel', '2026-11-27'),
+    'om5': (0.5, OM, OCTROI, False, 'site_officiel', '2026-11-27'),
+    'om6': (1, OM, "L'État pilotera un plan d'urgence pour l'eau, évalué chaque année devant le Parlement", False, 'site_officiel', '2026-11-27'),
+    'om7': (1, OM, "Le programme prévoit l'abrogation du droit du sol", True, 'site_officiel', '2026-11-27'),
+    'om9': (1, OM, "un bouclier tarifaire garantira un prix de continuité, avec une vraie transparence des tarifs", False, 'site_officiel', '2026-11-27'),
+    'imm2': (1, FIREF, "elle consultera les électeurs pour instaurer la préférence nationale et abroger le droit du sol", True, 'presse', '2026-10-13'),
+    'imm3': (-1, FIREF, "elle consultera les électeurs pour instaurer la préférence nationale et abroger le droit du sol", True, 'presse', '2026-10-13'),
+    'imm6': (1, FIREF, "comme la fin du droit du sol et du regroupement familial", True, 'presse', '2026-10-13'),
+    'eu7': (1, "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/trente-ans-apres-sa-suppression-le-service-national-redevient-un-enjeu-politique-pour-la-presidentielle_8289488.html",
+            "Marine Le Pen veut un service militaire obligatoire de trois mois", True, 'presse', '2026-11-19'),
+    'eu8': (0.5, LEXP, "on peut continuer à leur apporter du matériel pour pouvoir se défendre", True, 'presse', '2026-10-15'),
+    'ins2': (1, ML + "discours-de-marine-le-pen-a-orleans", "nous établirons un mode de scrutin proportionnel, avec prime majoritaire pour permettre de dégager des majorités", False, 'site_officiel', '2026-10-25'),
+})

@@ -90,3 +90,38 @@ P.update({
     'num5': (0.5, 'https://www.edouardphilippe.fr/programme/securite', "Édouard Philippe l'envisage dans le cadre de l'état d'urgence contre le narcotrafic et en cas d'émeutes", False, 'site_officiel', '2026-11-26'),
     'eu8': (1, 'https://www.edouardphilippe.fr/programme/defense', "Soutenir pleinement l'Ukraine qui a vocation à intégrer l'OTAN", False, 'site_officiel', '2026-11-26'),
 })
+
+# --- Complément du 05/12/2026 (exécuté les 14-15/12, vérifié le 15/12/2026, citations retrouvées mot pour mot) ---
+# Retrait d'imm7 proposé par Hermès NON retenu : la citation figure toujours sur la page Immigration (15/12/2026).
+# Écartées : san1 (assistants médicaux et infirmiers en pratique avancée, pas de soignants hospitaliers), edu4
+# (« chaque université décidera de son mode de sélection » ne dit rien de Parcoursup), ecl11/ecl12 (vidéo sans texte
+# publié), eu1/eu2 (« soit on se rétracte, soit on va plus loin » : alternative sans choix ; refus de désobéir aux
+# traités ≠ refus de rendre des compétences). Entretien du Grand Continent (11/12, postérieur à la date du relevé) :
+# positions de type « interview », « à confirmer » (R5).
+PG = "https://www.edouardphilippe.fr/programme/"
+GC = "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/"
+MARCHE_E = "Je ne pense pas qu'il faille sortir du marché européen de l'électricité. Je pense qu'il faut beaucoup plus d'interconnexions entre les États"
+BICAM = "Je suis partisan du bicamérisme, et je pense qu'il est absolument indispensable"
+SOL = "Sans revenir sur le droit du sol, Édouard Philippe veut que l'acquisition de la nationalité française ne soit plus jamais automatique"
+P.update({
+    'eco2': (0.5, PG + "logement", "Édouard Philippe veut supprimer l'impôt sur la fortune immobilière (IFI) sur ces logements", False, 'site_officiel', '2026-11-20'),
+    'san2': (0.5, PG + "sante", "En cas d'échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d'un confrère", False, 'site_officiel', '2026-11-30'),
+    'edu3': (-1, PG + "ecole", "Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d'établissement auront la liberté d'imposer l'uniforme", False, 'site_officiel', '2026-11-18'),
+    'edu5': (1, PG + "ecole", "Il assume la sélection à l'université : chaque université décidera de son mode de sélection", False, 'site_officiel', '2026-11-18'),
+    'edu6': (1, PG + "defense", "Édouard Philippe veut rétablir un service national obligatoire et universel", False, 'site_officiel', '2026-11-18'),
+    'ecl5': (-1, GC, MARCHE_E, True, 'interview', '2026-12-11'),
+    'ecl6': (1, GC, MARCHE_E, True, 'interview', '2026-12-11'),
+    'log1': (-1, PG + "logement", "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l'encadrement des loyers", False, 'site_officiel', '2026-11-20'),
+    'log3': (0.5, PG + "logement", "redonner des marges de manœuvre au logement social, en contrepartie d'objectifs élevés de production à négocier avec les bailleurs", False, 'site_officiel', '2026-11-20'),
+    'num1': (1, PG + "protection-de-l-enfance", "Réécrire la loi d'interdiction des réseaux sociaux aux moins de 15 ans", False, 'site_officiel', '2026-11-18'),
+    'imm1': (0.5, GC, "fixer tous les deux ans le nombre, ou l'objectif, de délivrance de tel type de titre de séjour puissent relever de la loi référendaire", True, 'interview', '2026-12-11'),
+    'imm2': (-1, PG + "immigration", SOL, False, 'site_officiel', '2026-11-18'),
+    'imm3': (0.5, PG + "immigration", SOL, False, 'site_officiel', '2026-11-18'),
+    'eu6': (0.5, PG + "defense", "Édouard Philippe veut une nouvelle loi de programmation militaire (LPM), celle de la massification", False, 'site_officiel', '2026-11-18'),
+    'ins12': (-1, GC, "dès lors qu'un instrument existe, il peut être utilisé, avec responsabilité, et avec parcimonie quand il est contraignant", True, 'interview', '2026-12-11'),
+    'ins13': (-1, GC, BICAM, True, 'interview', '2026-12-11'),
+    'ins14': (1, GC, BICAM, True, 'interview', '2026-12-11'),
+    'ins15': (-1, GC, "on peut vouloir les préserver, et considérer que l'équilibre qu'elles dessinent, le système qu'elles forment, doit être défendu. C'est ce que je crois", True, 'interview', '2026-12-11'),
+    # jus7 : position intermédiaire confirmée par la page Justice, « à confirmer » levé
+    'jus7': (0.5, PG + "justice", "Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic […] Il n'abandonnera jamais pour autant ces jeunes", False, 'site_officiel', '2026-11-18'),
+})

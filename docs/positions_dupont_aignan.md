@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_dupont_aignan.py`. Sources consultées le 2026-11-14.*
 
-**112 positions renseignées sur 172 mesures** (54 soutient, 26 en partie, 32 s'oppose) ; les 60 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
+**114 positions renseignées sur 172 mesures** (54 soutient, 26 en partie, 34 s'oppose) ; les 58 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -41,10 +41,10 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Abaisser l'âge légal de départ à la retraite à 62 ans | · | — |
+| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient en partie** | « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois. » ([source](https://www.debout-la-france.fr/projet/economie/)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | · | — |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | · | — |
-| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | · | — |
+| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois. » ([source](https://www.debout-la-france.fr/projet/economie/)) |
 | Introduire une part de capitalisation dans le financement des retraites | **Soutient** | « Doter chaque nouveau-né français d'un capital de 10 000 euros qui sera bloqué jusqu'à sa retraite » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « un socle de retraite par capitalisation, qui viendrait en complément de la retraite par répartition » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
@@ -157,7 +157,7 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Aligner le prix des produits de première nécessité des outre-mer sur celui de l'Hexagone | **Soutient en partie** | « Favoriser la concurrence dans la distribution afin de lutter contre la vie chère. » ([source](https://www.debout-la-france.fr/projet/outre-mer/)) |
-| Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | **Soutient en partie** ⚠ | « s'il y a un Outre-mer qui veut être indépendant, on fait un référendum, cela ne me choque pas » ([source](https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html)) |
+| Permettre aux territoires d'outre-mer qui le demandent une autonomie élargie, validée par référendum local | **S'oppose** ⚠ | « les statuts d'autonomie à la noix où on confie toujours plus de pouvoirs avec l'argent du contribuable français, ça doit cesser » ([source](https://la1ere.franceinfo.fr/nicolas-dupont-aignan-les-ultramarins-en-ont-ras-le-bol-des-petites-magouilles-politiciennes-dans-la-gestion-de-l-eau-1754289.html)) |
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
 | Supprimer l'octroi de mer | **Soutient en partie** | « Le remplacer par une TVA pour les produits importés de l'Hexagone et de l'Union européenne ne concurrençant pas la production locale » ([source](https://www.debout-la-france.fr/projet/outre-mer/)) |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | **Soutient en partie** | « Le conserver quand il y a des productions locales. » ([source](https://www.debout-la-france.fr/projet/outre-mer/)) |

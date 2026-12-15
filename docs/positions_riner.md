@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_riner.py`. Sources consultées le 2026-11-14.*
 
-**6 positions renseignées sur 172 mesures** (0 soutient, 4 en partie, 2 s'oppose) ; les 166 autres valent « ne se prononce pas » (aucun passage trouvé). 6 position(s) marquée(s) « à confirmer » ⚠.
+**11 positions renseignées sur 172 mesures** (0 soutient, 9 en partie, 2 s'oppose) ; les 161 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -16,7 +16,7 @@
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
-| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | · | — |
+| Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient en partie** ⚠ | « Stabiliser puis réduire la dette en dépensant moins et en investissant mieux » ([source](https://www.riner2027.fr/)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « nous ne sommes pas condamnés à subir la dette. On doit savoir dépenser moins et réinjecter mieux » ([source](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html)) |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | · | — |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
@@ -55,7 +55,7 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Recruter 20 000 soignants à l'hôpital public | · | — |
+| Recruter 20 000 soignants à l'hôpital public | **Soutient en partie** ⚠ | « réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants » ([source](https://www.riner2027.fr/)) |
 | Réguler l'installation des médecins dans les zones déjà bien dotées | · | — |
 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | · | — |
 | Rembourser intégralement les soins dentaires et optiques | · | — |
@@ -204,10 +204,10 @@
 | Développer les peines alternatives à la prison | · | — |
 | Calculer le montant des amendes routières en fonction des revenus | · | — |
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
-| Construire 20 000 places de prison supplémentaires | · | — |
+| Construire 20 000 places de prison supplémentaires | **Soutient en partie** ⚠ | « Il faut respecter les détenus en mettant plus de places de prison » ([source](https://www.midilibre.fr/2026/11/27/presidentielle-2027-dire-que-les-prisons-sont-des-hotels-cinq-etoiles-ce-nest-pas-vrai-teddy-riner-a-visite-la-prison-de-beziers-13674368.php)) |
 | Abaisser la majorité pénale à 16 ans | · | — |
 | Maintenir la justice spécifique des mineurs et l'excuse de minorité | · | — |
-| Doubler le budget de la justice sur le quinquennat | · | — |
+| Doubler le budget de la justice sur le quinquennat | **Soutient en partie** ⚠ | « affirmer l'autorité et donner à la justice les moyens de son efficacité » ([source](https://www.riner2027.fr/)) |
 | Créer une peine de perpétuité réelle, sans possibilité de libération | · | — |
 
 ## 🧭 Immigration
@@ -233,7 +233,7 @@
 | Organiser un référendum sur la sortie de l'Union européenne | · | — |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | · | — |
+| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** ⚠ | « pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture » ([source](https://www.riner2027.fr/)) |
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **S'oppose** ⚠ | « La France, financièrement, n'a plus les moyens, alors arrêtons de donner de l'argent que nous n'avons pas » ([source](https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **Soutient en partie** ⚠ | « s'il faut, je vais m'asseoir avec la Russie et Zelensky demain » ([source](https://www.france24.com/fr/france/20261125-notre-guerre-teddy-riner-exhorte-arr%C3%AAter-donner-argent-ukraine-%C3%A9lection-fran%C3%A7aise-pr%C3%A9sidentielle)) |

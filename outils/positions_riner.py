@@ -23,3 +23,16 @@ P.update({
     'eu8': (-1, F24, "La France, financièrement, n'a plus les moyens, alors arrêtons de donner de l'argent que nous n'avons pas", True, 'presse', '2026-11-25'),
     'eu9': (0.5, F24, "s'il faut, je vais m'asseoir avec la Russie et Zelensky demain", True, 'presse', '2026-11-25'),
 })
+
+# --- Relevés des 05/12 et 12/12/2026 (vérifiés le 15/12/2026, citations retrouvées mot pour mot) ---
+# eco5 écartée : la citation porte sur les normes et les « difficultés administratives », pas sur les impôts de production.
+R27 = "https://www.riner2027.fr/"
+ML = ("https://www.midilibre.fr/2026/11/27/presidentielle-2027-dire-que-les-prisons-sont-des-hotels-cinq-etoiles-"
+      "ce-nest-pas-vrai-teddy-riner-a-visite-la-prison-de-beziers-13674368.php")
+P.update({
+    'eco9': (0.5, R27, "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux", True, 'site_officiel', '2026-11-30'),
+    'san1': (0.5, R27, "réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants", True, 'site_officiel', '2026-11-30'),
+    'jus5': (0.5, ML, "Il faut respecter les détenus en mettant plus de places de prison", True, 'presse', '2026-11-27'),
+    'jus8': (0.5, R27, "affirmer l'autorité et donner à la justice les moyens de son efficacité", True, 'site_officiel', '2026-11-30'),
+    'eu6': (0.5, R27, "pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture", True, 'site_officiel', '2026-11-30'),
+})

@@ -95,3 +95,19 @@ P.update({
     'san9': (1, 'https://place-publique.eu/posts/5alHI42mxxIp7GNFA9ImFX/franchises-medicales-s-lecornu-envoie-la-facture-du-deficit-aux-malades', "Place publique s'oppose avec force à ce type de mesures injustes et inefficaces", False, 'site_officiel', '2026-11-15'),
 })
 P.pop('sec8')  # retirée : convention citoyenne sur la légalisation : processus, pas une position (R1)
+
+# --- Complément du 05/12/2026 (exécuté le 14/12, vérifié le 15/12/2026, citations retrouvées mot pour mot) ---
+# trav1 laissée à 0,5 : le simulateur de campagne atteint +10 % net en ajoutant une baisse de CSG à la hausse du
+# SMIC (+4,6 % brut seulement), comme pour Villepin (note n°15). eco14 à 1 : même lecture du « Buy European Act »
+# que pour Tondelier et Villepin. eco13 : source du projet Acte I, « à confirmer » levé.
+DEBAT = ("https://www.bfmtv.com/politique/elections/presidentielle/colere-lyceenne-retraites-guerre-en-ukraine-ce-qu-il-faut-"
+         "retenir-du-dernier-debat-entre-les-candidats-de-la-primaire-sociale-democrate-sur-bfmtv_AN-202610040470.html")
+CAPI = "Nous abrogerons la réforme injuste de 2023 et il n'y aura pas de capitalisation"
+P.update({
+    'retr5': (-1, DEBAT, CAPI, True, 'presse', '2026-10-04'),
+    'retr6': (1, DEBAT, CAPI, True, 'presse', '2026-10-04'),
+    'edu6': (1, "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+             "Tous les jeunes Français et toutes les jeunes Françaises consacreront dix mois de leur vie à la nation.", True, 'presse', '2026-08-24'),
+    'eco13': (0.5, ACTE1, "en orientant la commande publique française avec des critères durables et souverains et un indice d'achat local", False, 'programme_pdf', '2026-10-15'),
+    'eco14': (1, ACTE1, "Porter une loi « Acheter européen » […] pour prioriser les productions européennes dans les marchés publics", True, 'programme_pdf', '2026-10-15'),
+})

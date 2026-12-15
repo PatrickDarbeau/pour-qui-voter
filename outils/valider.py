@@ -28,7 +28,15 @@ PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "j
                     ("lisnard", "agri4"),
                     # Troisième option (aucun âge légal de départ), premier relevé de Villepin,
                     # examinée le 29/11/2026, à valider par l'éditeur (note n°15)
-                    ("villepin", "retr1")}
+                    ("villepin", "retr1"),
+                    # Positions intermédiaires explicites (complément du 12/12 de Le Pen : prix de l'électricité
+                    # fixé en France mais renégocié avec les partenaires ; octroi de mer recentré), examinées le
+                    # 15/12/2026, à valider par l'éditeur (note n°16)
+                    ("lepen", "ecl5"), ("lepen", "om4"),
+                    # Troisième option (aucun âge légal, durée de cotisation seule), complément du 12/12 d'Attal ;
+                    # position intermédiaire (soutien à l'Ukraine hors missiles longue portée, priorité à la
+                    # diplomatie), complément du 05/12 de Mélenchon ; examinées le 15/12/2026 (note n°16)
+                    ("attal", "retr1"), ("melenchon", "eu8")}
 
 
 def valider(pack):

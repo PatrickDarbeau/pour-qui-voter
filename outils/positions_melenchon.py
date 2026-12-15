@@ -161,3 +161,40 @@ P.update({
     'san2': (1, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4', "Réguler l'installation des médecins", False, 'site_officiel', '2026-11-15'),
     'edu6': (0.5, 'https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2', "nous proposons à la place un service citoyen obligatoire avant l'âge de 25 ans", False, 'site_officiel', '2026-11-15'),
 })
+
+# --- Complément du 05/12/2026 (exécuté le 15/12, vérifié le 15/12/2026, citations retrouvées mot pour mot) ---
+# Écartée : imm9 (la citation de 20 Minutes porte sur les personnes renvoyées par le Royaume-Uni, pas sur les OQTF).
+# « À confirmer » levés quand la source officielle énonce directement la position (ecl8, edu2, eu4, eu5, log1, log2,
+# trav8) ; maintenus pour les positions déduites (eco5, eco14, eu9, ins4, jus5, om2, sec10, sec11, soli2).
+# eu7 : seconde partie de la citation disparue de la page, remplacée.
+L6 = L + "fonder-la-6e-republique/chapitre"
+SECU = L + "mettre-en-securite-sociale/chapitre"
+FUT2 = L + "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre"
+ECO1 = L + "une-economie-au-service-des-besoins/chapitre"
+OTAN = "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même"
+LOY = "Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes"
+RSA = ("Nous abrogeons les dispositions de la loi pour le plein emploi qui conditionnent le RSA à une durée minimale d'activité "
+       "et renforcent les sanctions contre les allocataires")
+P.update({
+    'eco2': (-1, ECO1 + "2", "Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) incluant un volet climatique visant à taxer les gros pollueurs", True, 'site_officiel', '2026-11-06'),
+    'trav7': (1, ECO1 + "1", "Renforcer la représentation des salariés dans les instances de décision des grandes entreprises à hauteur d'un tiers au moins", False, 'site_officiel', '2026-11-06'),
+    'soli4': (-1, SECU + "1", "Abroger la loi dite « France Travail » et l'obligation de réaliser 15 heures d'activité hebdomadaire contre un revenu de remplacement", False, 'site_officiel', '2026-11-06'),
+    'soli5': (1, "https://melenchon2027.fr/plans-thematiques/pauvrete/", RSA, False, 'site_officiel', '2026-11-16'),
+    'cult1': (1, FUT2 + "3", "Porter la dépense publique consacrée à l'art, à la culture et à la création à 1 % du produit intérieur brut (PIB) par an", False, 'site_officiel', '2026-11-06'),
+    'om3': (-1, L6 + "1", "Organiser une conférence sur l'avenir institutionnel des territoires insulaires et éloignés", True, 'site_officiel', '2026-11-06'),
+    'om8': (0.5, SECU + "4", "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l'ensemble du territoire national", True, 'site_officiel', '2026-11-06'),
+    'num1': (-1, "https://melenchon2027.fr/plans-thematiques/enfance/", "Le numérique est un espace où les enfants sont exposés à des risques, mais la solution ne peut en aucun cas être de les exclure", False, 'site_officiel', '2026-11-19'),
+    'jus8': (0.5, L6 + "2", "Planifier des moyens pour la justice et recruter davantage de fonctionnaires : magistrats, greffiers, agents de la protection judiciaire de la jeunesse", False, 'site_officiel', '2026-11-06'),
+    'eu8': (0.5, "https://lafranceinsoumise.fr/2026/11/09/mise-au-point-sur-la-position-de-la-france-insoumise-et-son-candidat-sur-la-guerre-en-ukraine/",
+            "Les seules exceptions, assumées, renvoient aux votes impliquant la livraison de missiles longue portée", False, 'site_officiel', '2026-11-09'),
+    'ins7': (0.5, L6 + "1", "Faire appliquer la loi rendant inéligible toute personne condamnée pour corruption", False, 'site_officiel', '2026-11-06'),
+    # « À confirmer » levés (source officielle directe)
+    'ecl8': (-1, L + "pour-une-bifurcation-ecologique-et-sociale/chapitre3", "Annuler la libéralisation du marché de l'électricité et du gaz", False, 'site_officiel', '2026-11-06'),
+    'edu2': (0.5, ECO1 + "2", "Revaloriser la valeur du point d'indice des fonctionnaires de 10 %", False, 'site_officiel', '2026-11-06'),
+    'eu4': (1, L + "un-monde-ordonne/chapitre2", OTAN, False, 'site_officiel', '2026-11-06'),
+    'eu5': (-1, L + "un-monde-ordonne/chapitre2", OTAN, False, 'site_officiel', '2026-11-06'),
+    'log1': (1, L6 + "3", LOY, False, 'site_officiel', '2026-11-06'),
+    'log2': (-1, L6 + "3", LOY, False, 'site_officiel', '2026-11-06'),
+    'trav8': (-1, SECU + "1", "en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières", False, 'site_officiel', '2026-11-06'),
+    'eu7': (0.5, FUT2 + "2", "Nous proposons à la place un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois", True, 'site_officiel', '2026-11-06'),
+})

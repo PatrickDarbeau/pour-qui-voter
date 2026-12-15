@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_glucksmann.py`. Sources consultées le 2026-11-12.*
 
-**60 positions renseignées sur 172 mesures** (26 soutient, 18 en partie, 16 s'oppose) ; les 112 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
+**64 positions renseignées sur 172 mesures** (29 soutient, 18 en partie, 17 s'oppose) ; les 108 autres valent « ne se prononce pas » (aucun passage trouvé). 14 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -20,8 +20,8 @@
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | · | — |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient en partie** ⚠ | « notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** | « notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe » ([source](https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)) |
-| Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** | « en orientant la commande publique française avec des critères durables et souverains et un indice d'achat local » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
+| Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** ⚠ | « Porter une loi « Acheter européen » […] pour prioriser les productions européennes dans les marchés publics » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 
 ## 👷 Travail et emploi
 
@@ -45,8 +45,8 @@
 | Porter l'âge légal de départ à la retraite à 65 ans | **S'oppose** | « La réforme de 2023 […] est injuste. Elle doit être abrogée » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | · | — |
 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « La réforme de 2023 […] est injuste. Elle doit être abrogée » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
-| Introduire une part de capitalisation dans le financement des retraites | · | — |
-| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | · | — |
+| Introduire une part de capitalisation dans le financement des retraites | **S'oppose** ⚠ | « Nous abrogerons la réforme injuste de 2023 et il n'y aura pas de capitalisation » ([source](https://www.bfmtv.com/politique/elections/presidentielle/colere-lyceenne-retraites-guerre-en-ukraine-ce-qu-il-faut-retenir-du-dernier-debat-entre-les-candidats-de-la-primaire-sociale-democrate-sur-bfmtv_AN-202610040470.html)) |
+| Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **Soutient** ⚠ | « Nous abrogerons la réforme injuste de 2023 et il n'y aura pas de capitalisation » ([source](https://www.bfmtv.com/politique/elections/presidentielle/colere-lyceenne-retraites-guerre-en-ukraine-ce-qu-il-faut-retenir-du-dernier-debat-entre-les-candidats-de-la-primaire-sociale-democrate-sur-bfmtv_AN-202610040470.html)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
 | Créer un régime de retraite universel par points | · | — |
@@ -88,7 +88,7 @@
 | Rendre l'uniforme obligatoire à l'école | · | — |
 | Supprimer Parcoursup et rétablir un accès de droit à l'université après le baccalauréat | **Soutient en partie** ⚠ | « Repenser en profondeur Parcoursup à travers une concertation » ([source](https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)) |
 | Renforcer la sélection à l'entrée de l'université | · | — |
-| Rendre le service national universel obligatoire | · | — |
+| Rendre le service national universel obligatoire | **Soutient** ⚠ | « Tous les jeunes Français et toutes les jeunes Françaises consacreront dix mois de leur vie à la nation. » ([source](https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann)) |
 | Réduire le financement public des écoles privées sous contrat | · | — |
 | Maintenir le financement public de l'enseignement privé sous contrat | · | — |
 | Rendre la cantine scolaire gratuite pour tous les élèves | · | — |

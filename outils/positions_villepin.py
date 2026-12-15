@@ -94,3 +94,17 @@ P = {
 }
 # Écartées (note n°15) : trav1 (le programme critique les hausses du SMIC et passe par la CSG),
 # retr7 (minimum de pension sans niveau), soli6 (bourse remboursable sur projet, pas un RSA).
+
+# --- Relevé du 12/12/2026 (vérifié le 15/12/2026, citations retrouvées mot pour mot) ---
+# Maintenues malgré la nouvelle proposition d'Hermès (note n°15, aucun élément nouveau) : trav1, retr7, soli6
+# écartées ; eco14 = 1 ; ins4 = −1. Écartées : ecl11/ecl12 (« objectifs pour 2035 » du manifeste de mars 2026,
+# rien ne dit qu'il s'agit des voitures neuves).
+FH = "https://lafrancehumaniste.fr/"
+AGRI = FH + "articles/souverainete-agricole-et-alimentaire.html"
+P.update({
+    'ecl10': (0.5, FH + "programme/economie.html", "6 EPR2, éolien en mer industrialisé, électrification massive des usages", False, S, '2026-12-14'),
+    'agri2': (-1, FH + "articles/sur-la-loi-duplomb.html", "Une loi dangereuse pour notre environnement, dangereuse pour la santé des Français", True, S, '2025-07-20'),
+    'agri4': (0.5, AGRI, "Le Mercosur, traité fantôme ressurgi du passé, est aujourd'hui le symbole d'une Europe décalée", False, S, '2026-02-25'),
+    'agri6': (0.5, AGRI, "organiser des débouchés de souveraineté, cantines, hôpitaux, administrations, pour des produits agricoles français", False, S, '2026-02-25'),
+    'imm3': (1, C6, "L'hospitalité, c'est l'identité profonde et universelle de notre nation, fondée sur le droit du sol", True, S, D),
+})

@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_attal.py`. Sources consultées le 2026-11-12.*
 
-**59 positions renseignées sur 172 mesures** (22 soutient, 11 en partie, 26 s'oppose) ; les 113 autres valent « ne se prononce pas » (aucun passage trouvé). 29 position(s) marquée(s) « à confirmer » ⚠.
+**71 positions renseignées sur 172 mesures** (24 soutient, 19 en partie, 28 s'oppose) ; les 101 autres valent « ne se prononce pas » (aucun passage trouvé). 33 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -42,13 +42,13 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Abaisser l'âge légal de départ à la retraite à 62 ans | **S'oppose** ⚠ | « Année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites » ([source](https://attalpresident.fr/programme/mesures/aucune-hausse-impots)) |
-| Porter l'âge légal de départ à la retraite à 65 ans | · | — |
-| Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | · | — |
+| Porter l'âge légal de départ à la retraite à 65 ans | **S'oppose** | « Supprimer l'âge légal de départ et ne garder que la durée de cotisation » ([source](https://attalpresident.fr/programme/mesures/retraite-duree-cotisation)) |
+| Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | **S'oppose** | « Supprimer l'âge légal de départ et ne garder que la durée de cotisation » ([source](https://attalpresident.fr/programme/mesures/retraite-duree-cotisation)) |
 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « Supprimer l'âge légal de départ et ne garder que la durée de cotisation » ([source](https://attalpresident.fr/programme/mesures/retraite-duree-cotisation)) |
 | Introduire une part de capitalisation dans le financement des retraites | **Soutient** | « Introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition » ([source](https://attalpresident.fr/programme/mesures/capitalisation-startups)) |
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « La retraite par répartition ne peut plus reposer sur le seul rapport entre actifs et retraités » ([source](https://attalpresident.fr/programme/mesures/capitalisation-startups)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
-| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | · | — |
+| Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | **Soutient en partie** ⚠ | « Les mères célibataires, les carrières hachées, les métiers pénibles et les carrières longues seront protégés. » ([source](https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe)) |
 | Créer un régime de retraite universel par points | **Soutient** ⚠ | « Édouard Philippe propose de repousser l'âge de départ, je propose qu'on ait un système universel » ([source](https://www.capital.fr/votre-retraite/pas-d-age-de-depart-la-capitalisation-gabriel-attal-presente-son-programme-pour-les-retraites-1529629)) |
 
 ## 🩺 Santé
@@ -99,11 +99,11 @@
 |---|---|---|
 | Porter le budget de la culture à 1 % du budget de l'État | · | — |
 | Privatiser une partie de l'audiovisuel public | · | — |
-| Maintenir l'audiovisuel public entièrement public, avec un financement dédié | · | — |
+| Maintenir l'audiovisuel public entièrement public, avec un financement dédié | **Soutient en partie** | « défendre l'exception culturelle française et assumer un audiovisuel public fort » ([source](https://doc.attal.app/programme.pdf)) |
 | Limiter à un seul grand média (télévision, radio ou presse nationale) le nombre de médias détenus par une même personne | · | — |
 | Assouplir les règles anti-concentration pour renforcer les groupes de médias français | · | — |
 | Supprimer le pass Culture | · | — |
-| Maintenir et étendre le pass Culture | · | — |
+| Maintenir et étendre le pass Culture | **Soutient** | « conforter le pass Culture, pour que chacun accède aux livres, aux spectacles et au patrimoine » ([source](https://doc.attal.app/programme.pdf)) |
 | Rendre gratuite l'entrée des musées nationaux | · | — |
 | Créer un régime de protection sociale propre aux artistes-auteurs | · | — |
 
@@ -122,7 +122,7 @@
 | Instaurer un moratoire sur les nouvelles éoliennes | **S'oppose** ⚠ | « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
 | Accélérer le développement de l'éolien et du solaire | **Soutient** | « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » ([source](https://attalpresident.fr/programme/mesures/plan-messmer-2)) |
 | Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
-| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **Soutient en partie** ⚠ | « Gabriel Attal propose un virage massif vers la voiture électrique. » ([source](https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -161,7 +161,7 @@
 | Maintenir les statuts actuels des territoires d'outre-mer | · | — |
 | Supprimer l'octroi de mer | · | — |
 | Maintenir l'octroi de mer, ressource des collectivités d'outre-mer | · | — |
-| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | · | — |
+| Lancer un plan d'urgence pour l'accès à l'eau potable outre-mer | **Soutient en partie** | « Lancer un plan d'investissement sur dix ans pour l'eau potable, le logement, les écoles, la santé et les déchets » ([source](https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer)) |
 | Supprimer le droit du sol à Mayotte | · | — |
 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | · | — |
 | Renforcer l'aide aux billets d'avion entre les outre-mer et l'Hexagone | · | — |
@@ -184,13 +184,13 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Recruter 10 000 policiers et gendarmes | · | — |
+| Recruter 10 000 policiers et gendarmes | **Soutient en partie** ⚠ | « Mobiliser 47 000 réservistes de la police et de la gendarmerie en priorité sur la voie publique. » ([source](https://attalpresident.fr/programme/mesures/reservistes-police-gendarmerie-voie-publique)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
-| Recréer une police de proximité | · | — |
+| Recréer une police de proximité | **Soutient en partie** ⚠ | « Une police municipale armée et formée dans chaque ville de plus de 10 000 habitants. » ([source](https://attalpresident.fr/programme/mesures/police-municipale-armee-villes-10-000-habitants)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
 | Durcir les sanctions contre la consommation de stupéfiants | · | — |
 | Dépénaliser l'usage personnel de toutes les drogues | · | — |
@@ -200,8 +200,8 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Instaurer des peines planchers | · | — |
-| Développer les peines alternatives à la prison | · | — |
+| Instaurer des peines planchers | **Soutient** | « Réduire à quatre les types de peines avec des seuils minimaux. » ([source](https://doc.attal.app/programme.pdf)) |
+| Développer les peines alternatives à la prison | **Soutient en partie** | « Des travaux d'intérêt général exécutés dans les 3 mois en cas d'incivilité ou de délit » ([source](https://doc.attal.app/programme.pdf)) |
 | Calculer le montant des amendes routières en fonction des revenus | · | — |
 | Maintenir des amendes routières forfaitaires identiques pour tous | · | — |
 | Construire 20 000 places de prison supplémentaires | **Soutient en partie** | « la suppression du juge de l'application des peines et des réductions automatiques de peine, ainsi que la construction de nouvelles places de prison » ([source](https://attalpresident.fr/actualites/gabriel-attal-services-publics-ecole-justice-logement-franceinfo)) |
@@ -222,7 +222,7 @@
 | Durcir les conditions du regroupement familial | **Soutient** | « Durcir les exigences de revenus, de logement et de durée de résidence pour demander le regroupement familial » ([source](https://attalpresident.fr/programme/mesures/durcir-regroupement-familial)) |
 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | **S'oppose** | « une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen » ([source](https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social)) |
 | Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | · | — |
-| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | · | — |
+| Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** | « Une décision d'expulsion doit être exécutée. » ([source](https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030)) |
 
 ## 🇪🇺 Europe et international
 

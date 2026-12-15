@@ -141,7 +141,10 @@ class TestPositions(unittest.TestCase):
         for mid, (v, src, cit, conf, *reste) in positions_glucksmann.P.items():
             self.assertIn(mid, ids)
             self.assertIn(v, (-1, 0, 0.5, 1))
-            self.assertTrue(src.startswith(("https://glucks2027.fr/", "https://place-publique.eu/")), mid)
+            officielle = src.startswith(("https://glucks2027.fr/", "https://place-publique.eu/"))
+            # R6 : une source de presse est admise, à condition d'être « à confirmer » (R5)
+            presse = reste and reste[0] in ("presse", "interview") and conf
+            self.assertTrue(officielle or presse, mid)
             self.assertTrue(cit, mid)
 
     def test_positions_philippe_valides(self):

@@ -50,7 +50,18 @@ P.update({
     'om1': (0.5, 'https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres', "réduire le coût de la vie, en évoquant le dossier de l'octroi de mer, et rapprocher le niveau de vie des Français d'outre-mer de celui des habitants de l'Hexagone", True, 'interview', '2026-11-21'),
     'om6': (0.5, 'https://upr.fr/entretiens/quel-avenir-pour-nos-outre-mer-entretien-avec-babette-de-rozieres', "une part de cette somme suffirait à répondre à de vraies urgences, par exemple l'accès à l'eau en Guadeloupe", True, 'interview', '2026-11-21'),
     'eu10': (1, 'https://upr.fr/', "Libérons-nous de l'UE, de l'€, de l'OTAN", False, 'site_officiel', '2026-11-21'),
-    'eu11': (-1, 'https://upr.fr/', 'Triple libération : EU, €, OTAN', False, 'site_officiel', '2026-11-21'),
+    'eu11': (-1, 'https://upr.fr/', 'Triple libération : UE, €, OTAN', False, 'site_officiel', '2026-12-12'),
     'ins13': (-1, 'https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026', 'ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis', True, 'interview', '2026-11-21'),
     'ins14': (0.5, 'https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026', 'ramener le nombre de sénateurs de 348 à 100, sur le modèle des États-Unis', True, 'interview', '2026-11-21'),
+})
+
+# --- Relevés des 05/12 et 12/12/2026 (vérifiés le 15/12/2026, citations retrouvées mot pour mot) ---
+VDL = "https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027"
+MARCHE = "a fait adopter le marché européen de l'énergie qui sabote totalement nos intérêts nationaux les plus fondamentaux"
+THERM = "l'interdiction des voitures thermiques à partir de 2035, ce qui revient à détruire la plus grande partie de l'industrie automobile ouest-européenne"
+P.update({
+    'ecl5': (0.5, VDL, MARCHE, True, 'site_officiel', '2026-08-27'),
+    'ecl6': (-1, VDL, MARCHE, True, 'site_officiel', '2026-08-27'),
+    'ecl11': (0.5, VDL, THERM, True, 'site_officiel', '2026-08-27'),
+    'ecl12': (-1, VDL, THERM, True, 'site_officiel', '2026-08-27'),
 })

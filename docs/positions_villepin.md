@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_villepin.py`. Sources consultées le 2026-11-12.*
 
-**57 positions renseignées sur 172 mesures** (18 soutient, 25 en partie, 14 s'oppose) ; les 115 autres valent « ne se prononce pas » (aucun passage trouvé). 13 position(s) marquée(s) « à confirmer » ⚠.
+**62 positions renseignées sur 172 mesures** (19 soutient, 28 en partie, 15 s'oppose) ; les 110 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -120,7 +120,7 @@
 | Faire d'EDF une entreprise publique en monopole sur la production et la fourniture d'électricité | · | — |
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | · | — |
 | Instaurer un moratoire sur les nouvelles éoliennes | · | — |
-| Accélérer le développement de l'éolien et du solaire | · | — |
+| Accélérer le développement de l'éolien et du solaire | **Soutient en partie** | « 6 EPR2, éolien en mer industrialisé, électrification massive des usages » ([source](https://lafrancehumaniste.fr/programme/economie.html)) |
 | Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
 | Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
 
@@ -129,11 +129,11 @@
 | Mesure | Position | Extrait du programme |
 |---|---|---|
 | Interdire le glyphosate en France | **Soutient en partie** ⚠ | « Réduire de moitié l'usage des phytosanitaires d'ici 2030 » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html)) |
-| Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | · | — |
+| Aligner les règles françaises sur les pesticides sur celles de l'Union européenne | **S'oppose** ⚠ | « Une loi dangereuse pour notre environnement, dangereuse pour la santé des Français » ([source](https://lafrancehumaniste.fr/articles/sur-la-loi-duplomb.html)) |
 | Garantir aux agriculteurs des prix planchers couvrant leurs coûts de production | **Soutient en partie** ⚠ | « contrats de long terme fixant volumes et prix en tenant compte des coûts de production » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html)) |
-| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | · | — |
+| S'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur | **Soutient en partie** | « Le Mercosur, traité fantôme ressurgi du passé, est aujourd'hui le symbole d'une Europe décalée » ([source](https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html)) |
 | Soutenir les accords de libre-échange, dont celui avec le Mercosur | · | — |
-| Imposer 50 % de produits bio et locaux dans la restauration collective publique | · | — |
+| Imposer 50 % de produits bio et locaux dans la restauration collective publique | **Soutient en partie** | « organiser des débouchés de souveraineté, cantines, hôpitaux, administrations, pour des produits agricoles français » ([source](https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html)) |
 | Interdire la création de nouveaux élevages industriels intensifs | · | — |
 | Faciliter la construction de réserves d'eau pour l'irrigation | · | — |
 | Instaurer un moratoire sur les grandes réserves d'eau (« bassines ») | · | — |
@@ -216,7 +216,7 @@
 |---|---|---|
 | Organiser un référendum sur l'immigration | · | — |
 | Supprimer le droit du sol sur l'ensemble du territoire | · | — |
-| Maintenir le droit du sol dans les conditions actuelles | · | — |
+| Maintenir le droit du sol dans les conditions actuelles | **Soutient** ⚠ | « L'hospitalité, c'est l'identité profonde et universelle de notre nation, fondée sur le droit du sol » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html)) |
 | Régulariser les travailleurs sans papiers dans les métiers en tension | · | — |
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | · | — |
 | Durcir les conditions du regroupement familial | · | — |
