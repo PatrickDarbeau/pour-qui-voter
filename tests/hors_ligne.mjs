@@ -74,10 +74,16 @@ try {
   ok(await js("!!document.querySelector('.tampon') && !!document.querySelector('.radar svg') && !!document.querySelector('table.chaleur')"),
     "Résultats : classement, radar et tableau par thème");
   const nbCand = await js("document.querySelectorAll('section.bulletin').length");
-  const nbSaisis = await js("new Set(DONNEES.positions.filter((p) => p.valeur !== 0).map((p) => p.candidat)).size");
-  const nbTotal = await js("DONNEES.candidats.length");
+  // Les candidatures retirées restent consultables mais ne sont ni classées ni comptées
+  const retires = await js("DONNEES.candidats.filter((c) => c.statut === 'retire').map((c) => c.id)");
+  const nbSaisis = await js("new Set(DONNEES.positions.filter((p) => p.valeur !== 0 && DONNEES.candidats.some((c) => c.id === p.candidat && c.statut !== 'retire')).map((p) => p.candidat)).size");
+  const nbTotal = await js("DONNEES.candidats.filter((c) => c.statut !== 'retire').length");
   ok(nbCand === nbSaisis, `Candidats ayant des positions classés (${nbCand}/${nbTotal})`);
   ok(nbTotal === nbSaisis || await js("!!document.querySelector('.en-attente')"), "Candidats sans positions signalés à part");
+
+  await aller("#/candidats");
+  const affiches = await js("[...document.querySelectorAll('a.carte.retire')].map((a) => a.getAttribute('href').split('/').pop())");
+  ok(JSON.stringify([...affiches].sort()) === JSON.stringify([...retires].sort()), `Candidatures retirées signalées à part (${affiches.length}/${retires.length})`);
 
   // Persistance après rechargement
   await cmd("Page.reload");
@@ -87,7 +93,8 @@ try {
   // Édition locale + mode second tour
   await js(`(() => {
     const d = JSON.parse(JSON.stringify(DONNEES));
-    const saisis = [...new Set(d.positions.filter((p) => p.valeur !== 0).map((p) => p.candidat))];
+    const enLice = new Set(d.candidats.filter((c) => c.statut !== "retire").map((c) => c.id));
+    const saisis = [...new Set(d.positions.filter((p) => p.valeur !== 0 && enLice.has(p.candidat)).map((p) => p.candidat))];
     d.second_tour = { actif: true, qualifies: [saisis[0], saisis[1]] };
     d.origine = "local";
     localStorage.setItem("pqv.donnees.v1", JSON.stringify(d));
@@ -102,6 +109,7 @@ try {
   ok(await js("document.querySelectorAll('section.bulletin').length") === nbCand, "Second tour : « voir tous les candidats » fonctionne");
   await aller("#/candidats");
   ok(await js("document.querySelectorAll('a.carte.elimine').length") === nbTotal - 2, "Second tour : non-qualifiés grisés");
+  ok(await js("document.querySelectorAll('a.carte.retire').length") === retires.length, "Second tour : candidatures retirées toujours à part");
   await aller("#/edition/positions");
   ok(await js("document.querySelectorAll('.ed-cellule').length > 0"), "Mode Édition disponible en local");
   ok(await js(`(async () => {
