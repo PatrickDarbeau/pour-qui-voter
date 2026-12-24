@@ -144,7 +144,7 @@
 |---|---|---|
 | Généraliser l'encadrement des loyers dans les zones tendues | · | — |
 | Supprimer l'encadrement des loyers | **S'oppose** ⚠ | « Ils avaient déposé une ribambelle d’amendements pour tenter de faire obstruction au nom de la liberté des propriétaires, une liberté de pressurer sans limite les locataires. » ([source](https://www.lutte-ouvriere.org/journal/article/loyers-loi-soucieuse-proprietaires-210175.html)) |
-| Construire 150 000 logements sociaux par an | **Soutient en partie** ⚠ | « planifier la construction ou la rénovation du nombre de logements nécessaires à l'échelle de la société » ([source](https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir)) |
+| Construire 150 000 logements sociaux par an | **Soutient en partie** ⚠ | « planifier à l'échelle de la société la construction et la rénovation des logements nécessaires » ([source](https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir)) |
 | Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
 | Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
 | Faire revenir les autoroutes concédées dans le giron de l'État | · | — |

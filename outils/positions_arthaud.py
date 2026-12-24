@@ -39,7 +39,7 @@ P = {
     'imm7': (-1, S11, 'La « préférence nationale', False),
     'imm8': (1, S11, 'quelle que soient leur origine, leur nationalité et leur religion, pour défendre leurs droits', True),
     'imm9': (-1, S2, "À bas les barbelés, les traques, les expulsions ! À bas l'Europe-forteresse !", True, 'programme_pdf'),
-    'log3': (0.5, S9, "planifier la construction ou la rénovation du nombre de logements nécessaires à l'échelle de la société", True),
+    'log3': (0.5, S9, "planifier à l'échelle de la société la construction et la rénovation des logements nécessaires", True),
     'retr2': (-1, S4, 'Âge de départ repoussé à 65 ans, 45 années de cotisation pour espérer toucher une pension complète… Édouard Philippe relaie les revendications révoltantes du Medef.', False),
     'retr4': (-1, S3, 'les travailleurs usés par les années sont forcés de continuer de plus en plus tard', True, 'programme_pdf'),
     'retr5': (-1, S2, "la suppression de la notion d'âge légal de départ et la mise en place d'un système par capitalisation. Voilà le vrai visage du « candidat du peuple", True, 'programme_pdf'),

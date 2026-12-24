@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "2026.12.15-test",
-  "date": "2026-12-15",
+  "version": "2026.12.24-test",
+  "date": "2026-12-24",
   "origine": "officiel",
   "demo": false,
   "brouillon": true,
@@ -2582,7 +2582,7 @@
       "source_url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
       "source_type": "site_officiel",
       "source_date": "2026-11-14",
-      "citation": "planifier la construction ou la rénovation du nombre de logements nécessaires à l'échelle de la société",
+      "citation": "planifier à l'échelle de la société la construction et la rénovation des logements nécessaires",
       "a_confirmer": true
     },
     {
@@ -4551,8 +4551,8 @@
       "valeur": 0.5,
       "source_url": "https://www.debout-la-france.fr/projet/sante/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-14",
-      "citation": "Faire de l'objectif de zéro poste non pourvu à l'hôpital en fin de quinquennat une priorité absolue",
+      "source_date": "2026-12-18",
+      "citation": "Fixer l'objectif de zéro poste durablement vacant dans les services hospitaliers à la fin du quinquennat, en mobilisant tous les leviers nécessaires.",
       "a_confirmer": false
     },
     {
@@ -4561,8 +4561,8 @@
       "valeur": 1,
       "source_url": "https://www.debout-la-france.fr/projet/sante/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-14",
-      "citation": "Créer, afin de mettre fin aux déserts médicaux, une bourse pour les étudiants en médecine en échange de laquelle ils s'engageront à s'installer dans une zone sous-dotée",
+      "source_date": "2026-12-18",
+      "citation": "Créer des bourses d'études pour les étudiants en médecine, en contrepartie d'un engagement d'installation de cinq ans dans une zone sous-dotée.",
       "a_confirmer": false
     },
     {
@@ -4714,16 +4714,6 @@
       "source_date": "2026-11-21",
       "citation": "Adopter un \"BUY French ACT\" à la manière des États-Unis : introduire une préférence nationale dans les marchés publics",
       "a_confirmer": true
-    },
-    {
-      "candidat": "dupont_aignan",
-      "mesure": "soli4",
-      "valeur": 0.5,
-      "source_url": "https://www.debout-la-france.fr/projet/sante/",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-21",
-      "citation": "Conditionner l'accès aux aides sociales à la volonté d'insertion dans la société",
-      "a_confirmer": false
     },
     {
       "candidat": "dupont_aignan",
@@ -4949,7 +4939,7 @@
       "candidat": "dupont_aignan",
       "mesure": "retr1",
       "valeur": 0.5,
-      "source_url": "https://www.debout-la-france.fr/projet/economie/",
+      "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
       "source_type": "site_officiel",
       "source_date": "2026-11-18",
       "citation": "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
@@ -4959,7 +4949,7 @@
       "candidat": "dupont_aignan",
       "mesure": "retr4",
       "valeur": -1,
-      "source_url": "https://www.debout-la-france.fr/projet/economie/",
+      "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
       "source_type": "site_officiel",
       "source_date": "2026-11-18",
       "citation": "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",

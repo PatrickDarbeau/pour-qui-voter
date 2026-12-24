@@ -20,3 +20,4 @@ Une note datée est rédigée après **chaque recensement de sources et chaque s
 | 28/11/2026 | [n°14 — relevés du 28/11 de Retailleau et de Lisnard vérifiés et saisis : 1 048 positions](2026-11-28_recensement_14.md) | [analyse](2026-11-28_analyse_comparative_14.md) |
 | 29/11/2026 | [n°15 — premier relevé de Villepin vérifié et saisi : 1 105 positions](2026-11-29_recensement_15.md) | [analyse](2026-11-29_analyse_comparative_15.md) |
 | 15/12/2026 | [n°16 — veilles des 05/12 et 12/12 vérifiées et saisies (18 rapports) : 1 197 positions](2026-12-15_recensement_16.md) | [analyse](2026-12-15_analyse_comparative_16.md) |
+| 24/12/2026 | [n°17 — relevés du 19/12 d'Arthaud, d'Asselineau et de Dupont-Aignan vérifiés et saisis : 1 196 positions](2026-12-24_recensement_17.md) | [analyse](2026-12-24_analyse_comparative_17.md) |

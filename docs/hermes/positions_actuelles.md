@@ -1,6 +1,6 @@
 # Positions déjà saisies dans le comparateur
 
-*Généré par `python outils/hermes_envoi.py` le 15/12/2026 (données 2026.12.15-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
+*Généré par `python outils/hermes_envoi.py` le 24/12/2026 (données 2026.12.24-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
 ## arthaud — Nathalie Arthaud (35 positions sur 172 mesures)
 
@@ -158,7 +158,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient |  | https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://attalpresident.fr/programme/travail-salaires |
 
-## dupont_aignan — Nicolas Dupont-Aignan (114 positions sur 172 mesures)
+## dupont_aignan — Nicolas Dupont-Aignan (113 positions sur 172 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -253,8 +253,8 @@
 | om7 | Supprimer le droit du sol à Mayotte | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
 | om8 | Maintenir le droit du sol à Mayotte dans les conditions actuelles | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
 | om9 | Renforcer l'aide aux billets d'avion entre les outre-mer et l'Hexagone | soutient |  | https://www.debout-la-france.fr/projet/outre-mer/ |
-| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | en partie |  | https://www.debout-la-france.fr/projet/economie/ |
-| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://www.debout-la-france.fr/projet/economie/ |
+| retr1 | Abaisser l'âge légal de départ à la retraite à 62 ans | en partie |  | https://www.debout-la-france.fr/projet/economie-travail/ |
+| retr4 | Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | s'oppose |  | https://www.debout-la-france.fr/projet/economie-travail/ |
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://www.debout-la-france.fr/projet/retraites/ |
@@ -269,7 +269,6 @@
 | sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
-| soli4 | Conditionner le RSA à 15 heures d'activité par semaine | en partie |  | https://www.debout-la-france.fr/projet/sante/ |
 | soli7 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | en partie |  | https://www.debout-la-france.fr/projet/handicap/ |
 | soli9 | Verser les allocations familiales dès le premier enfant | soutient |  | https://www.debout-la-france.fr/projet/retraites/ |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |

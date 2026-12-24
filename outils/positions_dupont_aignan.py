@@ -160,11 +160,22 @@ P.update({
 # cult9 écartée (le régime des intermittents n'est pas celui des artistes-auteurs) ; log3 écartée
 # (400 000 logements par an, sans part de logements sociaux). eco1 maintenue à −1 « à confirmer »
 # (arbitrage du 15/12/2026, note n°16 : la page « Sciences » de 2024 cède devant la brochure Logement de 2026).
-ECOW = "https://www.debout-la-france.fr/projet/economie/"
+ECOW = "https://www.debout-la-france.fr/projet/economie-travail/"  # page renommée le 15/12/2026
 AGE62 = "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois."
 P.update({
     'retr1': (0.5, ECOW, AGE62, False, 'site_officiel', '2026-11-18'),
     'retr4': (-1, ECOW, AGE62, False, 'site_officiel', '2026-11-18'),
     # om2 : 0,5 → −1 (relevé du 05/12) ; l'ouverture à un référendum d'indépendance est un autre objet
     'om2': (-1, S0, "les statuts d'autonomie à la noix où on confie toujours plus de pouvoirs avec l'argent du contribuable français, ça doit cesser", True, 'presse', '2026-11-04'),
+})
+
+# --- Relevé du 19/12/2026 (vérifié le 24/12/2026) ---
+# Page Santé réécrite le 18/12/2026 : san1 et san3 reformulées (valeurs inchangées) ; soli4 retirée (citation
+# disparue, aucune reprise dans 44 documents du parti ; seules restent des conditions de résidence pour les étrangers).
+# san2 écartée : une « participation » des nouveaux médecins aux zones sous-dotées, aux modalités à définir, ne dit
+# rien des zones bien dotées ni d'une contrainte. cult9 et log3 toujours écartées (notes n°9 et n°16).
+P.pop('soli4')
+P.update({
+    'san1': (0.5, S8, "Fixer l'objectif de zéro poste durablement vacant dans les services hospitaliers à la fin du quinquennat, en mobilisant tous les leviers nécessaires.", False, 'site_officiel', '2026-12-18'),
+    'san3': (1, S8, "Créer des bourses d'études pour les étudiants en médecine, en contrepartie d'un engagement d'installation de cinq ans dans une zone sous-dotée.", False, 'site_officiel', '2026-12-18'),
 })

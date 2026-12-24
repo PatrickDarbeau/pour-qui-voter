@@ -1,6 +1,6 @@
 # Journal de suivi de la veille d'Hermès
 
-*Généré par `python outils/hermes_rapports.py` le 15/12/2026 à 15:48. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
+*Généré par `python outils/hermes_rapports.py` le 24/12/2026 à 18:50. Ne pas modifier à la main : la colonne « Suite donnée » se tient dans `rapports_traites.txt`.*
 
 Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · ⚠️ terminé sans livrable (à relancer) · ❓ tâche absente de la file. « Rapatrié » : copie présente dans `docs/hermes/rapports/`.
 
@@ -8,6 +8,15 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 
 | Semaine du | Candidat | Mode | Tâche | Statut chez Hermès | Livrable | Rapatrié | Suite donnée |
 |---|---|---|---|---|---|---|---|
+| 2026-12-19 | arthaud | relevé | `8aee014aa039` | ✅ livré le 19/12 07:21 (60 Ko) | `2026-12-19_positions-arthaud.md` | oui | 24/12/2026 : aucune nouveauté ; citation de log3 corrigée ; eco11 de nouveau écartée — note n°17 |
+| 2026-12-19 | asselineau | relevé | `ee8198db4587` | ✅ livré le 19/12 07:36 (51 Ko) | `2026-12-19_positions-asselineau.md` | oui | 24/12/2026 : aucune nouveauté — note n°17 |
+| 2026-12-19 | dupont_aignan | relevé | `f7406478e36b` | ✅ livré le 19/12 08:10 (88 Ko) | `2026-12-19_positions-dupont-aignan.md` | oui | 24/12/2026 : soli4 retirée ; san1, san3 actualisées ; san2 écartée (à arbitrer) ; cult9, log3 de nouveau écartées — note n°17 |
+| 2026-12-19 | philippot | relevé | `f9dddc5fe108` | ⚠️ terminé (error) le 24/12 18:48, **sans livrable** | `2026-12-19_positions-philippot.md` | non | — |
+| 2026-12-19 | riner | relevé | `1dc521b99539` | 🕒 en file (1ʳᵉ) | `2026-12-19_positions-riner.md` | non | — |
+| 2026-12-19 | villepin | relevé | `65ff3f5180b5` | 🕒 en file (2ᵉ) | `2026-12-19_positions-villepin.md` | non | — |
+| 2026-12-19 | roussel | complément | `b789b2450c1c` | 🕒 en file (3ᵉ) | `2026-12-19_positions-roussel.md` | non | — |
+| 2026-12-19 | retailleau | complément | `db84f632651c` | 🕒 en file (4ᵉ) | `2026-12-19_positions-retailleau.md` | non | — |
+| 2026-12-19 | lisnard | complément | `d3d643d7e0bb` | 🕒 en file (5ᵉ) | `2026-12-19_positions-lisnard.md` | non | — |
 | 2026-12-12 | arthaud | relevé | `321b697a7738` | ✅ livré le 12/12 07:20 (49 Ko) | `2026-12-12_positions-arthaud.md` | oui | 15/12/2026 : eco11 écartée ; corroborations sans changement — note n°16 |
 | 2026-12-12 | asselineau | relevé | `f42425559b5e` | ✅ livré le 12/12 07:41 (47 Ko) | `2026-12-12_positions-asselineau.md` | oui | 15/12/2026 : aucune position nouvelle ; citation d'eu11 corrigée — note n°16 |
 | 2026-12-12 | dupont_aignan | relevé | `142ac0a2ca03` | ✅ livré le 12/12 08:12 (81 Ko) | `2026-12-12_positions-dupont-aignan.md` | oui | 15/12/2026 : retr1 (0,5) et retr4 (−1) ajoutées ; cult9, log3 écartées ; eco1 soumise à l'éditeur — note n°16 |

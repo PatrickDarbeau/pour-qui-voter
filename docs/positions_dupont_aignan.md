@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_dupont_aignan.py`. Sources consultées le 2026-11-14.*
 
-**114 positions renseignées sur 172 mesures** (54 soutient, 26 en partie, 34 s'oppose) ; les 58 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
+**113 positions renseignées sur 172 mesures** (54 soutient, 25 en partie, 34 s'oppose) ; les 59 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -41,10 +41,10 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient en partie** | « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois. » ([source](https://www.debout-la-france.fr/projet/economie/)) |
+| Abaisser l'âge légal de départ à la retraite à 62 ans | **Soutient en partie** | « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois. » ([source](https://www.debout-la-france.fr/projet/economie-travail/)) |
 | Porter l'âge légal de départ à la retraite à 65 ans | · | — |
 | Fixer l'âge légal de départ à 60 ans avec 40 années de cotisation | · | — |
-| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois. » ([source](https://www.debout-la-france.fr/projet/economie/)) |
+| Conserver l'âge légal de départ à 64 ans prévu par la réforme de 2023 | **S'oppose** | « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois. » ([source](https://www.debout-la-france.fr/projet/economie-travail/)) |
 | Introduire une part de capitalisation dans le financement des retraites | **Soutient** | « Doter chaque nouveau-né français d'un capital de 10 000 euros qui sera bloqué jusqu'à sa retraite » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | **S'oppose** | « un socle de retraite par capitalisation, qui viendrait en complément de la retraite par répartition » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | · | — |
@@ -55,9 +55,9 @@
 
 | Mesure | Position | Extrait du programme |
 |---|---|---|
-| Recruter 20 000 soignants à l'hôpital public | **Soutient en partie** | « Faire de l'objectif de zéro poste non pourvu à l'hôpital en fin de quinquennat une priorité absolue » ([source](https://www.debout-la-france.fr/projet/sante/)) |
+| Recruter 20 000 soignants à l'hôpital public | **Soutient en partie** | « Fixer l'objectif de zéro poste durablement vacant dans les services hospitaliers à la fin du quinquennat, en mobilisant tous les leviers nécessaires. » ([source](https://www.debout-la-france.fr/projet/sante/)) |
 | Réguler l'installation des médecins dans les zones déjà bien dotées | · | — |
-| Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | **Soutient** | « Créer, afin de mettre fin aux déserts médicaux, une bourse pour les étudiants en médecine en échange de laquelle ils s'engageront à s'installer dans une zone sous-dotée » ([source](https://www.debout-la-france.fr/projet/sante/)) |
+| Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | **Soutient** | « Créer des bourses d'études pour les étudiants en médecine, en contrepartie d'un engagement d'installation de cinq ans dans une zone sous-dotée. » ([source](https://www.debout-la-france.fr/projet/sante/)) |
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** | « Supprimer l'Aide Médicale d'État (AME) et mettre en place dans chaque département un dispensaire d'urgence pour les étrangers en situation irrégulière » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** | « Supprimer l'Aide Médicale d'État (AME) et mettre en place dans chaque département un dispensaire d'urgence pour les étrangers en situation irrégulière » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
@@ -72,7 +72,7 @@
 | Bloquer les prix des carburants en période de forte inflation | **Soutient en partie** | « Baisser de 40 centimes le prix des carburants » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | · | — |
 | Baisser la TVA sur l'énergie et les produits de première nécessité | **Soutient en partie** | « TVA à zéro sur une liste de 50 produits de première nécessité » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf)) |
-| Conditionner le RSA à 15 heures d'activité par semaine | **Soutient en partie** | « Conditionner l'accès aux aides sociales à la volonté d'insertion dans la société » ([source](https://www.debout-la-france.fr/projet/sante/)) |
+| Conditionner le RSA à 15 heures d'activité par semaine | · | — |
 | Verser le RSA sans obligation d'activité | · | — |
 | Ouvrir le RSA aux jeunes de 18 à 25 ans | · | — |
 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | **Soutient en partie** | « Revaloriser l'Allocation aux Adultes Handicapés (AAH) d'environ 300 euros pour les personnes en situation de handicap lourd, afin de l'aligner sur le seuil de pauvreté » ([source](https://www.debout-la-france.fr/projet/handicap/)) |
