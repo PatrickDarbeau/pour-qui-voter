@@ -96,8 +96,8 @@
   const themeFait = (t) => mesuresDuTheme(t).every((m) => etat.reponses[m.id]);
 
   // ---------- Dates du scrutin ----------
-  const TOUR1 = new Date((D.elections?.tour1 || "2027-04-18") + "T08:00:00");
-  const TOUR2 = new Date((D.elections?.tour2 || "2027-05-02") + "T08:00:00");
+  const TOUR1 = new Date((D.elections?.tour1 || "2027-04-11") + "T08:00:00");
+  const TOUR2 = new Date((D.elections?.tour2 || "2027-04-25") + "T08:00:00");
   function decompte() {
     const now = new Date();
     const cible = now < TOUR1 ? ["premier tour", TOUR1] : now < TOUR2 ? ["second tour", TOUR2] : null;
@@ -576,10 +576,10 @@
         (ticket sur le dépôt GitHub du projet). Elle sera corrigée dans le pack suivant.</p>`)}
 
       <h2>Voter</h2>
-      ${q("Quand a lieu l'élection ?", `<p>Premier tour le <strong>dimanche 18 avril 2027</strong>, second tour le <strong>dimanche 2 mai 2027</strong>.</p>`)}
+      ${q("Quand a lieu l'élection ?", `<p>Premier tour le <strong>dimanche 11 avril 2027</strong>, second tour le <strong>dimanche 25 avril 2027</strong>.</p>`)}
       ${q("Et pour le second tour ?", `<p>Après le premier tour, seuls <strong>deux candidats</strong> restent en lice. L'outil passe alors en <strong>mode second tour</strong> :</p>
         <ul class="liste">
-          <li>Un <strong>pack « second tour »</strong> est publié le lendemain du premier tour (19 avril 2027). Installez-le comme toute mise à jour
+          <li>Un <strong>pack « second tour »</strong> est publié le lendemain du premier tour (12 avril 2027). Installez-le comme toute mise à jour
             (<a href="#/edition/fichiers">Édition › Import / export</a>).</li>
           <li><strong>Vos réponses sont conservées</strong> : inutile de refaire le questionnaire. Vous pouvez toutefois le revoir.</li>
           <li>Les résultats ne comparent plus que les <strong>deux qualifiés</strong>. Un lien permet de revoir aussi tous les candidats du premier tour.</li>
@@ -756,7 +756,7 @@
   const MESSAGES_CIVIQUES = [
     "Voter est un droit, c'est aussi un devoir civique.",
     "N'oubliez pas de vous inscrire sur les listes électorales !",
-    "Imaginez un pays décidé sans vous… Votez les 18 avril et 2 mai 2027.",
+    "Imaginez un pays décidé sans vous… Votez les 11 et 25 avril 2027.",
     "Chaque voix compte : l'abstention ne choisit jamais à votre place.",
     "Absent le jour J ? Pensez à la procuration.",
     "Imaginez que votre voix soit celle qui fait la différence.",

@@ -60,12 +60,12 @@ Restent à remplacer : `[SIGNATURE]` et, pour la presse locale, `[VILLE]`.
 | Déc. 2026 – 14/01/2027 | **Teasing** | Annonce du projet en construction (LinkedIn, X). Article Substack n° 1 « Pourquoi je construis cet outil ». Appel aux contributeurs. |
 | 15/01/2027 | **Lancement** | Premier pack réel. Vidéo YouTube de présentation, publication coordonnée sur toutes les plateformes, article Substack n° 2. |
 | Février | **Pédagogie** | Un message par thème chaque semaine (« Sur la santé, savez-vous ce que proposent les candidats ? »). Shorts et Reels. |
-| **06/03/2027** | **Inscription sur les listes** | Rappel « Inscrivez-vous avant la date limite » (date exacte à vérifier sur service-public.fr). |
+| **27/02/2027** | **Inscription sur les listes** | Rappel « Inscrivez-vous avant la date limite » (date exacte à vérifier sur service-public.fr). |
 | Mi-mars | **Liste officielle** | Message « Les candidats officiels sont connus : le comparateur est à jour ». Article Substack n° 3 sur la méthode et la fabrication avec l'IA. |
-| 01/04 – 16/04 | **Sprint final** | Un message par jour sur X, deux par semaine sur LinkedIn. Rappel sur les procurations. |
-| 16/04 (vendredi) | **Avant la période de réserve** | Dernier message : « Dimanche, on vote. » La réserve électorale commence le vendredi 16/04 à minuit : **plus aucune publication de promotion le samedi 17 ni le dimanche 18** (idem pour le second tour : rien les 1er et 2 mai). |
-| 19/04 – 01/05 | **Second tour** | Annonce du mode « second tour », vidéo courte. |
-| Après le 02/05 | **Bilan** | Article Substack n° 4 « Ce que j'ai appris », statistiques de téléchargement (aucune donnée sur les utilisateurs). |
+| 25/03 – 09/04 | **Sprint final** | Un message par jour sur X, deux par semaine sur LinkedIn. Rappel sur les procurations. |
+| 09/04 (vendredi) | **Avant la période de réserve** | Dernier message : « Dimanche, on vote. » La réserve électorale commence le vendredi 09/04 à minuit : **plus aucune publication de promotion le samedi 10 ni le dimanche 11** (idem pour le second tour : rien les 24 et 25 avril). |
+| 12/04 – 23/04 | **Second tour** | Annonce du mode « second tour », vidéo courte. |
+| Après le 25/04 | **Bilan** | Article Substack n° 4 « Ce que j'ai appris », statistiques de téléchargement (aucune donnée sur les utilisateurs). |
 
 ---
 
@@ -88,7 +88,7 @@ Restent à remplacer : `[SIGNATURE]` et, pour la presse locale, `[VILLE]`.
 | 1:35 | Clic sur un lien « source » | « Chaque position est sourcée, le plus souvent sur le site officiel du candidat. Vous pouvez vérifier. » |
 | 1:55 | Onglet réseau vide, puis icône « hors ligne » | « Et surtout : vos opinions politiques sont des données sensibles. Ici, rien ne quitte votre ordinateur. Pas de compte, pas de cookie, pas de serveur. Vous pouvez même le télécharger et l'utiliser sans internet. » |
 | 2:25 | Dépôt GitHub, puis la note « Comment ce projet est fabriqué » | « Le code est public, la méthode aussi. Il a été développé avec l'aide de l'intelligence artificielle, sous mon contrôle, et tout est expliqué. Si vous trouvez une erreur, signalez-la. » |
-| 2:40 | Bandeau « Vérifier mon inscription » | « Et le plus important : cet outil ne vote pas à votre place. Vérifiez votre inscription, et le 18 avril, allez voter. » |
+| 2:40 | Bandeau « Vérifier mon inscription » | « Et le plus important : cet outil ne vote pas à votre place. Vérifiez votre inscription, et le 11 avril, allez voter. » |
 | 2:55 | Lien et logo | « Le lien est dans la description. Partagez-le à ceux qui hésitent. » |
 
 **Description**
@@ -106,7 +106,7 @@ Pour qui voter ? est un comparateur gratuit, neutre et open source pour la prés
 ⬇ Télécharger (fonctionne sans internet) : https://github.com/PatrickDarbeau/pour-qui-voter/releases
 💻 Code source : https://github.com/PatrickDarbeau/pour-qui-voter
 
-🗳 1er tour : 18 avril 2027 · 2nd tour : 2 mai 2027
+🗳 1er tour : 11 avril 2027 · 2nd tour : 25 avril 2027
 Vérifiez votre inscription : https://www.service-public.fr/particuliers/vosdroits/R16396
 
 Cet outil est un éclairage, pas une consigne de vote. Il ne remplace pas la lecture des programmes.
@@ -126,7 +126,7 @@ Cet outil est un éclairage, pas une consigne de vote. Il ne remplace pas la lec
 ### 3.2 Shorts (30 à 45 secondes, au format vertical)
 1. **« 5 minutes pour savoir qui vous ressemble »** : enregistrement d'écran accéléré du parcours complet, avec le résultat de candidats fictifs.
 2. **« Vos opinions politiques valent de l'or… pour les traqueurs »** : contraste entre un site rempli de cookies et l'onglet réseau vide de l'application.
-3. **« Le jour du vote, c'est le 18 avril »** : compte à rebours de l'accueil et rappel de l'inscription.
+3. **« Le jour du vote, c'est le 11 avril »** : compte à rebours de l'accueil et rappel de l'inscription.
 
 ---
 
@@ -223,7 +223,7 @@ Voter est un droit, et aussi un devoir civique. 🇫🇷
 
 6/ Le code et la méthode sont publics, y compris la part de l'IA dans sa fabrication. Vous voyez une erreur ? Signalez-la, elle sera corrigée dans le pack suivant.
 
-7/ Ce n'est pas une consigne de vote, c'est un point de départ. Et surtout : 18 avril et 2 mai, on vote. 🇫🇷
+7/ Ce n'est pas une consigne de vote, c'est un point de départ. Et surtout : 11 et 25 avril, on vote. 🇫🇷
 👉 https://patrickdarbeau.github.io/pour-qui-voter/
 #Présidentielle2027
 ```
@@ -236,14 +236,14 @@ Vous hésitez encore ? 5 minutes pour comparer vos priorités aux programmes, sa
 Santé, école, climat, retraites… Sur quel thème votre vote se jouera-t-il ? Testez : https://patrickdarbeau.github.io/pour-qui-voter/
 ```
 ```
-Absent le 18 avril ? La procuration se fait en ligne : maprocuration.gouv.fr 🗳️ #JeVote
+Absent le 11 avril ? La procuration se fait en ligne : maprocuration.gouv.fr 🗳️ #JeVote
 ```
 ```
 J-7. Une semaine pour lire les programmes. On vous aide à commencer : https://patrickdarbeau.github.io/pour-qui-voter/
 ```
 ```
 Dimanche, on vote. 🇫🇷 Bureau de vote, pièce d'identité, et c'est parti. #Présidentielle2027
-(à publier au plus tard le vendredi 16/04 avant minuit)
+(à publier au plus tard le vendredi 09/04 avant minuit)
 ```
 
 ---
@@ -284,7 +284,7 @@ Ce n'est pas une consigne de vote. Un programme, c'est aussi une personnalité, 
 
 ## Et maintenant ?
 
-Les données seront mises à jour chaque semaine jusqu'au premier tour, le 18 avril 2027, puis pour le second tour, le 2 mai.
+Les données seront mises à jour chaque semaine jusqu'au premier tour, le 11 avril 2027, puis pour le second tour, le 25 avril.
 
 Essayez-le : https://patrickdarbeau.github.io/pour-qui-voter/
 Téléchargez-le : https://github.com/PatrickDarbeau/pour-qui-voter/releases

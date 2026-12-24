@@ -1,6 +1,6 @@
 # Lot 7 — Contenu réel, pas à pas
 
-*Note de travail du 12/11/2026.* Le lot 7 consiste à remplacer les candidats fictifs par les **données réelles** et à les tenir à jour jusqu'au 2 mai 2027. C'est le lot le plus long : il s'agit surtout de recherche et de relecture, beaucoup plus que de code.
+*Note de travail du 12/11/2026.* Le lot 7 consiste à remplacer les candidats fictifs par les **données réelles** et à les tenir à jour jusqu'au 25 avril 2027. C'est le lot le plus long : il s'agit surtout de recherche et de relecture, beaucoup plus que de code.
 
 Voir aussi : [cahier des charges](../CAHIER_DES_CHARGES.md) §9 bis et §9 ter, et [notice du développeur](NOTICE_DEVELOPPEUR.md) §2 (échéancier des packs) et §3 (procédure).
 
@@ -18,7 +18,7 @@ Voir aussi : [cahier des charges](../CAHIER_DES_CHARGES.md) §9 bis et §9 ter, 
 | **5 bis** | **Pack de test** | Assemblage catalogue + 5 candidats + positions (`python outils/assembler.py --installer`), installé dans l'application avec un bandeau « données provisoires » | Moi | 12/11/2026 | ✅ |
 | **6** | **Contrôle et équilibre** | `valider.py`, couverture par candidat, même effort de recherche pour chacun, relecture de neutralité | Vous + moi | 12–14 janvier | ⏳ |
 | **7** | **Premier pack réel (P1)** | `maj.py publier`, archive ZIP, test hors ligne, registre, journal | Moi → vous (publication) | **15/01/2027** | ⏳ |
-| **8** | **Rythme de croisière** | Un pack par mois, puis un par semaine dès février. Pack exceptionnel à la publication de la liste officielle (mi-mars). Pack « second tour » le 19/04, pack final le 03/05. | Procédure de la notice | jusqu'au 03/05/2027 | ⏳ |
+| **8** | **Rythme de croisière** | Un pack par mois, puis un par semaine dès février. Pack exceptionnel à la publication de la liste officielle (mi-mars). Pack « second tour » le 12/04, pack final le 26/04. | Procédure de la notice | jusqu'au 26/04/2027 | ⏳ |
 
 **En parallèle, à décider avant le 15/01/2027** : passage du dépôt en public, démo en ligne, début de la campagne de promotion.
 

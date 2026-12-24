@@ -44,11 +44,11 @@ Les packs hebdomadaires sont publiés le **vendredi**.
 |P9|19/03/2027|hebdo||⏳|
 |P10|26/03/2027|hebdo||⏳|
 |P11|02/04/2027|hebdo||⏳|
-|P12|09/04/2027|hebdo||⏳|
-|P13|16/04/2027|hebdo|**Dernier pack avant le premier tour (18/04)**|⏳|
-|P14|19/04/2027|second tour|Deux candidats qualifiés, mode second tour activé|⏳|
-|P15|26/04/2027|hebdo|Ajustements avant le second tour (02/05)|⏳|
-|PF|03/05/2027|final|Pack archivé, fin de la maintenance|⏳|
+|P12|09/04/2027|hebdo|**Dernier pack avant le premier tour (11/04)**|⏳|
+|P13|—|—|Supprimé : élection avancée d'une semaine (annonce du 23/12/2026)|—|
+|P14|12/04/2027|second tour|Deux candidats qualifiés, mode second tour activé|⏳|
+|P15|19/04/2027|hebdo|Ajustements avant le second tour (25/04)|⏳|
+|PF|26/04/2027|final|Pack archivé, fin de la maintenance|⏳|
 
 Le **jeudi précédent**, le développeur lance la collecte (étapes 1 à 3). Le **vendredi**, il fait la relecture et la publication (étapes 4 à 6).
 
@@ -67,7 +67,7 @@ Le **jeudi précédent**, le développeur lance la collecte (étapes 1 à 3). Le
 ### Après le premier tour — activer le mode second tour
 
 * \[ ] Dans Édition › Candidats, section « Mode second tour » : choisir les deux qualifiés, cocher « Activer ».
-* \[ ] Exporter le pack, le copier dans `data/donnees.json`, puis publier (pack P14 du 19/04/2027).
+* \[ ] Exporter le pack, le copier dans `data/donnees.json`, puis publier (pack P14 du 12/04/2027).
 
 ### Étape 1 — Veille des candidats (30 min)
 
@@ -266,6 +266,7 @@ python outils/maj.py publier --version AAAA.MM.JJ
 |14/12/2026|**Candidatures : Marine Tondelier retirée** (demande de l'éditeur). Accord de coalition des Écologistes avec La France insoumise (annoncé le 30/11/2026, approuvé le 13/12/2026 par 67 % des adhérents) : retrait au profit de Jean-Luc Mélenchon. Statut « retire », date du 13/12/2026, sources LCP et franceinfo ; fiche et positions consultables sous « Candidatures retirées », hors classement. Retirée de la veille d'Hermès (`candidats_hebdo.txt`, consigne) ; son rapport du 05/12 ne sera pas saisi ; 16 candidats en lice, 17 fiches|`outils/candidats.py`, `docs/hermes/candidats_hebdo.txt`, `docs/hermes/consigne_positions_hebdo.md`, `data/donnees.json`|
 |15/12/2026|**Veilles des 05/12 et 12/12 vérifiées et saisies** (18 rapports, dont 9 reprises après correction de la file GLM) : 110 citations vérifiées mot pour mot par script (pages et PDF) ; 92 positions ajoutées (53 « à confirmer »), 4 valeurs corrigées (Dupont-Aignan om2, Le Pen om4/om5/om6), 9 « à confirmer » levés ; retrait d'imm7 (Philippe) refusé, citation toujours en ligne ; 4 paires déclarées dans `PAIRES_EXAMINEES` ; test Glucksmann adapté à R6 (presse admise si « à confirmer ») ; plafond de lancement de la file GLM abaissé à 85 % ; 1 197 positions ; note n°16 et analyse comparative n°16|`outils/positions_*.py`, `outils/valider.py`, `tests/test_outils.py`, `docs/enseignements/2026-12-15_recensement_16.md`|
 |15/12/2026|Arbitrages de la note n°16 rendus : Dupont-Aignan eco1 maintenue à −1 « à confirmer » et om2 −1 validée ; les 4 paires déclarées (Le Pen ecl5/ecl6 et om4/om5, Attal retr1/retr2, Mélenchon eu8/eu9) validées ; position datée de sa source (règle ajoutée à R6) ; Mélenchon cult1 = 1 et Riner eco9 = 0,5 validées. Tous les arbitrages de la note n°16 sont rendus|`docs/enseignements/2026-12-15_recensement_16.md`, `docs/regles_saisie_positions.md`|
+|24/12/2026|**Élection avancée d'une semaine : premier tour le 11/04/2027, second tour le 25/04/2027** (annonce de l'Élysée du 23/12/2026, [LCP](https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee), [Service-Public](https://www.service-public.gouv.fr/particuliers/actualites/A15577) ; décret de convocation à paraître avant le 31/01/2027). Dates corrigées dans l'application, les packs (test et démo), les outils et les documents ; échéancier : dernier pack avant le premier tour le 09/04 (P13 supprimé), second tour le 12/04, pack final le 26/04 ; jalon du 15/03 maintenu ; campagne de promotion avancée d'autant|`index.html`, `assets/js/`, `data/`, `outils/assembler.py`, `outils/demo.py`, `outils/paquet.py`, `docs/`|
 |—|**Prochaine étape : lot 7** — arbitrages des notes n°10, n°11, n°14 et n°15 (§4) ; veille hebdomadaire du 19/12 ; tests utilisateur du pack de test. Premier pack réel le 15/01/2027.||
 
 \---
@@ -274,7 +275,7 @@ python outils/maj.py publier --version AAAA.MM.JJ
 
 * **Neutralité** : aucune mesure ne doit être formulée à l'avantage d'un candidat. En cas de doute, faire relire par une seconde personne.
 * **Signalements d'erreur** (F40) : les traiter avant le pack suivant et les noter dans le journal.
-* **Dates clés** : liste officielle des candidats (mars), premier tour le 18/04/2027, second tour le 02/05/2027.
+* **Dates clés** : liste officielle des candidats (mars), premier tour le 11/04/2027, second tour le 25/04/2027.
 * **Ne jamais** intégrer de réponses d'utilisateurs aux packs ou aux sources.
 
 \---

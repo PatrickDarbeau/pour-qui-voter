@@ -9,7 +9,7 @@
 
 Madame, Monsieur,
 
-« Pour qui voter ? » est un comparateur de programmes **gratuit, neutre et non officiel**, destiné aux électeurs de l'élection présidentielle des 18 avril et 2 mai 2027. L'électeur donne son avis sur des mesures concrètes ; l'outil calcule sa concordance avec chaque candidat et affiche le détail des accords et des désaccords, **chaque position étant accompagnée de sa source**.
+« Pour qui voter ? » est un comparateur de programmes **gratuit, neutre et non officiel**, destiné aux électeurs de l'élection présidentielle des 11 et 25 avril 2027. L'électeur donne son avis sur des mesures concrètes ; l'outil calcule sa concordance avec chaque candidat et affiche le détail des accords et des désaccords, **chaque position étant accompagnée de sa source**.
 
 L'outil fonctionne hors ligne : aucune réponse d'électeur n'est collectée. Il n'est lié à aucun parti, ne reçoit aucun financement de candidats ou de partis, et son code comme ses données sont publics : <https://github.com/PatrickDarbeau/pour-qui-voter>. Une démonstration est accessible en ligne : <https://patrickdarbeau.github.io/pour-qui-voter/>.
 

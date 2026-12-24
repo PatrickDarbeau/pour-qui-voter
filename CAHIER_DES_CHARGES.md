@@ -2,7 +2,7 @@
 
 ## 1. Contexte et objectif
 
-L'élection présidentielle française aura lieu en deux tours : le **premier tour le dimanche 18 avril 2027** et le **second tour le dimanche 2 mai 2027**. L'application web « Pour qui voter ? » aide un électeur à **comparer ses priorités avec les programmes des candidats**. L'utilisateur choisit, thème par thème, les propositions qui lui tiennent le plus à cœur. Le système calcule ensuite le **taux de concordance** avec chaque candidat et présente un classement. Le candidat le mieux classé est suggéré comme « vote préférentiel ».
+L'élection présidentielle française aura lieu en deux tours : le **premier tour le dimanche 11 avril 2027** et le **second tour le dimanche 25 avril 2027**. L'application web « Pour qui voter ? » aide un électeur à **comparer ses priorités avec les programmes des candidats**. L'utilisateur choisit, thème par thème, les propositions qui lui tiennent le plus à cœur. Le système calcule ensuite le **taux de concordance** avec chaque candidat et présente un classement. Le candidat le mieux classé est suggéré comme « vote préférentiel ».
 
 L'outil a une vocation **informative et non partisane**. Il ne donne pas de consigne de vote : il propose un éclairage.
 
@@ -161,7 +161,7 @@ journal(id, admin_id, table_nom, ligne_id, ancien, nouveau, date)
 
 ## 8. Maquettes (descriptif)
 
-1. **Accueil** : titre, compte à rebours jusqu'au prochain tour (18 avril, puis 2 mai 2027), explication en trois étapes, bouton « Commencer ».
+1. **Accueil** : titre, compte à rebours jusqu'au prochain tour (11 avril, puis 25 avril 2027), explication en trois étapes, bouton « Commencer ».
 2. **Thèmes prioritaires** : grille de tuiles cliquables.
 3. **Questionnaire** : onglets de thèmes en haut, cartes de mesures avec trois boutons et une étoile, boutons « Précédent » et « Suivant ».
 4. **Résultats** : podium, barres horizontales avec % de concordance et de couverture, accordéon de détail par candidat, graphique radar par thème.
@@ -198,8 +198,8 @@ Une source de niveau 3 seule entraîne une position marquée « à confirmer ».
 | 6 | **Publication** : générer `donnees.js`, incrémenter la version et dater, rédiger le journal des modifications | `maj.py publier` | nouveau ZIP |
 
 ### Règles
-- **Fréquence** : mensuelle jusqu'en janvier 2027, puis hebdomadaire de février au 18 avril 2027. Une mise à jour immédiate est faite à la publication de la liste officielle, puis le 19 avril pour le second tour.
-- **Mode second tour** : à partir des résultats du premier tour, l'application propose un questionnaire limité aux **deux candidats qualifiés** pour le second tour du 2 mai 2027. Les réponses déjà données sont réutilisées ; les autres candidats restent consultables mais sont grisés.
+- **Fréquence** : mensuelle jusqu'en janvier 2027, puis hebdomadaire de février au 11 avril 2027. Une mise à jour immédiate est faite à la publication de la liste officielle, puis le 12 avril pour le second tour.
+- **Mode second tour** : à partir des résultats du premier tour, l'application propose un questionnaire limité aux **deux candidats qualifiés** pour le second tour du 25 avril 2027. Les réponses déjà données sont réutilisées ; les autres candidats restent consultables mais sont grisés.
 - **Suivi des sites officiels** : `maj.py` compare l'empreinte des pages archivées d'une collecte à l'autre et signale les pages de programme modifiées, ajoutées ou supprimées. Ces pages sont à relire en priorité.
 - **Priorité de la source officielle** : en cas de contradiction entre le site officiel du candidat et une autre source, la position du site officiel est retenue, et l'écart est noté en commentaire.
 - **Diff lisible** : chaque mise à jour affiche ce qui a changé (ajout, suppression, changement de position), avec la source.
@@ -244,10 +244,10 @@ Le modèle est **mixte** : le développeur maintient la base de référence, et 
 | Période | Rythme |
 |---|---|
 | Jusqu'à fin janvier 2027 | Un pack par mois |
-| Février au 18 avril 2027 | Un pack par semaine |
+| Février au 11 avril 2027 | Un pack par semaine |
 | Publication de la liste officielle des candidats (mars 2027) | Pack exceptionnel immédiat |
-| 19 avril 2027 | Pack « second tour » (deux candidats qualifiés) |
-| Après le 2 mai 2027 | Pack final archivé, fin de maintenance |
+| 12 avril 2027 | Pack « second tour » (deux candidats qualifiés) |
+| Après le 25 avril 2027 | Pack final archivé, fin de maintenance |
 
 ## 10. Planning indicatif
 
@@ -261,8 +261,8 @@ Le suivi détaillé (état des lots, dates des packs) est tenu dans [docs/NOTICE
 | L4 | Résultats détaillés, fiches, export PDF | 1 sem. |
 | L5 | Outil de mise à jour `maj.py`, procédure, import et export de packs (F29 à F40) | 1,5 sem. |
 | L6 | Accessibilité, tests, paquet ZIP, version de démonstration en ligne | 1 sem. |
-| L7 | Recherche et saisie du contenu réel, puis mises à jour jusqu'au 2 mai 2027 | continu |
-| — | **Jalon impératif** : version complète publiée au plus tard mi-mars 2027, soit environ un mois avant le premier tour du 18 avril | |
+| L7 | Recherche et saisie du contenu réel, puis mises à jour jusqu'au 25 avril 2027 | continu |
+| — | **Jalon impératif** : version complète publiée au plus tard mi-mars 2027, soit environ un mois avant le premier tour du 11 avril | |
 
 ## 11. Critères d'acceptation
 

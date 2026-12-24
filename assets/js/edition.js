@@ -197,7 +197,7 @@
       const sel = (i) => `<select data-ed-t2="${i}"><option value="">— choisir —</option>${W.candidats.map((c) =>
         `<option value="${esc(c.id)}" ${st.qualifies?.[i] === c.id ? "selected" : ""}>${esc(NOM_ITEM.candidats(c))}</option>`).join("")}</select>`;
       t2 = `<section class="carte ed-t2"><h3>🗳 Mode second tour</h3>
-        <p class="doux">À activer après le premier tour (18 avril 2027) : les résultats ne compareront plus que les deux candidats qualifiés.</p>
+        <p class="doux">À activer après le premier tour (11 avril 2027) : les résultats ne compareront plus que les deux candidats qualifiés.</p>
         <div class="ed-grille">
           <label class="ed-champ"><span>Qualifié n° 1</span>${sel(0)}</label>
           <label class="ed-champ"><span>Qualifié n° 2</span>${sel(1)}</label>

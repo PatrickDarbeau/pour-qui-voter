@@ -69,7 +69,7 @@ AVERTISSEMENT
 Outil non officiel et indépendant. C'est une aide à la réflexion, pas une
 consigne de vote. Il ne remplace pas la lecture des programmes des candidats.
 
-Premier tour : 18 avril 2027 — Second tour : 2 mai 2027.
+Premier tour : 11 avril 2027 — Second tour : 25 avril 2027.
 
 Téléchargements et mises à jour : {telechargement}
 """

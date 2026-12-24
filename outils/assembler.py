@@ -46,7 +46,7 @@ def main():
         "auteur": "Pack de test — données réelles en cours de vérification",
         "licence": "CC BY-SA 4.0",
         "source_projet": "https://github.com/PatrickDarbeau/pour-qui-voter",
-        "elections": {"tour1": "2027-04-18", "tour2": "2027-05-02"},
+        "elections": {"tour1": "2027-04-11", "tour2": "2027-04-25"},
         "themes": cat["themes"],
         "mesures": cat["mesures"],
         "candidats": candidats,
