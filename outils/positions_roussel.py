@@ -151,3 +151,5 @@ P.update({
 # --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
 # 0,5 : remboursement à 100 % demandé, mais l'intégration des mutuelles n'est pas mentionnée.
 P['san10'] = (0.5, NP, "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits", False, O, '2026-11-30')
+# Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
+P['san11'] = (-1, "https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf", "Il est temps de mettre fin à la dualité du remboursement des soins, non solidaire, source d'inégalités sociales", False, 'programme_pdf', '2025-12-18')

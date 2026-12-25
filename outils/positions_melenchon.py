@@ -201,3 +201,5 @@ P.update({
 
 # --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
 P['san10'] = (1, "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1", "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale", False)
+# Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
+P['san11'] = (-1, P['san10'][1], P['san10'][2], True)  # miroir de san10

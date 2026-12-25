@@ -2,7 +2,7 @@
 
 *Généré par `python outils/hermes_envoi.py` le 25/12/2026 (données 2026.12.25-test). Sert au mode « complément » : ne pas recopier ces positions, chercher ce qui manque.*
 
-## arthaud — Nathalie Arthaud (35 positions sur 173 mesures)
+## arthaud — Nathalie Arthaud (35 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
 | trav6 | Indexer automatiquement les salaires sur l'inflation | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 
-## asselineau — François Asselineau (35 positions sur 173 mesures)
+## asselineau — François Asselineau (35 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | en partie |  | https://upr.fr/le-frexit |
 | trav1 | Augmenter le SMIC de 10 % | en partie |  | https://upr.fr/le-frexit |
 
-## attal — Gabriel Attal (71 positions sur 173 mesures)
+## attal — Gabriel Attal (71 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -158,7 +158,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient |  | https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://attalpresident.fr/programme/travail-salaires |
 
-## dupont_aignan — Nicolas Dupont-Aignan (113 positions sur 173 mesures)
+## dupont_aignan — Nicolas Dupont-Aignan (113 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -276,7 +276,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 
-## glucksmann — Raphaël Glucksmann (64 positions sur 173 mesures)
+## glucksmann — Raphaël Glucksmann (64 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -345,7 +345,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 
-## lepen — Marine Le Pen (63 positions sur 173 mesures)
+## lepen — Marine Le Pen (63 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -413,7 +413,7 @@
 | sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | soutient |  | https://rassemblementnational.fr/ |
 
-## lisnard — David Lisnard (74 positions sur 173 mesures)
+## lisnard — David Lisnard (75 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -477,7 +477,8 @@
 | retr5 | Introduire une part de capitalisation dans le financement des retraites | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | retr9 | Créer un régime de retraite universel par points | en partie |  | https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/ |
-| san10 | Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | s'oppose | oui | https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/ |
+| san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | s'oppose | oui | https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/ |
+| san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | s'oppose | oui | https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/ |
 | san2 | Réguler l'installation des médecins dans les zones déjà bien dotées | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | san3 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
@@ -492,7 +493,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | en partie | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/ |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/ |
 
-## melenchon — Jean-Luc Mélenchon (147 positions sur 173 mesures)
+## melenchon — Jean-Luc Mélenchon (148 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -610,7 +611,8 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3 |
 | san1 | Recruter 20 000 soignants à l'hôpital public | soutient |  | https://melenchon2027.fr/programme/plans-thematiques/sante/ |
-| san10 | Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
+| san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
+| san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | s'oppose | oui | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san2 | Réguler l'installation des médecins dans les zones déjà bien dotées | soutient |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
 | san4 | Rembourser intégralement les soins dentaires et optiques | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
@@ -644,7 +646,7 @@
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | soutient |  | https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2 |
 
-## philippe — Édouard Philippe (71 positions sur 173 mesures)
+## philippe — Édouard Philippe (71 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -720,7 +722,7 @@
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://www.edouardphilippe.fr/programme/travail |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.edouardphilippe.fr/programme/travail |
 
-## philippot — Florian Philippot (75 positions sur 173 mesures)
+## philippot — Florian Philippot (75 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -800,7 +802,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 
-## retailleau — Bruno Retailleau (77 positions sur 173 mesures)
+## retailleau — Bruno Retailleau (77 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -882,7 +884,7 @@
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf |
 
-## riner — Teddy Riner (12 positions sur 173 mesures)
+## riner — Teddy Riner (12 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -899,7 +901,7 @@
 | san1 | Recruter 20 000 soignants à l'hôpital public | en partie | oui | https://www.riner2027.fr/ |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 
-## roussel — Fabien Roussel (69 positions sur 173 mesures)
+## roussel — Fabien Roussel (70 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -958,7 +960,8 @@
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | retr9 | Créer un régime de retraite universel par points | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | san1 | Recruter 20 000 soignants à l'hôpital public | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
-| san10 | Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | en partie |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
+| san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | en partie |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
+| san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | s'oppose |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | san4 | Rembourser intégralement les soins dentaires et optiques | soutient |  | https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://www.pcf.fr/arrachons_des_victoires_2025 |
 | sec1 | Recruter 10 000 policiers et gendarmes | soutient | oui | https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html |
@@ -973,7 +976,7 @@
 | trav1 | Augmenter le SMIC de 10 % | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
 | trav6 | Indexer automatiquement les salaires sur l'inflation | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
 
-## zemmour — Éric Zemmour (44 positions sur 173 mesures)
+## zemmour — Éric Zemmour (44 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -1022,7 +1025,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
 
-## villepin — Dominique de Villepin (71 positions sur 173 mesures)
+## villepin — Dominique de Villepin (72 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -1088,7 +1091,8 @@
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
 | retr9 | Créer un régime de retraite universel par points | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html |
-| san10 | Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | s'oppose | oui | https://lafrancehumaniste.fr/articles/protection-sociale.html |
+| san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | s'oppose | oui | https://lafrancehumaniste.fr/articles/protection-sociale.html |
+| san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | en partie | oui | https://lafrancehumaniste.fr/articles/protection-sociale.html |
 | san4 | Rembourser intégralement les soins dentaires et optiques | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html |
 | san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html |

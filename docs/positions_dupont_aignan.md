@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_dupont_aignan.py`. Sources consultées le 2026-11-14.*
 
-**113 positions renseignées sur 173 mesures** (54 soutient, 25 en partie, 34 s'oppose) ; les 60 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
+**113 positions renseignées sur 174 mesures** (54 soutient, 25 en partie, 34 s'oppose) ; les 61 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,7 +64,8 @@
 | Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Debout la France rappelle son attachement à la protection de la vie, de la conception à la mort naturelle » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** | « Doubler le nombre d'unités de soins palliatifs (USP) afin d'améliorer la prise en charge de la douleur » ([source](https://www.debout-la-france.fr/projet/dependance-fin-de-vie/)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
-| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
+| Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
+| Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

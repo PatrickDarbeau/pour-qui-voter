@@ -172,3 +172,6 @@ P.update({
 # --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
 # 0,5 : « Grande Sécu » et prise en charge à 100 % des soins essentiels, mais les mutuelles restent pour les soins optionnels.
 P['san10'] = (0.5, S2, "Concentrer la couverture par les mutuelles aux seuls soins optionnels", False, 'programme_pdf')
+# Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
+# 0,5 sur les deux : partage maintenu mais réduit aux soins optionnels (position intermédiaire explicite, R4).
+P['san11'] = (0.5, S2, P['san10'][2], True, 'programme_pdf')

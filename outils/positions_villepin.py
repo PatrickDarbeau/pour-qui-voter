@@ -133,3 +133,6 @@ P.update({
 # --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
 # −1 : juge la « Grande Sécurité sociale » envisageable, mais préfère garder deux acteurs aux rôles clarifiés.
 P['san10'] = (-1, PSOC, "Créer une « Grande Sécurité sociale » est une option envisageable. Mais clarifier les rôles est sans doute plus pertinent", True, S, '2025-12-04')
+# Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
+# 0,5 : deux acteurs conservés, mais avec des rôles redéfinis.
+P['san11'] = (0.5, PSOC, "Mais clarifier les rôles est sans doute plus pertinent : à l'assurance maladie, la prise en charge simple et automatique des soins essentiels", True, S, '2025-12-04')

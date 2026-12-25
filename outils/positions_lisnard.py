@@ -130,3 +130,6 @@ P.update({
 # --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
 # −1 : guichet unique, mais au choix entre l'Assurance maladie et un assureur privé, à l'inverse d'une intégration.
 P['san10'] = (-1, NE + "sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/", "choisir l'Assurance maladie comme guichet unique ou de recourir à un organisme d'assurance privé à but non lucratif", True, 'site_officiel', '2026-12-18')
+# Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
+# −1 sur les deux : troisième option (guichet unique au choix, public ou privé), R4.
+P['san11'] = (-1, P['san10'][1], "mettre fin à la double gestion administrative entre l'Assurance maladie et les complémentaires santé", True, 'site_officiel', '2026-12-18')

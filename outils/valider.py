@@ -39,7 +39,10 @@ PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "j
                     ("attal", "retr1"), ("melenchon", "eu8"),
                     # Troisième option (ISF rétabli, sans taxe Zucman), relevé du 19/12 de Villepin,
                     # examinée le 25/12/2026, à valider par l'éditeur (note n°18)
-                    ("villepin", "eco11")}
+                    ("villepin", "eco11"),
+                    # san10/san11, examinées le 25/12/2026, à valider par l'éditeur : partage réduit aux soins
+                    # optionnels (position intermédiaire) ; guichet unique public ou privé (troisième option)
+                    ("tondelier", "san10"), ("lisnard", "san10")}
 
 
 def valider(pack):

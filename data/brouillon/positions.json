@@ -4552,6 +4552,16 @@
       "a_confirmer": true
     },
     {
+      "candidat": "lisnard",
+      "mesure": "san11",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-18",
+      "citation": "mettre fin à la double gestion administrative entre l'Assurance maladie et les complémentaires santé",
+      "a_confirmer": true
+    },
+    {
       "candidat": "melenchon",
       "mesure": "eco3",
       "valeur": 1,
@@ -6020,6 +6030,16 @@
       "source_date": "2026-11-12",
       "citation": "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale",
       "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "san11",
+      "valeur": -1,
+      "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale",
+      "a_confirmer": true
     },
     {
       "candidat": "philippe",
@@ -9062,6 +9082,16 @@
       "a_confirmer": false
     },
     {
+      "candidat": "roussel",
+      "mesure": "san11",
+      "valeur": -1,
+      "source_url": "https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2025-12-18",
+      "citation": "Il est temps de mettre fin à la dualité du remboursement des soins, non solidaire, source d'inégalités sociales",
+      "a_confirmer": false
+    },
+    {
       "candidat": "ruffin",
       "mesure": "agri1",
       "valeur": 0.5,
@@ -11152,6 +11182,16 @@
       "a_confirmer": false
     },
     {
+      "candidat": "tondelier",
+      "mesure": "san11",
+      "valeur": 0.5,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-14",
+      "citation": "Concentrer la couverture par les mutuelles aux seuls soins optionnels",
+      "a_confirmer": true
+    },
+    {
       "candidat": "villepin",
       "mesure": "eco1",
       "valeur": 1,
@@ -11859,6 +11899,16 @@
       "source_type": "site_officiel",
       "source_date": "2025-12-04",
       "citation": "Créer une « Grande Sécurité sociale » est une option envisageable. Mais clarifier les rôles est sans doute plus pertinent",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "san11",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/articles/protection-sociale.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-12-04",
+      "citation": "Mais clarifier les rôles est sans doute plus pertinent : à l'assurance maladie, la prise en charge simple et automatique des soins essentiels",
       "a_confirmer": true
     },
     {

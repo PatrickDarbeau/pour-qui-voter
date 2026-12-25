@@ -86,7 +86,8 @@ M = [
     ("san7", "sante", "Légaliser une aide active à mourir strictement encadrée", "Pour les malades en fin de vie qui le demandent.", "san8", "nouveau"),
     ("san8", "sante", "Développer les soins palliatifs sans légaliser l'aide active à mourir", "Priorité à l'accompagnement.", "san7", "nouveau"),
     ("san9", "sante", "Supprimer les franchises médicales restant à la charge des patients", "Sur les médicaments et consultations.", None, "nouveau"),
-    ("san10", "sante", "Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale", "Un seul organisme rembourserait les soins prescrits, sans complémentaire santé.", None, "nouveau"),
+    ("san10", "sante", "Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles", "Un seul organisme rembourserait les soins prescrits, sans complémentaire santé (« 100 % Sécu »).", "san11", "nouveau"),
+    ("san11", "sante", "Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé", "Statu quo.", "san10", "contrepoint"),
     # ---- Solidarités et pouvoir d'achat
     ("soli1", "soli", "Bloquer les prix des carburants en période de forte inflation", "Plafonnement temporaire des prix à la pompe.", "soli2", "nouveau"),
     ("soli2", "soli", "Aider de façon ciblée les ménages modestes plutôt que bloquer les prix", "Chèques ou aides sous conditions de ressources.", "soli1", "contrepoint"),
