@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_melenchon.py`. Sources consultées le 2026-11-12.*
 
-**148 positions renseignées sur 174 mesures** (74 soutient, 20 en partie, 54 s'oppose) ; les 26 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
+**148 positions renseignées sur 174 mesures** (74 soutient, 20 en partie, 54 s'oppose) ; les 26 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | **Soutient** | « Garantir le zéro reste à charge » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **S'oppose** | « Intégrer l'aide médicale d'État (AME) au régime général de la Sécurité sociale […] et renforcer sa couverture » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **Soutient** | « Intégrer l'aide médicale d'État (AME) au régime général de la Sécurité sociale […] et renforcer sa couverture » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
-| Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** | « Le droit de mourir dans la dignité (y compris avec assistance) et l'accès garanti à des soins palliatifs » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)) |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **Soutient** | « Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | **S'oppose** | « Le droit de mourir dans la dignité (y compris avec assistance) et l'accès garanti à des soins palliatifs » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)) |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « Garantir le zéro reste à charge en supprimant les franchises médicales » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | **Soutient** | « Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | **S'oppose** ⚠ | « Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | **Soutient** | « Supprimer l'IGPN et l'IGGN et les remplacer par une autorité indépendante » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | **S'oppose** | « Supprimer l'IGPN et l'IGGN et les remplacer par une autorité indépendante » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **S'oppose** | « Refuser la loi dite « permis de tuer XXL » instaurant une présomption de légitime défense pour les policiers » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **Soutient** | « Refuser la loi […] instaurant une présomption de légitime défense pour les policiers » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | **S'oppose** | « Refuser la loi dite « permis de tuer XXL » instaurant une présomption de légitime défense pour les policiers » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | **Soutient** ⚠ | « Refuser la loi […] instaurant une présomption de légitime défense pour les policiers » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | **Soutient** | « Rétablir la police de proximité comme pilier du service public » ([source](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | **Soutient** | « Légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis » ([source](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)) |

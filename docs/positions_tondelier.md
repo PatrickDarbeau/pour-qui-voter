@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_tondelier.py`. Sources consultées le 2026-11-14.*
 
-**149 positions renseignées sur 174 mesures** (55 soutient, 40 en partie, 54 s'oppose) ; les 25 autres valent « ne se prononce pas » (aucun passage trouvé). 39 position(s) marquée(s) « à confirmer » ⚠.
+**149 positions renseignées sur 174 mesures** (55 soutient, 40 en partie, 54 s'oppose) ; les 25 autres valent « ne se prononce pas » (aucun passage trouvé). 40 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | **Soutient en partie** ⚠ | « Garantir un remboursement total des soins essentiels nécessaires au maintien de l'autonomie et de la qualité de vie par la prise en charge à 100 % par l'Assurance maladie. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **S'oppose** | « Étendre l'Aide médicale d'État (AME). » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **Soutient** | « Étendre l'Aide médicale d'État (AME). » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** | « Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **Soutient** | « Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | **S'oppose** ⚠ | « Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « Supprimer les franchises. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | **Soutient en partie** | « Concentrer la couverture par les mutuelles aux seuls soins optionnels » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | **Soutient en partie** ⚠ | « Concentrer la couverture par les mutuelles aux seuls soins optionnels » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | **Soutient en partie** ⚠ | « Mettre la priorité sur le renforcement des effectifs de terrain, formés à la médiation et à la prévention » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | **Soutient** | « Remplacer l'Inspection Générale de la Police Nationale (IGPN) et l'Inspection Générale de la Gendarmerie Nationale (IGGN) par un nouvel organisme indépendant rattaché à la Défenseure des droits » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | **S'oppose** | « Remplacer l'Inspection Générale de la Police Nationale (IGPN) et l'Inspection Générale de la Gendarmerie Nationale (IGGN) par un nouvel organisme indépendant rattaché à la Défenseure des droits » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | **Soutient en partie** ⚠ | « Assurer le respect du port du matricule (RIO) et l'usage par les agent·es des caméras embarquées » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Recréer une police de proximité | **Soutient en partie** ⚠ | « Mettre la priorité sur le renforcement des effectifs de terrain, formés à la médiation et à la prévention » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | **Soutient** | « Légaliser et encadrer la production, la vente et la consommation de cannabis » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |

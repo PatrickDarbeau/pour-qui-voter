@@ -153,3 +153,7 @@ P.update({
     'eu8': (0.5, LEXP, "on peut continuer à leur apporter du matériel pour pouvoir se défendre", True, 'presse', '2026-10-15'),
     'ins2': (1, ML + "discours-de-marine-le-pen-a-orleans", "nous établirons un mode de scrutin proportionnel, avec prime majoritaire pour permettre de dégager des majorités", False, 'site_officiel', '2026-10-25'),
 })
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+# san7 et san8 vides : le RN a dit ne pas revenir sur la loi (16/07/2026), puis réfléchir à un référendum d'abrogation (20/07/2026).
+P.pop('san7')

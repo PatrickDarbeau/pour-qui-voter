@@ -101,3 +101,8 @@ P.update({
     # Position nouvelle
     'num2': (-1, 'https://les-patriotes.fr/fuite-de-donnees-letat-doit-immediatement-annuler-la-facturation-electronique-et-le-pass-numerique-prevus-en-septembre-2026/', "l'obligation de fournir une pièce d'identité pour accéder à ses réseaux sociaux", False, 'site_officiel', '2026-11-28'),
 })
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+# Opposition à la proposition de loi, avant le vote : déduit pour san7 ; rien sur l'abrogation, san8 retirée.
+P['san7'] = P['san7'][:3] + (True,) + P['san7'][4:]
+P.pop('san8')

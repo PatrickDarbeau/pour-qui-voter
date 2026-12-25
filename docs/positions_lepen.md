@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lepen.py`. Sources consultées le 2026-11-12.*
 
-**63 positions renseignées sur 174 mesures** (27 soutient, 12 en partie, 24 s'oppose) ; les 111 autres valent « ne se prononce pas » (aucun passage trouvé). 33 position(s) marquée(s) « à confirmer » ⚠.
+**62 positions renseignées sur 174 mesures** (27 soutient, 12 en partie, 23 s'oppose) ; les 112 autres valent « ne se prononce pas » (aucun passage trouvé). 32 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | **Soutient en partie** | « Les économies supplémentaires serviront à financer […] l'accès aux soins dentaires, optiques et auditifs » ([source](https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** ⚠ | « Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU) » ([source](https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** ⚠ | « Le Rassemblement national propose aussi de remplacer l'Aide médicale d'État (AME) par une Aide médicale d'urgence (AMU) » ([source](https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php)) |
-| Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Parmi les députés RN opposés à l'aide à mourir, on retrouve, sans surprise ici non plus, Marine Le Pen » ([source](https://www.bfmtv.com/politique/parlement/marine-le-pen-sophia-chikirou-gabriel-attal-qu-ont-vote-les-deputes-sur-le-texte-creant-un-droit-a-l-aide-a-mourir_AN-202607160390.html)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | · | — |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | **S'oppose** ⚠ | « Marine Le Pen se dit « totalement contre » la légalisation du cannabis » ([source](https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html)) |

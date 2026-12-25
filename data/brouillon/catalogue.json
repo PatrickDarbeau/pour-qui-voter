@@ -467,8 +467,8 @@
     {
       "id": "san7",
       "theme": "sante",
-      "intitule": "Légaliser une aide active à mourir strictement encadrée",
-      "description": "Pour les malades en fin de vie qui le demandent.",
+      "intitule": "Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026",
+      "description": "Pour des malades majeurs atteints d'une affection grave et incurable, sous conditions.",
       "opposee_a": "san8",
       "actif": true,
       "origine": "nouveau"
@@ -476,8 +476,8 @@
     {
       "id": "san8",
       "theme": "sante",
-      "intitule": "Développer les soins palliatifs sans légaliser l'aide active à mourir",
-      "description": "Priorité à l'accompagnement.",
+      "intitule": "Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir",
+      "description": "Retour au cadre précédent (loi Claeys-Leonetti) : soins palliatifs et sédation profonde.",
       "opposee_a": "san7",
       "actif": true,
       "origine": "nouveau"
@@ -1214,8 +1214,8 @@
     {
       "id": "sec4",
       "theme": "secu",
-      "intitule": "Instaurer une présomption de légitime défense pour les policiers et gendarmes",
-      "description": "Renversement de la charge de la preuve.",
+      "intitule": "Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes",
+      "description": "Loi du 23 décembre 2026 : leur tir est présumé conforme à la loi, sauf éléments contraires.",
       "opposee_a": "sec5",
       "actif": true,
       "origine": "nouveau"
@@ -1223,8 +1223,8 @@
     {
       "id": "sec5",
       "theme": "secu",
-      "intitule": "Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge",
-      "description": "Statu quo.",
+      "intitule": "Abroger la présomption d'usage légal des armes pour les policiers et gendarmes",
+      "description": "Retour à une appréciation au cas par cas, sans présomption.",
       "opposee_a": "sec4",
       "actif": true,
       "origine": "contrepoint"

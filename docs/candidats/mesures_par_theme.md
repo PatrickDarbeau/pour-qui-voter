@@ -61,8 +61,8 @@ Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pou
 | san4 | Rembourser intégralement les soins dentaires et optiques | Extension du « 100 % santé ». |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | Restriction des soins des étrangers en situation irrégulière. *(mesure opposée : san6)* |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | Statu quo. *(mesure opposée : san5)* |
-| san7 | Légaliser une aide active à mourir strictement encadrée | Pour les malades en fin de vie qui le demandent. *(mesure opposée : san8)* |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | Priorité à l'accompagnement. *(mesure opposée : san7)* |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | Pour des malades majeurs atteints d'une affection grave et incurable, sous conditions. *(mesure opposée : san8)* |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | Retour au cadre précédent (loi Claeys-Leonetti) : soins palliatifs et sédation profonde. *(mesure opposée : san7)* |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | Sur les médicaments et consultations. |
 | san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | Un seul organisme rembourserait les soins prescrits, sans complémentaire santé (« 100 % Sécu »). *(mesure opposée : san11)* |
 | san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | Statu quo. *(mesure opposée : san10)* |
@@ -189,8 +189,8 @@ Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pou
 | sec1 | Recruter 10 000 policiers et gendarmes | Renforcement des effectifs de terrain. |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | À la place de l'IGPN actuelle. *(mesure opposée : sec3)* |
 | sec3 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | Statu quo amélioré. *(mesure opposée : sec2)* |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | Renversement de la charge de la preuve. *(mesure opposée : sec5)* |
-| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | Statu quo. *(mesure opposée : sec4)* |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | Loi du 23 décembre 2026 : leur tir est présumé conforme à la loi, sauf éléments contraires. *(mesure opposée : sec5)* |
+| sec5 | Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | Retour à une appréciation au cas par cas, sans présomption. *(mesure opposée : sec4)* |
 | sec6 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | Traçabilité des interventions. |
 | sec7 | Recréer une police de proximité | Policiers affectés durablement à un quartier. |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | Fin de la prohibition. *(mesure opposée : sec9)* |

@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_roussel.py`. Sources consultées le 2026-11-12.*
 
-**70 positions renseignées sur 174 mesures** (36 soutient, 13 en partie, 21 s'oppose) ; les 104 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
+**69 positions renseignées sur 174 mesures** (35 soutient, 13 en partie, 21 s'oppose) ; les 105 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | **Soutient** | « la prise en charge à 100% des dépenses de santé par la Sécurité Sociale » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
-| Légaliser une aide active à mourir strictement encadrée | · | — |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | · | — |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « la fin des franchises médicales » ([source](https://www.pcf.fr/arrachons_des_victoires_2025)) |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | **Soutient en partie** | « Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits » ([source](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions)) |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | **S'oppose** | « Il est temps de mettre fin à la dualité du remboursement des soins, non solidaire, source d'inégalités sociales » ([source](https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf)) |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | **Soutient** ⚠ | « 60 000 postes de "policiers, gendarmes et douaniers" de proximité » ([source](https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | **Soutient en partie** | « une institution indépendante doit permettre les recours contre tout abus » ([source](https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf)) |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **S'oppose** | « condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes » ([source](https://www.pcf.fr/presomption_de_legitime_defense_une_dangereuse_regression_pour_letat_de_droit)) |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **Soutient** | « l'autorité judiciaire, seule garante d'une appréciation indépendante et impartiale des faits » ([source](https://www.pcf.fr/posts/7IiU6gSXFw8Kz9hHwwHDnE/presomption-de-legitime-defense-une-remise-en-cause-dangereuse-de-l-etat-de-droit)) |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | **S'oppose** | « condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes » ([source](https://www.pcf.fr/presomption_de_legitime_defense_une_dangereuse_regression_pour_letat_de_droit)) |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | **Soutient** | « Fabien Roussel propose de la rétablir avec des recrutements de policiers, gendarmes et douaniers de proximité » ([source](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

@@ -50,8 +50,8 @@ Les positions « à confirmer » passent de 365 à 379 (31 %).
 ## 3. Arbitrages demandés à l'éditeur
 
 1. **Mesures dépassées par l'actualité (catalogue)** : selon les sources lues, deux lois ont été votées.
-   - **sec4/sec5** : une présomption d'usage légal des armes a été adoptée définitivement le 20/11/2026 (communiqué du PCF). « Instaurer » et « conserver le régime actuel » ne décrivent plus la situation.
-   - **san7/san8** : une loi ouvre l'accès à l'euthanasie (question de Valeurs actuelles à Lisnard, 18/12/2026). « Légaliser » est dépassé.
+   - **sec4/sec5** : une présomption d'usage légal des armes a été adoptée définitivement le 20/11/2026 (communiqué du PCF). « Instaurer » et « conserver le régime actuel » ne décrivent plus la situation. **Réglé le 25/12/2026** : loi n° 2026-1237 du 23 décembre 2026, mesures reformulées (maintenir / abroger).
+   - **san7/san8** : une loi ouvre l'accès à l'euthanasie (question de Valeurs actuelles à Lisnard, 18/12/2026). « Légaliser » est dépassé. **Réglé le 25/12/2026** : loi n° 2026-794 du 18 août 2026, mesures reformulées (maintenir / abroger).
    - À vérifier au Journal officiel, puis reformuler avant le 15/01/2027 ? Rien n'a été modifié.
 2. **Villepin eco11/eco12 à −1/−1** : troisième option (ISF rétabli), comme Le Pen. Paire ajoutée à `PAIRES_EXAMINEES`.
 3. **Riner eco5 à 1**, ou 0,5 parce que le « pacte jeunesse industrie » vise surtout l'industrie ?

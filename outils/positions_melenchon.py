@@ -203,3 +203,7 @@ P.update({
 P['san10'] = (1, "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1", "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale", False)
 # Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
 P['san11'] = (-1, P['san10'][1], P['san10'][2], True)  # miroir de san10
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+# « Refuser la loi » date d'avant la promulgation : abrogation déduite, à revérifier dans le programme.
+P['sec5'] = P['sec5'][:3] + (True,) + P['sec5'][4:]

@@ -479,8 +479,8 @@
     {
       "id": "san7",
       "theme": "sante",
-      "intitule": "Légaliser une aide active à mourir strictement encadrée",
-      "description": "Pour les malades en fin de vie qui le demandent.",
+      "intitule": "Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026",
+      "description": "Pour des malades majeurs atteints d'une affection grave et incurable, sous conditions.",
       "opposee_a": "san8",
       "actif": true,
       "origine": "nouveau"
@@ -488,8 +488,8 @@
     {
       "id": "san8",
       "theme": "sante",
-      "intitule": "Développer les soins palliatifs sans légaliser l'aide active à mourir",
-      "description": "Priorité à l'accompagnement.",
+      "intitule": "Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir",
+      "description": "Retour au cadre précédent (loi Claeys-Leonetti) : soins palliatifs et sédation profonde.",
       "opposee_a": "san7",
       "actif": true,
       "origine": "nouveau"
@@ -1226,8 +1226,8 @@
     {
       "id": "sec4",
       "theme": "secu",
-      "intitule": "Instaurer une présomption de légitime défense pour les policiers et gendarmes",
-      "description": "Renversement de la charge de la preuve.",
+      "intitule": "Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes",
+      "description": "Loi du 23 décembre 2026 : leur tir est présumé conforme à la loi, sauf éléments contraires.",
       "opposee_a": "sec5",
       "actif": true,
       "origine": "nouveau"
@@ -1235,8 +1235,8 @@
     {
       "id": "sec5",
       "theme": "secu",
-      "intitule": "Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge",
-      "description": "Statu quo.",
+      "intitule": "Abroger la présomption d'usage légal des armes pour les policiers et gendarmes",
+      "description": "Retour à une appréciation au cas par cas, sans présomption.",
       "opposee_a": "sec4",
       "actif": true,
       "origine": "contrepoint"
@@ -4607,10 +4607,10 @@
       "candidat": "dupont_aignan",
       "mesure": "san8",
       "valeur": 1,
-      "source_url": "https://www.debout-la-france.fr/projet/dependance-fin-de-vie/",
+      "source_url": "https://www.debout-la-france.fr/projet/sante/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-14",
-      "citation": "Doubler le nombre d'unités de soins palliatifs (USP) afin d'améliorer la prise en charge de la douleur",
+      "source_date": "2026-12-25",
+      "citation": "Nous sommes opposés à la légalisation de l'euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français",
       "a_confirmer": false
     },
     {
@@ -4631,7 +4631,7 @@
       "source_type": "programme_pdf",
       "source_date": "2026-11-14",
       "citation": "Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs.",
-      "a_confirmer": false
+      "a_confirmer": true
     },
     {
       "candidat": "dupont_aignan",
@@ -4641,7 +4641,7 @@
       "source_type": "programme_pdf",
       "source_date": "2026-11-14",
       "citation": "Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs.",
-      "a_confirmer": false
+      "a_confirmer": true
     },
     {
       "candidat": "dupont_aignan",
@@ -4857,11 +4857,11 @@
       "candidat": "dupont_aignan",
       "mesure": "san7",
       "valeur": -1,
-      "source_url": "https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf",
-      "source_type": "programme_pdf",
-      "source_date": "2026-01-02",
-      "citation": "Debout la France rappelle son attachement à la protection de la vie, de la conception à la mort naturelle",
-      "a_confirmer": true
+      "source_url": "https://www.debout-la-france.fr/projet/sante/",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-25",
+      "citation": "Nous sommes opposés à la légalisation de l'euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français",
+      "a_confirmer": false
     },
     {
       "candidat": "dupont_aignan",
@@ -6072,16 +6072,6 @@
       "source_date": "2026-10-06",
       "citation": "Les économies supplémentaires serviront à financer […] l'accès aux soins dentaires, optiques et auditifs",
       "a_confirmer": false
-    },
-    {
-      "candidat": "lepen",
-      "mesure": "san7",
-      "valeur": -1,
-      "source_url": "https://www.bfmtv.com/politique/parlement/marine-le-pen-sophia-chikirou-gabriel-attal-qu-ont-vote-les-deputes-sur-le-texte-creant-un-droit-a-l-aide-a-mourir_AN-202607160390.html",
-      "source_type": "presse",
-      "source_date": "2026-07-16",
-      "citation": "Parmi les députés RN opposés à l'aide à mourir, on retrouve, sans surprise ici non plus, Marine Le Pen",
-      "a_confirmer": true
     },
     {
       "candidat": "lepen",
@@ -7911,7 +7901,7 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-12",
       "citation": "Refuser la loi […] instaurant une présomption de légitime défense pour les policiers",
-      "a_confirmer": false
+      "a_confirmer": true
     },
     {
       "candidat": "melenchon",
@@ -9781,17 +9771,7 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-14",
       "citation": "Nous nous opposons fermement à la proposition de loi sur l'« aide à mourir",
-      "a_confirmer": false
-    },
-    {
-      "candidat": "philippot",
-      "mesure": "san8",
-      "valeur": 1,
-      "source_url": "https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-14",
-      "citation": "Une société digne se doit de soutenir la vie en renforçant les soins palliatifs",
-      "a_confirmer": false
+      "a_confirmer": true
     },
     {
       "candidat": "philippot",
@@ -10371,7 +10351,7 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-12",
       "citation": "Une grande nation ne répond pas à la souffrance par la mort",
-      "a_confirmer": false
+      "a_confirmer": true
     },
     {
       "candidat": "retailleau",
@@ -10701,6 +10681,16 @@
       "source_type": "interview",
       "source_date": "2026-06-02",
       "citation": "nous devons respecter le chiffre cible selon lequel il nous faut consacrer 3,5 % de la richesse produite à la défense",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "san8",
+      "valeur": 0.5,
+      "source_url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+      "source_type": "presse",
+      "source_date": "2026-07-17",
+      "citation": "Je ferai un bilan au bout d'un an et, en fonction, je verrai si je ne demande pas aux Français de trancher par eux-mêmes",
       "a_confirmer": true
     },
     {
@@ -11261,16 +11251,6 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-21",
       "citation": "condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes",
-      "a_confirmer": false
-    },
-    {
-      "candidat": "roussel",
-      "mesure": "sec5",
-      "valeur": 1,
-      "source_url": "https://www.pcf.fr/posts/7IiU6gSXFw8Kz9hHwwHDnE/presomption-de-legitime-defense-une-remise-en-cause-dangereuse-de-l-etat-de-droit",
-      "source_type": "site_officiel",
-      "source_date": "2026-07-08",
-      "citation": "l'autorité judiciaire, seule garante d'une appréciation indépendante et impartiale des faits",
       "a_confirmer": false
     },
     {
@@ -13201,7 +13181,7 @@
       "source_type": "programme_pdf",
       "source_date": "2026-11-14",
       "citation": "Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture.",
-      "a_confirmer": false
+      "a_confirmer": true
     },
     {
       "candidat": "tondelier",
@@ -13822,16 +13802,6 @@
       "source_date": "2026-11-20",
       "citation": "Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu",
       "a_confirmer": true
-    },
-    {
-      "candidat": "villepin",
-      "mesure": "san8",
-      "valeur": 0.5,
-      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-20",
-      "citation": "Généraliser la possibilité d'une prise en charge palliative de qualité pour toutes les personnes en fin de vie",
-      "a_confirmer": false
     },
     {
       "candidat": "villepin",
@@ -14781,6 +14751,26 @@
       "source_type": "presse",
       "source_date": "2026-11-26",
       "citation": "une «présomption de légitime défense aux policiers»",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "san7",
+      "valeur": -1,
+      "source_url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+      "source_type": "presse",
+      "source_date": "2026-07-17",
+      "citation": "J'abrogerai cette loi qui met fin à tous les garde-fous pour investir dans le soin et le progrès médical",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "zemmour",
+      "mesure": "san8",
+      "valeur": 1,
+      "source_url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+      "source_type": "presse",
+      "source_date": "2026-07-17",
+      "citation": "J'abrogerai cette loi qui met fin à tous les garde-fous pour investir dans le soin et le progrès médical",
       "a_confirmer": true
     }
   ],

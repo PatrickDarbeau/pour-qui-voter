@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_retailleau.py`. Sources consultées le 2026-11-12.*
 
-**77 positions renseignées sur 174 mesures** (31 soutient, 18 en partie, 28 s'oppose) ; les 97 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
+**78 positions renseignées sur 174 mesures** (31 soutient, 19 en partie, 28 s'oppose) ; les 96 autres valent « ne se prononce pas » (aucun passage trouvé). 24 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** ⚠ | « la suppression de l'AME, le resserrement de la PUMa » ([source](https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** ⚠ | « la suppression de l'AME, le resserrement de la PUMa » ([source](https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers)) |
-| Légaliser une aide active à mourir strictement encadrée | **S'oppose** | « Une grande nation ne répond pas à la souffrance par la mort » ([source](https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **S'oppose** ⚠ | « Une grande nation ne répond pas à la souffrance par la mort » ([source](https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | **Soutient en partie** ⚠ | « Je ferai un bilan au bout d'un an et, en fonction, je verrai si je ne demande pas aux Français de trancher par eux-mêmes » ([source](https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

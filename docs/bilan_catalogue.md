@@ -1,6 +1,6 @@
 # Bilan du catalogue des mesures
 
-*Mis à jour automatiquement le 25/12/2026 à 12:23 par `python outils/catalogue.py`.*
+*Mis à jour automatiquement le 25/12/2026 à 12:42 par `python outils/catalogue.py`.*
 *À chaque modification du catalogue (`outils/catalogue.py`), relancer la commande : ce bilan est régénéré.*
 
 **174 mesures** réparties sur **17 thèmes** (cible : 8 à 10 par thème, soit 136 à 170).

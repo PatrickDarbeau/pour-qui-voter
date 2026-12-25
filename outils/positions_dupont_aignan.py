@@ -179,3 +179,11 @@ P.update({
     'san1': (0.5, S8, "Fixer l'objectif de zéro poste durablement vacant dans les services hospitaliers à la fin du quinquennat, en mobilisant tous les leviers nécessaires.", False, 'site_officiel', '2026-12-18'),
     'san3': (1, S8, "Créer des bourses d'études pour les étudiants en médecine, en contrepartie d'un engagement d'installation de cinq ans dans une zone sous-dotée.", False, 'site_officiel', '2026-12-18'),
 })
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+FDV = "Nous sommes opposés à la légalisation de l'euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français"
+P['san7'] = (-1, 'https://www.debout-la-france.fr/projet/sante/', FDV, False, 'site_officiel', '2026-12-25')
+P['san8'] = (1, 'https://www.debout-la-france.fr/projet/sante/', FDV, False, 'site_officiel', '2026-12-25')
+# Soutien à une présomption de légitime défense, antérieur à la loi : déduit, donc « à confirmer ».
+P['sec4'] = P['sec4'][:3] + (True,) + P['sec4'][4:]
+P['sec5'] = P['sec5'][:3] + (True,) + P['sec5'][4:]

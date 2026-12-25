@@ -141,3 +141,8 @@ P.update({
     # Citation rétablie mot pour mot (valeur inchangée)
     'eco5': (1, "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf", "Cotisation sur la valeur ajoutée des entreprises (CVAE, 4,3 milliards d'euros) : suppression définitive", False),
 })
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+P['san7'] = P['san7'][:3] + (True,) + P['san7'][4:]
+# 0,5 : référendum envisagé après un bilan d'un an, sans engagement d'abroger.
+P['san8'] = (0.5, "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html", "Je ferai un bilan au bout d'un an et, en fonction, je verrai si je ne demande pas aux Français de trancher par eux-mêmes", True, 'presse', '2026-07-17')

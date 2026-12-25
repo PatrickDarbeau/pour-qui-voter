@@ -175,3 +175,7 @@ P['san10'] = (0.5, S2, "Concentrer la couverture par les mutuelles aux seuls soi
 # Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
 # 0,5 sur les deux : partage maintenu mais réduit aux soins optionnels (position intermédiaire explicite, R4).
 P['san11'] = (0.5, S2, P['san10'][2], True, 'programme_pdf')
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+# Miroir de san7 (programme antérieur à la loi).
+P['san8'] = P['san8'][:3] + (True,) + P['san8'][4:]

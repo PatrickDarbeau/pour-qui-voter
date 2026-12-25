@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_villepin.py`. Sources consultées le 2026-11-12.*
 
-**72 positions renseignées sur 174 mesures** (22 soutient, 30 en partie, 20 s'oppose) ; les 102 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
+**71 positions renseignées sur 174 mesures** (22 soutient, 29 en partie, 20 s'oppose) ; les 103 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | **Soutient en partie** ⚠ | « Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html)) |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
-| Légaliser une aide active à mourir strictement encadrée | · | — |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient en partie** | « Généraliser la possibilité d'une prise en charge palliative de qualité pour toutes les personnes en fin de vie » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html)) |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | · | — |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient en partie** ⚠ | « Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html)) |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | **S'oppose** ⚠ | « Créer une « Grande Sécurité sociale » est une option envisageable. Mais clarifier les rôles est sans doute plus pertinent » ([source](https://lafrancehumaniste.fr/articles/protection-sociale.html)) |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | **Soutient en partie** ⚠ | « Mais clarifier les rôles est sans doute plus pertinent : à l'assurance maladie, la prise en charge simple et automatique des soins essentiels » ([source](https://lafrancehumaniste.fr/articles/protection-sociale.html)) |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | **Soutient en partie** | « Créer une véritable politique de la sécurité de proximité en renforçant les polices municipales » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

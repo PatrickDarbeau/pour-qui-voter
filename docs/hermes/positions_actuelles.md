@@ -33,7 +33,7 @@
 | retr7 | Porter le minimum de pension au niveau du SMIC net pour une carrière complète | soutient | oui | https://www.lutte-ouvriere.org/journal/article/2-200-euros-serait-luxe-209985.html |
 | san1 | Recruter 20 000 soignants à l'hôpital public | soutient | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient | oui | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://www.lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | s'oppose |  | https://www.lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | soutient | oui | https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | s'oppose | oui | https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html |
 | trav1 | Augmenter le SMIC de 10 % | soutient |  | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf |
@@ -143,8 +143,8 @@
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose |  | https://attalpresident.fr/programme/mesures/capitalisation-startups |
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie | oui | https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe |
 | retr9 | Créer un régime de retraite universel par points | soutient | oui | https://www.capital.fr/votre-retraite/pas-d-age-de-depart-la-capitalisation-gabriel-attal-presente-son-programme-pour-les-retraites-1529629 |
-| san7 | Légaliser une aide active à mourir strictement encadrée | soutient |  | https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | s'oppose | oui | https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | soutient |  | https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | s'oppose | oui | https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau |
 | sec1 | Recruter 10 000 policiers et gendarmes | en partie | oui | https://attalpresident.fr/programme/mesures/reservistes-police-gendarmerie-voie-publique |
 | sec7 | Recréer une police de proximité | en partie | oui | https://attalpresident.fr/programme/mesures/police-municipale-armee-villes-10-000-habitants |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | s'oppose | oui | https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes |
@@ -262,11 +262,11 @@
 | san3 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | soutient |  | https://www.debout-la-france.fr/projet/sante/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf |
-| san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | soutient |  | https://www.debout-la-france.fr/projet/dependance-fin-de-vie/ |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | s'oppose |  | https://www.debout-la-france.fr/projet/sante/ |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | soutient |  | https://www.debout-la-france.fr/projet/sante/ |
 | sec1 | Recruter 10 000 policiers et gendarmes | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | soutient |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
-| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | s'oppose |  | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | soutient | oui | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
+| sec5 | Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | s'oppose | oui | https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie |  | https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf |
 | soli7 | Porter l'allocation aux adultes handicapés (AAH) au niveau du seuil de pauvreté | en partie |  | https://www.debout-la-france.fr/projet/handicap/ |
@@ -345,7 +345,7 @@
 | trav7 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 | trav9 | Limiter l'écart entre le salaire le plus bas et le plus haut d'une entreprise à 1 pour 20 | en partie |  | https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf |
 
-## lepen — Marine Le Pen (63 positions sur 174 mesures)
+## lepen — Marine Le Pen (62 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -406,7 +406,6 @@
 | san4 | Rembourser intégralement les soins dentaires et optiques | en partie |  | https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose | oui | https://www.ladepeche.fr/2026/10/08/vrai-ou-faux-presidentielle-2027-le-rassemblement-national-peut-il-reellement-faire-140-milliards-deconomies-en-cinq-ans-si-marine-le-pen-est-elue-13590442.php |
-| san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose | oui | https://www.bfmtv.com/politique/parlement/marine-le-pen-sophia-chikirou-gabriel-attal-qu-ont-vote-les-deputes-sur-le-texte-creant-un-droit-a-l-aide-a-mourir_AN-202607160390.html |
 | sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | s'oppose | oui | https://www.bfmtv.com/politique/front-national/marine-le-pen-se-dit-totalement-contre-la-legalisation-du-cannabis_AP-202405060272.html |
@@ -483,8 +482,8 @@
 | san3 | Inciter financièrement les médecins à s'installer dans les déserts médicaux, sans contrainte | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/sante/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.unenouvelleenergie.fr/notre-programme/immigration/ |
-| san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose | oui | https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/ |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | soutient | oui | https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/ |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | s'oppose | oui | https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/ |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | soutient | oui | https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/ |
 | sec1 | Recruter 10 000 policiers et gendarmes | en partie |  | https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/ |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | en partie | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/ |
 | soli2 | Aider de façon ciblée les ménages modestes plutôt que bloquer les prix | s'oppose | oui | https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/ |
@@ -617,15 +616,15 @@
 | san4 | Rembourser intégralement les soins dentaires et optiques | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
-| san7 | Légaliser une aide active à mourir strictement encadrée | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2 |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2 |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2 |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | s'oppose |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2 |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1 |
 | sec10 | Dépénaliser l'usage personnel de toutes les drogues | en partie | oui | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
 | sec11 | Maintenir l'usage de drogues comme un délit | s'oppose | oui | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
 | sec3 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
-| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | s'oppose |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
+| sec5 | Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | soutient | oui | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
 | sec7 | Recréer une police de proximité | soutient |  | https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2 |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | soutient |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
 | sec9 | Durcir les sanctions contre la consommation de stupéfiants | s'oppose |  | https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4 |
@@ -722,7 +721,7 @@
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose |  | https://www.edouardphilippe.fr/programme/travail |
 | trav8 | Supprimer les cotisations salariales sur les heures supplémentaires | soutient |  | https://www.edouardphilippe.fr/programme/travail |
 
-## philippot — Florian Philippot (75 positions sur 174 mesures)
+## philippot — Florian Philippot (74 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -793,8 +792,7 @@
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | soutient |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
-| san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose |  | https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/ |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | soutient |  | https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/ |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | s'oppose | oui | https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/ |
 | sec1 | Recruter 10 000 policiers et gendarmes | en partie |  | https://les-patriotes.fr/notre-charte-des-patriotes/ |
 | sec7 | Recréer une police de proximité | soutient |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie | oui | https://les-patriotes.fr/notre-charte-des-patriotes/ |
@@ -802,7 +800,7 @@
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | s'oppose |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | en partie |  | https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf |
 
-## retailleau — Bruno Retailleau (77 positions sur 174 mesures)
+## retailleau — Bruno Retailleau (78 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -871,7 +869,8 @@
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | en partie |  | https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/ |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose | oui | https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers |
-| san7 | Légaliser une aide active à mourir strictement encadrée | s'oppose |  | https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/ |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | s'oppose | oui | https://republicains.fr/actualites/2026/07/15/une-grande-nation-ne-repond-pas-a-la-souffrance-par-la-mort/ |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | en partie | oui | https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html |
 | sec10 | Dépénaliser l'usage personnel de toutes les drogues | s'oppose | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
 | sec11 | Maintenir l'usage de drogues comme un délit | soutient | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
 | sec9 | Durcir les sanctions contre la consommation de stupéfiants | soutient | oui | https://www.publicsenat.fr/actualites/societe/bruno-retailleau-veut-sen-prendre-aux-consommateurs-de-stupefiants-effets-dannonce-ou-politique-penale-ambitieuse |
@@ -901,7 +900,7 @@
 | san1 | Recruter 20 000 soignants à l'hôpital public | en partie | oui | https://www.riner2027.fr/ |
 | trav3 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | en partie | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-retraites-35h-pouvoir-d-achat-les-premieres-pistes-du-programme-de-teddy-riner_AV-202611090492.html |
 
-## roussel — Fabien Roussel (70 positions sur 174 mesures)
+## roussel — Fabien Roussel (69 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -966,8 +965,7 @@
 | san9 | Supprimer les franchises médicales restant à la charge des patients | soutient |  | https://www.pcf.fr/arrachons_des_victoires_2025 |
 | sec1 | Recruter 10 000 policiers et gendarmes | soutient | oui | https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | en partie |  | https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | s'oppose |  | https://www.pcf.fr/presomption_de_legitime_defense_une_dangereuse_regression_pour_letat_de_droit |
-| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | soutient |  | https://www.pcf.fr/posts/7IiU6gSXFw8Kz9hHwwHDnE/presomption-de-legitime-defense-une-remise-en-cause-dangereuse-de-l-etat-de-droit |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | s'oppose |  | https://www.pcf.fr/presomption_de_legitime_defense_une_dangereuse_regression_pour_letat_de_droit |
 | sec7 | Recréer une police de proximité | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie |  | https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite |
@@ -976,7 +974,7 @@
 | trav1 | Augmenter le SMIC de 10 % | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
 | trav6 | Indexer automatiquement les salaires sur l'inflation | soutient |  | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions |
 
-## zemmour — Éric Zemmour (44 positions sur 174 mesures)
+## zemmour — Éric Zemmour (46 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -1019,13 +1017,15 @@
 | retr6 | Financer les retraites uniquement par répartition, en augmentant les cotisations si nécessaire | s'oppose | oui | https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | soutient | oui | https://www.ericzemmour.fr/priorites |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | s'oppose |  | https://www.ericzemmour.fr/priorites |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | soutient | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
-| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | s'oppose | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | s'oppose | oui | https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | soutient | oui | https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | soutient | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
+| sec5 | Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | s'oppose | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
 | soli3 | Baisser la TVA sur l'énergie et les produits de première nécessité | en partie | oui | https://www.ericzemmour.fr/priorites |
 | trav4 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | soutient | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
 | trav5 | Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | s'oppose | oui | https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655 |
 
-## villepin — Dominique de Villepin (72 positions sur 174 mesures)
+## villepin — Dominique de Villepin (71 positions sur 174 mesures)
 
 | Réf. | Mesure | Position | À confirmer | Source |
 |---|---|---|---|---|
@@ -1094,7 +1094,6 @@
 | san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | s'oppose | oui | https://lafrancehumaniste.fr/articles/protection-sociale.html |
 | san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | en partie | oui | https://lafrancehumaniste.fr/articles/protection-sociale.html |
 | san4 | Rembourser intégralement les soins dentaires et optiques | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | en partie | oui | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html |
 | sec7 | Recréer une police de proximité | en partie |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html |
 | soli1 | Bloquer les prix des carburants en période de forte inflation | soutient |  | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html |

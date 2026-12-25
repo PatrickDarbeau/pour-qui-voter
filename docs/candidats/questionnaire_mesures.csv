@@ -37,8 +37,8 @@ san3;Santé;Inciter financièrement les médecins à s'installer dans les déser
 san4;Santé;Rembourser intégralement les soins dentaires et optiques;Extension du « 100 % santé ».;;;;;
 san5;Santé;Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents;Restriction des soins des étrangers en situation irrégulière.;san6;;;;
 san6;Santé;Maintenir l'aide médicale d'État (AME) dans sa forme actuelle;Statu quo.;san5;;;;
-san7;Santé;Légaliser une aide active à mourir strictement encadrée;Pour les malades en fin de vie qui le demandent.;san8;;;;
-san8;Santé;Développer les soins palliatifs sans légaliser l'aide active à mourir;Priorité à l'accompagnement.;san7;;;;
+san7;Santé;Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026;Pour des malades majeurs atteints d'une affection grave et incurable, sous conditions.;san8;;;;
+san8;Santé;Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir;Retour au cadre précédent (loi Claeys-Leonetti) : soins palliatifs et sédation profonde.;san7;;;;
 san9;Santé;Supprimer les franchises médicales restant à la charge des patients;Sur les médicaments et consultations.;;;;;
 san10;Santé;Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles;Un seul organisme rembourserait les soins prescrits, sans complémentaire santé (« 100 % Sécu »).;san11;;;;
 san11;Santé;Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé;Statu quo.;san10;;;;
@@ -120,8 +120,8 @@ num9;Numérique et libertés;Héberger les données publiques sensibles uniqueme
 sec1;Sécurité;Recruter 10 000 policiers et gendarmes;Renforcement des effectifs de terrain.;;;;;
 sec2;Sécurité;Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur;À la place de l'IGPN actuelle.;sec3;;;;
 sec3;Sécurité;Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens;Statu quo amélioré.;sec2;;;;
-sec4;Sécurité;Instaurer une présomption de légitime défense pour les policiers et gendarmes;Renversement de la charge de la preuve.;sec5;;;;
-sec5;Sécurité;Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge;Statu quo.;sec4;;;;
+sec4;Sécurité;Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes;Loi du 23 décembre 2026 : leur tir est présumé conforme à la loi, sauf éléments contraires.;sec5;;;;
+sec5;Sécurité;Abroger la présomption d'usage légal des armes pour les policiers et gendarmes;Retour à une appréciation au cas par cas, sans présomption.;sec4;;;;
 sec6;Sécurité;Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police;Traçabilité des interventions.;;;;;
 sec7;Sécurité;Recréer une police de proximité;Policiers affectés durablement à un quartier.;;;;;
 sec8;Sécurité;Légaliser le cannabis avec une production et une vente encadrées par l'État;Fin de la prohibition.;sec9;;;;

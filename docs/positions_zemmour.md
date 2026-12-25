@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_zemmour.py`. Sources consultées le 2026-11-12.*
 
-**44 positions renseignées sur 174 mesures** (18 soutient, 6 en partie, 20 s'oppose) ; les 130 autres valent « ne se prononce pas » (aucun passage trouvé). 35 position(s) marquée(s) « à confirmer » ⚠.
+**46 positions renseignées sur 174 mesures** (19 soutient, 6 en partie, 21 s'oppose) ; les 128 autres valent « ne se prononce pas » (aucun passage trouvé). 37 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** ⚠ | « Supprimer l'AME qui soigne les clandestins avec votre argent » ([source](https://www.ericzemmour.fr/priorites)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** | « Supprimer l'AME » ([source](https://www.ericzemmour.fr/priorites)) |
-| Légaliser une aide active à mourir strictement encadrée | · | — |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **S'oppose** ⚠ | « J'abrogerai cette loi qui met fin à tous les garde-fous pour investir dans le soin et le progrès médical » ([source](https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | **Soutient** ⚠ | « J'abrogerai cette loi qui met fin à tous les garde-fous pour investir dans le soin et le progrès médical » ([source](https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | · | — |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **Soutient** ⚠ | « une «présomption de légitime défense aux policiers» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **S'oppose** ⚠ | « une «présomption de légitime défense aux policiers» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | **Soutient** ⚠ | « une «présomption de légitime défense aux policiers» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | **S'oppose** ⚠ | « une «présomption de légitime défense aux policiers» » ([source](https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655)) |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

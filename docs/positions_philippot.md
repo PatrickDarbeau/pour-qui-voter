@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_philippot.py`. Sources consultées le 2026-11-14.*
 
-**75 positions renseignées sur 174 mesures** (31 soutient, 18 en partie, 26 s'oppose) ; les 99 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
+**74 positions renseignées sur 174 mesures** (30 soutient, 18 en partie, 26 s'oppose) ; les 100 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** | « L'AME doit être supprimée et remplacée par un dispositif de prise en charge des urgences vitales et des risques épidémiques » ([source](https://les-patriotes.fr/notre-charte-des-patriotes/)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** | « L'AME doit être supprimée et remplacée par un dispositif de prise en charge des urgences vitales et des risques épidémiques » ([source](https://les-patriotes.fr/notre-charte-des-patriotes/)) |
-| Légaliser une aide active à mourir strictement encadrée | **S'oppose** | « Nous nous opposons fermement à la proposition de loi sur l'« aide à mourir » ([source](https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** | « Une société digne se doit de soutenir la vie en renforçant les soins palliatifs » ([source](https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/)) |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **S'oppose** ⚠ | « Nous nous opposons fermement à la proposition de loi sur l'« aide à mourir » ([source](https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | **Soutient en partie** | « renforçant la police, la gendarmerie, les douanes, le renseignement » ([source](https://les-patriotes.fr/notre-charte-des-patriotes/)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | **Soutient** | « Recréer une police de proximité visible et permanente » ([source](https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

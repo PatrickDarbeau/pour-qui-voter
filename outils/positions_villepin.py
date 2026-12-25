@@ -136,3 +136,7 @@ P['san10'] = (-1, PSOC, "Créer une « Grande Sécurité sociale » est une opti
 # Contrepoint san11 (partage Sécurité sociale / complémentaires), ajouté le 25/12/2026
 # 0,5 : deux acteurs conservés, mais avec des rôles redéfinis.
 P['san11'] = (0.5, PSOC, "Mais clarifier les rôles est sans doute plus pertinent : à l'assurance maladie, la prise en charge simple et automatique des soins essentiels", True, S, '2025-12-04')
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+# san8 retirée : la citation porte sur les soins palliatifs, pas sur l'abrogation de la loi.
+P.pop('san8')

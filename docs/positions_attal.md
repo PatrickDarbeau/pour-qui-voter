@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | · | — |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | · | — |
-| Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** ⚠ | « C'est un aboutissement. C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **Soutient** | « Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | **S'oppose** ⚠ | « C'est un aboutissement. C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | **Soutient en partie** ⚠ | « Mobiliser 47 000 réservistes de la police et de la gendarmerie en priorité sur la voie publique. » ([source](https://attalpresident.fr/programme/mesures/reservistes-police-gendarmerie-voie-publique)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | · | — |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | · | — |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | · | — |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | **Soutient en partie** ⚠ | « Une police municipale armée et formée dans chaque ville de plus de 10 000 habitants. » ([source](https://attalpresident.fr/programme/mesures/police-municipale-armee-villes-10-000-habitants)) |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |

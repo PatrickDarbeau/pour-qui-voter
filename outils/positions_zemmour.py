@@ -92,3 +92,9 @@ P.update({
     'sec4': (1, E1, LD, True, 'presse', '2026-11-26'),
     'sec5': (-1, E1, LD, True, 'presse', '2026-11-26'),
 })
+
+# --- Mesures san7/san8 et sec4/sec5 reformulées le 25/12/2026 (lois promulguées) ---
+FDV = "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html"
+ABR = "J'abrogerai cette loi qui met fin à tous les garde-fous pour investir dans le soin et le progrès médical"
+P['san7'] = (-1, FDV, ABR, True, 'presse', '2026-07-17')
+P['san8'] = (1, FDV, ABR, True, 'presse', '2026-07-17')

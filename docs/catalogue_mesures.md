@@ -63,8 +63,8 @@
 | san4 | Rembourser intégralement les soins dentaires et optiques | Extension du « 100 % santé ». |  | demo |
 | san5 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | Restriction des soins des étrangers en situation irrégulière. | san6 | nouveau |
 | san6 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | Statu quo. | san5 | nouveau |
-| san7 | Légaliser une aide active à mourir strictement encadrée | Pour les malades en fin de vie qui le demandent. | san8 | nouveau |
-| san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | Priorité à l'accompagnement. | san7 | nouveau |
+| san7 | Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | Pour des malades majeurs atteints d'une affection grave et incurable, sous conditions. | san8 | nouveau |
+| san8 | Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | Retour au cadre précédent (loi Claeys-Leonetti) : soins palliatifs et sédation profonde. | san7 | nouveau |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | Sur les médicaments et consultations. |  | nouveau |
 | san10 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | Un seul organisme rembourserait les soins prescrits, sans complémentaire santé (« 100 % Sécu »). | san11 | nouveau |
 | san11 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | Statu quo. | san10 | contrepoint |
@@ -191,8 +191,8 @@
 | sec1 | Recruter 10 000 policiers et gendarmes | Renforcement des effectifs de terrain. |  | demo |
 | sec2 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | À la place de l'IGPN actuelle. | sec3 | nouveau |
 | sec3 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | Statu quo amélioré. | sec2 | contrepoint |
-| sec4 | Instaurer une présomption de légitime défense pour les policiers et gendarmes | Renversement de la charge de la preuve. | sec5 | nouveau |
-| sec5 | Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | Statu quo. | sec4 | contrepoint |
+| sec4 | Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | Loi du 23 décembre 2026 : leur tir est présumé conforme à la loi, sauf éléments contraires. | sec5 | nouveau |
+| sec5 | Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | Retour à une appréciation au cas par cas, sans présomption. | sec4 | contrepoint |
 | sec6 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | Traçabilité des interventions. |  | nouveau |
 | sec7 | Recréer une police de proximité | Policiers affectés durablement à un quartier. |  | nouveau |
 | sec8 | Légaliser le cannabis avec une production et une vente encadrées par l'État | Fin de la prohibition. | sec9 | nouveau |

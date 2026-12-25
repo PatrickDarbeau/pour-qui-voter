@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_dupont_aignan.py`. Sources consultées le 2026-11-14.*
 
-**113 positions renseignées sur 174 mesures** (54 soutient, 25 en partie, 34 s'oppose) ; les 61 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
+**113 positions renseignées sur 174 mesures** (54 soutient, 25 en partie, 34 s'oppose) ; les 61 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** | « Supprimer l'Aide Médicale d'État (AME) et mettre en place dans chaque département un dispensaire d'urgence pour les étrangers en situation irrégulière » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** | « Supprimer l'Aide Médicale d'État (AME) et mettre en place dans chaque département un dispensaire d'urgence pour les étrangers en situation irrégulière » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf)) |
-| Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Debout la France rappelle son attachement à la protection de la vie, de la conception à la mort naturelle » ([source](https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)) |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** | « Doubler le nombre d'unités de soins palliatifs (USP) afin d'améliorer la prise en charge de la douleur » ([source](https://www.debout-la-france.fr/projet/dependance-fin-de-vie/)) |
+| Maintenir le droit à l'aide à mourir créé par la loi du 18 août 2026 | **S'oppose** | « Nous sommes opposés à la légalisation de l'euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français » ([source](https://www.debout-la-france.fr/projet/sante/)) |
+| Abroger la loi du 18 août 2026 qui a créé le droit à l'aide à mourir | **Soutient** | « Nous sommes opposés à la légalisation de l'euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français » ([source](https://www.debout-la-france.fr/projet/sante/)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 | Rembourser à 100 % les soins prescrits par la seule Sécurité sociale, en y intégrant les mutuelles | · | — |
 | Conserver le partage des remboursements entre la Sécurité sociale et les complémentaires santé | · | — |
@@ -189,8 +189,8 @@
 | Recruter 10 000 policiers et gendarmes | **Soutient** | « 10 000 policiers et gendarmes supplémentaires nets en 5 ans. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf)) |
 | Confier le contrôle de la police à une autorité indépendante du ministère de l'Intérieur | · | — |
 | Maintenir le contrôle interne de la police (IGPN) en renforçant ses moyens | · | — |
-| Instaurer une présomption de légitime défense pour les policiers et gendarmes | **Soutient** | « Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf)) |
-| Conserver le régime actuel de la légitime défense, apprécié au cas par cas par le juge | **S'oppose** | « Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf)) |
+| Maintenir la présomption d'usage légal des armes pour les policiers et gendarmes | **Soutient** ⚠ | « Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf)) |
+| Abroger la présomption d'usage légal des armes pour les policiers et gendarmes | **S'oppose** ⚠ | « Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs. » ([source](https://www.debout-la-france.fr/wp-content/uploads/2025/10/Securite-2025_10-31_Livret.pdf)) |
 | Rendre obligatoire le déclenchement de la caméra-piéton lors des interventions de police | · | — |
 | Recréer une police de proximité | · | — |
 | Légaliser le cannabis avec une production et une vente encadrées par l'État | · | — |
