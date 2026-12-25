@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_asselineau.py`. Sources consultées le 2026-11-14.*
 
-**35 positions renseignées sur 172 mesures** (9 soutient, 12 en partie, 14 s'oppose) ; les 137 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
+**35 positions renseignées sur 173 mesures** (9 soutient, 12 en partie, 14 s'oppose) ; les 138 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

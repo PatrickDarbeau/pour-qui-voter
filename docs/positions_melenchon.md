@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_melenchon.py`. Sources consultées le 2026-11-12.*
 
-**146 positions renseignées sur 172 mesures** (73 soutient, 20 en partie, 53 s'oppose) ; les 26 autres valent « ne se prononce pas » (aucun passage trouvé). 17 position(s) marquée(s) « à confirmer » ⚠.
+**147 positions renseignées sur 173 mesures** (74 soutient, 20 en partie, 53 s'oppose) ; les 26 autres valent « ne se prononce pas » (aucun passage trouvé). 17 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** | « Le droit de mourir dans la dignité (y compris avec assistance) et l'accès garanti à des soins palliatifs » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)) |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « Garantir le zéro reste à charge en supprimant les franchises médicales » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | **Soutient** | « Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale » ([source](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

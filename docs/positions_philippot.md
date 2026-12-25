@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_philippot.py`. Sources consultées le 2026-11-14.*
 
-**75 positions renseignées sur 172 mesures** (31 soutient, 18 en partie, 26 s'oppose) ; les 97 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
+**75 positions renseignées sur 173 mesures** (31 soutient, 18 en partie, 26 s'oppose) ; les 98 autres valent « ne se prononce pas » (aucun passage trouvé). 18 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | **S'oppose** | « Nous nous opposons fermement à la proposition de loi sur l'« aide à mourir » ([source](https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** | « Une société digne se doit de soutenir la vie en renforçant les soins palliatifs » ([source](https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

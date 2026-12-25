@@ -1,6 +1,6 @@
 # Mesures retenues dans le comparateur
 
-*Liste générée par `python outils/questionnaire.py` le 27/11/2026 à partir des données version 2026.11.27-test : 172 mesures, 17 thèmes.*
+*Liste générée par `python outils/questionnaire.py` le 25/12/2026 à partir des données version 2026.12.25-test : 173 mesures, 17 thèmes.*
 
 Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pour chaque mesure, indiquer : **soutient / soutient en partie / ne se prononce pas / s'oppose**, avec un extrait du programme et sa source.
 
@@ -51,7 +51,7 @@ Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pou
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | Départs anticipés pour les métiers pénibles. |
 | retr9 | Créer un régime de retraite universel par points | Mêmes règles pour tous les actifs. |
 
-## 🩺 Santé (9 mesures)
+## 🩺 Santé (10 mesures)
 
 | Réf. | Mesure | Précision |
 |---|---|---|
@@ -64,6 +64,7 @@ Version à remplir : [questionnaire_mesures.csv](questionnaire_mesures.csv). Pou
 | san7 | Légaliser une aide active à mourir strictement encadrée | Pour les malades en fin de vie qui le demandent. *(mesure opposée : san8)* |
 | san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | Priorité à l'accompagnement. *(mesure opposée : san7)* |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | Sur les médicaments et consultations. |
+| san10 | Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | Un seul organisme rembourserait les soins prescrits, sans complémentaire santé. |
 
 ## 🤝 Solidarités et pouvoir d'achat (9 mesures)
 

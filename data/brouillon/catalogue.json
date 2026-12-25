@@ -492,6 +492,15 @@
       "origine": "nouveau"
     },
     {
+      "id": "san10",
+      "theme": "sante",
+      "intitule": "Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale",
+      "description": "Un seul organisme rembourserait les soins prescrits, sans complémentaire santé.",
+      "opposee_a": null,
+      "actif": true,
+      "origine": "nouveau"
+    },
+    {
       "id": "soli1",
       "theme": "soli",
       "intitule": "Bloquer les prix des carburants en période de forte inflation",

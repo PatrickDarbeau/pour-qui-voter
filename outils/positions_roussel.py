@@ -147,3 +147,7 @@ P.update({
     'soli1': (1, NP, "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre", False, O, '2026-11-30'),
     'ecl7': (0.5, NP, "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie", False, O, '2026-11-30'),
 })
+
+# --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
+# 0,5 : remboursement à 100 % demandé, mais l'intégration des mutuelles n'est pas mentionnée.
+P['san10'] = (0.5, NP, "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits", False, O, '2026-11-30')

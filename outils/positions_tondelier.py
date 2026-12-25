@@ -168,3 +168,7 @@ P.update({
     # Valeur corrigée
     'om6': (1, 'https://lesecologistes.fr/document/2AcjE4uNcR8HVG7ZXes5ox/livret-etatprovidence.pdf', "mettre en place un plan d'urgence de rénovation des canalisations, pour la gestion des eaux usées et la limitation des fuites", False, 'programme_pdf', '2026-11-28'),
 })
+
+# --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
+# 0,5 : « Grande Sécu » et prise en charge à 100 % des soins essentiels, mais les mutuelles restent pour les soins optionnels.
+P['san10'] = (0.5, S2, "Concentrer la couverture par les mutuelles aux seuls soins optionnels", False, 'programme_pdf')

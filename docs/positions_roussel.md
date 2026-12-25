@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_roussel.py`. Sources consultées le 2026-11-12.*
 
-**68 positions renseignées sur 172 mesures** (36 soutient, 12 en partie, 20 s'oppose) ; les 104 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
+**69 positions renseignées sur 173 mesures** (36 soutient, 13 en partie, 20 s'oppose) ; les 104 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « la fin des franchises médicales » ([source](https://www.pcf.fr/arrachons_des_victoires_2025)) |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | **Soutient en partie** | « Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits » ([source](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

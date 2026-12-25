@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lisnard.py`. Sources consultées le 2026-11-12.*
 
-**73 positions renseignées sur 172 mesures** (26 soutient, 15 en partie, 32 s'oppose) ; les 99 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
+**74 positions renseignées sur 173 mesures** (26 soutient, 15 en partie, 33 s'oppose) ; les 99 autres valent « ne se prononce pas » (aucun passage trouvé). 23 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Je pense néanmoins que cette loi est mauvaise. Elle n'aurait jamais dû être votée » ([source](https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** ⚠ | « La loi Claeys-Leonetti me paraît être un très bon équilibre. Je pense donc qu'il faudrait revenir à cette loi » ([source](https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | **S'oppose** ⚠ | « choisir l'Assurance maladie comme guichet unique ou de recourir à un organisme d'assurance privé à but non lucratif » ([source](https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

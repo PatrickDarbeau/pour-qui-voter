@@ -504,6 +504,15 @@
       "origine": "nouveau"
     },
     {
+      "id": "san10",
+      "theme": "sante",
+      "intitule": "Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale",
+      "description": "Un seul organisme rembourserait les soins prescrits, sans complémentaire santé.",
+      "opposee_a": null,
+      "actif": true,
+      "origine": "nouveau"
+    },
+    {
       "id": "soli1",
       "theme": "soli",
       "intitule": "Bloquer les prix des carburants en période de forte inflation",
@@ -6956,6 +6965,16 @@
       "a_confirmer": true
     },
     {
+      "candidat": "lisnard",
+      "mesure": "san10",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-18",
+      "citation": "choisir l'Assurance maladie comme guichet unique ou de recourir à un organisme d'assurance privé à but non lucratif",
+      "a_confirmer": true
+    },
+    {
       "candidat": "melenchon",
       "mesure": "eco3",
       "valeur": 1,
@@ -8413,6 +8432,16 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-06",
       "citation": "Faire appliquer la loi rendant inéligible toute personne condamnée pour corruption",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "melenchon",
+      "mesure": "san10",
+      "valeur": 1,
+      "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-12",
+      "citation": "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale",
       "a_confirmer": false
     },
     {
@@ -11446,6 +11475,16 @@
       "a_confirmer": false
     },
     {
+      "candidat": "roussel",
+      "mesure": "san10",
+      "valeur": 0.5,
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits",
+      "a_confirmer": false
+    },
+    {
       "candidat": "ruffin",
       "mesure": "agri1",
       "valeur": 0.5,
@@ -13526,6 +13565,16 @@
       "a_confirmer": true
     },
     {
+      "candidat": "tondelier",
+      "mesure": "san10",
+      "valeur": 0.5,
+      "source_url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "source_type": "programme_pdf",
+      "source_date": "2026-11-14",
+      "citation": "Concentrer la couverture par les mutuelles aux seuls soins optionnels",
+      "a_confirmer": false
+    },
+    {
       "candidat": "villepin",
       "mesure": "eco1",
       "valeur": 1,
@@ -14226,6 +14275,16 @@
       "a_confirmer": true
     },
     {
+      "candidat": "villepin",
+      "mesure": "san10",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/articles/protection-sociale.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-12-04",
+      "citation": "Créer une « Grande Sécurité sociale » est une option envisageable. Mais clarifier les rôles est sans doute plus pertinent",
+      "a_confirmer": true
+    },
+    {
       "candidat": "zemmour",
       "mesure": "imm4",
       "valeur": -1,
@@ -14667,6 +14726,6 @@
     }
   ],
   "journal": [
-    "Pack de test : 172 mesures, 17 candidats dont 17 avec positions en brouillon à relire ; positions non encore saisies : aucun."
+    "Pack de test : 173 mesures, 17 candidats dont 17 avec positions en brouillon à relire ; positions non encore saisies : aucun."
   ]
 }

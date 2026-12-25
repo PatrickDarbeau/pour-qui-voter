@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lepen.py`. Sources consultées le 2026-11-12.*
 
-**63 positions renseignées sur 172 mesures** (27 soutient, 12 en partie, 24 s'oppose) ; les 109 autres valent « ne se prononce pas » (aucun passage trouvé). 33 position(s) marquée(s) « à confirmer » ⚠.
+**63 positions renseignées sur 173 mesures** (27 soutient, 12 en partie, 24 s'oppose) ; les 110 autres valent « ne se prononce pas » (aucun passage trouvé). 33 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Parmi les députés RN opposés à l'aide à mourir, on retrouve, sans surprise ici non plus, Marine Le Pen » ([source](https://www.bfmtv.com/politique/parlement/marine-le-pen-sophia-chikirou-gabriel-attal-qu-ont-vote-les-deputes-sur-le-texte-creant-un-droit-a-l-aide-a-mourir_AN-202607160390.html)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

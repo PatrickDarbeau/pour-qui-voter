@@ -198,3 +198,6 @@ P.update({
     'trav8': (-1, SECU + "1", "en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières", False, 'site_officiel', '2026-11-06'),
     'eu7': (0.5, FUT2 + "2", "Nous proposons à la place un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois", True, 'site_officiel', '2026-11-06'),
 })
+
+# --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
+P['san10'] = (1, "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1", "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale", False)

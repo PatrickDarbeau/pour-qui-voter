@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_villepin.py`. Sources consultées le 2026-11-12.*
 
-**70 positions renseignées sur 172 mesures** (22 soutient, 29 en partie, 19 s'oppose) ; les 102 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
+**71 positions renseignées sur 173 mesures** (22 soutient, 29 en partie, 20 s'oppose) ; les 102 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient en partie** | « Généraliser la possibilité d'une prise en charge palliative de qualité pour toutes les personnes en fin de vie » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html)) |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient en partie** ⚠ | « Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html)) |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | **S'oppose** ⚠ | « Créer une « Grande Sécurité sociale » est une option envisageable. Mais clarifier les rôles est sans doute plus pertinent » ([source](https://lafrancehumaniste.fr/articles/protection-sociale.html)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_tondelier.py`. Sources consultées le 2026-11-14.*
 
-**147 positions renseignées sur 172 mesures** (55 soutient, 38 en partie, 54 s'oppose) ; les 25 autres valent « ne se prononce pas » (aucun passage trouvé). 38 position(s) marquée(s) « à confirmer » ⚠.
+**148 positions renseignées sur 173 mesures** (55 soutient, 39 en partie, 54 s'oppose) ; les 25 autres valent « ne se prononce pas » (aucun passage trouvé). 38 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** | « Permettre l'accès universel aux soins palliatifs et légaliser l'aide active à mourir en conservant l'équilibre des textes votés en 1re lecture. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** | « Supprimer les franchises. » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | **Soutient en partie** | « Concentrer la couverture par les mutuelles aux seuls soins optionnels » ([source](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf)) |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

@@ -129,3 +129,7 @@ P.update({
     'eu11': (1, SORB, "grâce à un euro numérique fort, à une place financière de Paris consolidée", True, S, '2026-03-27'),
     'ins14': (1, FH + "articles/la-grande-adaptation-du-territoire.html", "Il ne s'agit pas de concurrencer le Sénat, qui continuera de représenter le pouvoir législatif des territoires", True, S, '2025-08-21'),
 })
+
+# --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
+# −1 : juge la « Grande Sécurité sociale » envisageable, mais préfère garder deux acteurs aux rôles clarifiés.
+P['san10'] = (-1, PSOC, "Créer une « Grande Sécurité sociale » est une option envisageable. Mais clarifier les rôles est sans doute plus pertinent", True, S, '2025-12-04')

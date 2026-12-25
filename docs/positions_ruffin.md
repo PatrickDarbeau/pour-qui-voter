@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_ruffin.py`. Sources consultées le 2026-11-14.*
 
-**61 positions renseignées sur 172 mesures** (23 soutient, 18 en partie, 20 s'oppose) ; les 111 autres valent « ne se prononce pas » (aucun passage trouvé). 24 position(s) marquée(s) « à confirmer » ⚠.
+**61 positions renseignées sur 173 mesures** (23 soutient, 18 en partie, 20 s'oppose) ; les 112 autres valent « ne se prononce pas » (aucun passage trouvé). 24 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

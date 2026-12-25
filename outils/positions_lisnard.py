@@ -126,3 +126,7 @@ P.update({
     'imm8': (-1, LYON, "conditionner l'accès aux prestations sociales non contributives à dix années de résidence régulière", False, 'site_officiel', '2026-12-18'),
     'edu8': (1, NE + "notre-programme/education/", "crédit scolarité : un financement public équivalent, que la famille choisisse l'enseignement public ou privé", False, 'site_officiel', '2026-12-25'),
 })
+
+# --- Mesure san10 (100 % Sécu) ajoutée au catalogue le 25/12/2026 ---
+# −1 : guichet unique, mais au choix entre l'Assurance maladie et un assureur privé, à l'inverse d'une intégration.
+P['san10'] = (-1, NE + "sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/", "choisir l'Assurance maladie comme guichet unique ou de recourir à un organisme d'assurance privé à but non lucratif", True, 'site_officiel', '2026-12-18')

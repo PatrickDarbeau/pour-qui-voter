@@ -2,7 +2,7 @@
 
 *Généré par `python outils/catalogue.py` à partir de `outils/catalogue.py` : modifiez ce dernier, puis relancez.*
 
-**172 mesures, 17 thèmes.** Origine : contrepoint 24, demo 20, nouveau 128 (demo = jeu de démonstration ; contrepoint = ajoutée pour l'équilibre ; nouveau = rédigée pour le catalogue).
+**173 mesures, 17 thèmes.** Origine : contrepoint 24, demo 20, nouveau 129 (demo = jeu de démonstration ; contrepoint = ajoutée pour l'équilibre ; nouveau = rédigée pour le catalogue).
 
 ↔ indique la mesure opposée reliée. Points à vérifier : neutralité, exactitude des faits (statu quo cité), équilibre entre sensibilités.
 
@@ -53,7 +53,7 @@
 | retr8 | Réintégrer le port de charges lourdes et les postures pénibles dans le compte pénibilité | Départs anticipés pour les métiers pénibles. |  | nouveau |
 | retr9 | Créer un régime de retraite universel par points | Mêmes règles pour tous les actifs. |  | nouveau |
 
-## 🩺 Santé (9)
+## 🩺 Santé (10)
 
 | Id | Mesure | Précision | ↔ | Origine |
 |---|---|---|---|---|
@@ -66,6 +66,7 @@
 | san7 | Légaliser une aide active à mourir strictement encadrée | Pour les malades en fin de vie qui le demandent. | san8 | nouveau |
 | san8 | Développer les soins palliatifs sans légaliser l'aide active à mourir | Priorité à l'accompagnement. | san7 | nouveau |
 | san9 | Supprimer les franchises médicales restant à la charge des patients | Sur les médicaments et consultations. |  | nouveau |
+| san10 | Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | Un seul organisme rembourserait les soins prescrits, sans complémentaire santé. |  | nouveau |
 
 ## 🤝 Solidarités et pouvoir d'achat (9)
 

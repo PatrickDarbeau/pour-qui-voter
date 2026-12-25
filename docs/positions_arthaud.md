@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_arthaud.py`. Sources consultées le 2026-11-14.*
 
-**35 positions renseignées sur 172 mesures** (11 soutient, 2 en partie, 22 s'oppose) ; les 137 autres valent « ne se prononce pas » (aucun passage trouvé). 26 position(s) marquée(s) « à confirmer » ⚠.
+**35 positions renseignées sur 173 mesures** (11 soutient, 2 en partie, 22 s'oppose) ; les 138 autres valent « ne se prononce pas » (aucun passage trouvé). 26 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | · | — |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
 | Supprimer les franchises médicales restant à la charge des patients | **Soutient** ⚠ | « Ils veulent baisser les salaires, les pensions et les allocations, réduire les indemnités des chômeurs, rembourser encore moins les soins et les médicaments… » ([source](https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf)) |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 

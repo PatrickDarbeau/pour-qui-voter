@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_attal.py`. Sources consultées le 2026-11-12.*
 
-**71 positions renseignées sur 172 mesures** (24 soutient, 19 en partie, 28 s'oppose) ; les 101 autres valent « ne se prononce pas » (aucun passage trouvé). 33 position(s) marquée(s) « à confirmer » ⚠.
+**71 positions renseignées sur 173 mesures** (24 soutient, 19 en partie, 28 s'oppose) ; les 102 autres valent « ne se prononce pas » (aucun passage trouvé). 33 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -64,6 +64,7 @@
 | Légaliser une aide active à mourir strictement encadrée | **Soutient** | « Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
 | Développer les soins palliatifs sans légaliser l'aide active à mourir | **S'oppose** ⚠ | « C'est un aboutissement. C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français » ([source](https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
+| Instaurer le 100 % Sécu en remboursant à 100 % les soins de santé prescrits et en intégrant les mutuelles dans la Sécurité sociale | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
 
