@@ -31,7 +31,7 @@ Les 184 citations déjà saisies de ces trois candidats ont été recherchées p
 
 ## 3. Arbitrage demandé à l'éditeur
 
-1. **Dupont-Aignan san2** : laisser vide (choix actuel), ou saisir 0,5 « à confirmer » en lisant cette « participation » comme une contrainte atténuée ? Pour comparaison, Philippe est à 0,5 parce qu'il conditionne explicitement l'installation dans les territoires où les médecins sont nombreux.
+1. **Dupont-Aignan san2** : laisser vide (choix actuel), ou saisir 0,5 « à confirmer » en lisant cette « participation » comme une contrainte atténuée ? Pour comparaison, Philippe est à 0,5 parce qu'il conditionne explicitement l'installation dans les territoires où les médecins sont nombreux. **Arbitré le 25/12/2026 : san2 reste vide.** Une source qui viserait les zones bien dotées, ou une contrainte explicite, pourra rouvrir la question.
 
 Les arbitrages des notes n°10, n°11, n°14 et n°15 restent ouverts.
 

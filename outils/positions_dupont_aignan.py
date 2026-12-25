@@ -173,7 +173,7 @@ P.update({
 # Page Santé réécrite le 18/12/2026 : san1 et san3 reformulées (valeurs inchangées) ; soli4 retirée (citation
 # disparue, aucune reprise dans 44 documents du parti ; seules restent des conditions de résidence pour les étrangers).
 # san2 écartée : une « participation » des nouveaux médecins aux zones sous-dotées, aux modalités à définir, ne dit
-# rien des zones bien dotées ni d'une contrainte. cult9 et log3 toujours écartées (notes n°9 et n°16).
+# rien des zones bien dotées ni d'une contrainte (arbitré par l'éditeur le 25/12/2026 : reste vide). cult9 et log3 toujours écartées (notes n°9 et n°16).
 P.pop('soli4')
 P.update({
     'san1': (0.5, S8, "Fixer l'objectif de zéro poste durablement vacant dans les services hospitaliers à la fin du quinquennat, en mobilisant tous les leviers nécessaires.", False, 'site_officiel', '2026-12-18'),

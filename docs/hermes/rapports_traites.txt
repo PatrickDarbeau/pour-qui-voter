@@ -59,4 +59,4 @@
 2026-12-12_positions-attal.md | 15/12/2026 | 12 positions ajoutées — note n°16
 2026-12-19_positions-arthaud.md | 24/12/2026 | aucune nouveauté ; citation de log3 corrigée ; eco11 de nouveau écartée — note n°17
 2026-12-19_positions-asselineau.md | 24/12/2026 | aucune nouveauté — note n°17
-2026-12-19_positions-dupont-aignan.md | 24/12/2026 | soli4 retirée ; san1, san3 actualisées ; san2 écartée (à arbitrer) ; cult9, log3 de nouveau écartées — note n°17
+2026-12-19_positions-dupont-aignan.md | 24/12/2026 | soli4 retirée ; san1, san3 actualisées ; san2 écartée (arbitré le 25/12 : reste vide) ; cult9, log3 de nouveau écartées — note n°17

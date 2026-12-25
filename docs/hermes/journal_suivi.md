@@ -10,7 +10,7 @@ Statuts : ✅ livré sur la VM · ⏳ en cours · 🕒 en file d'attente GLM · 
 |---|---|---|---|---|---|---|---|
 | 2026-12-19 | arthaud | relevé | `8aee014aa039` | ✅ livré le 19/12 07:21 (60 Ko) | `2026-12-19_positions-arthaud.md` | oui | 24/12/2026 : aucune nouveauté ; citation de log3 corrigée ; eco11 de nouveau écartée — note n°17 |
 | 2026-12-19 | asselineau | relevé | `ee8198db4587` | ✅ livré le 19/12 07:36 (51 Ko) | `2026-12-19_positions-asselineau.md` | oui | 24/12/2026 : aucune nouveauté — note n°17 |
-| 2026-12-19 | dupont_aignan | relevé | `f7406478e36b` | ✅ livré le 19/12 08:10 (88 Ko) | `2026-12-19_positions-dupont-aignan.md` | oui | 24/12/2026 : soli4 retirée ; san1, san3 actualisées ; san2 écartée (à arbitrer) ; cult9, log3 de nouveau écartées — note n°17 |
+| 2026-12-19 | dupont_aignan | relevé | `f7406478e36b` | ✅ livré le 19/12 08:10 (88 Ko) | `2026-12-19_positions-dupont-aignan.md` | oui | 24/12/2026 : soli4 retirée ; san1, san3 actualisées ; san2 écartée (arbitré le 25/12 : reste vide) ; cult9, log3 de nouveau écartées — note n°17 |
 | 2026-12-19 | philippot | relevé | `f9dddc5fe108` | ⚠️ terminé (error) le 24/12 18:48, **sans livrable** | `2026-12-19_positions-philippot.md` | non | — |
 | 2026-12-19 | riner | relevé | `1dc521b99539` | 🕒 en file (1ʳᵉ) | `2026-12-19_positions-riner.md` | non | — |
 | 2026-12-19 | villepin | relevé | `65ff3f5180b5` | 🕒 en file (2ᵉ) | `2026-12-19_positions-villepin.md` | non | — |
