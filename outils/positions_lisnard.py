@@ -104,3 +104,25 @@ P.update({
     'jus5': (1, 'https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/', 'Nous construirons enfin les vingt mille places de prison', False, 'site_officiel', '2026-11-28'),
     'trav3': (1, 'https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf', "permettre à tout accord d'entreprise de déroger à la durée légale, à la hausse comme à la baisse", False, 'programme_pdf', '2026-11-28'),
 })
+
+# --- Relevé du 19/12/2026 (complément, vérifié le 25/12/2026, citations retrouvées mot pour mot) ---
+# Écartées : jus2 à 1 (les travaux d'intérêt général « dès le premier acte délictueux » ne visent que les mineurs :
+# reste à 0,5) ; retr7 (minimum vieillesse « maintenu à son niveau actuel », ni hausse ni SMIC net).
+NE = "https://www.unenouvelleenergie.fr/"
+EXP = NE + "dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+VAL = NE + "dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+LYON = NE + "a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+P.update({
+    # Positions nouvelles
+    'eu4': (-1, EXP, "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent", True, 'interview', '2026-12-18'),
+    'eu5': (1, EXP, "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent", True, 'interview', '2026-12-18'),
+    'eco13': (0.5, NE + "face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/", "la mise en place d'un équivalent européen du Buy American Act", True, 'site_officiel', '2026-12-04'),
+    'san7': (-1, VAL, "Je pense néanmoins que cette loi est mauvaise. Elle n'aurait jamais dû être votée", True, 'interview', '2026-12-18'),
+    'san8': (1, VAL, "La loi Claeys-Leonetti me paraît être un très bon équilibre. Je pense donc qu'il faudrait revenir à cette loi", True, 'interview', '2026-12-18'),
+    'trav5': (-1, NE + "questions/quel-candidat-veut-reformer-l-assurance-chomage/", "David Lisnard ne conteste pas le principe de la réforme de l'assurance chômage", True, 'site_officiel', '2026-11-27'),
+    # Valeur corrigée (chiffre de 3 % désormais donné)
+    'eu6': (1, LYON, "Le candidat a annoncé sa volonté de porter l'effort de défense à 3 % du PIB en trois ans", False, 'site_officiel', '2026-12-18'),
+    # Citations actualisées (valeurs inchangées)
+    'imm8': (-1, LYON, "conditionner l'accès aux prestations sociales non contributives à dix années de résidence régulière", False, 'site_officiel', '2026-12-18'),
+    'edu8': (1, NE + "notre-programme/education/", "crédit scolarité : un financement public équivalent, que la famille choisisse l'enseignement public ou privé", False, 'site_officiel', '2026-12-25'),
+})

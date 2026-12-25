@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_retailleau.py`. Sources consultées le 2026-11-12.*
 
-**74 positions renseignées sur 172 mesures** (29 soutient, 18 en partie, 27 s'oppose) ; les 98 autres valent « ne se prononce pas » (aucun passage trouvé). 19 position(s) marquée(s) « à confirmer » ⚠.
+**77 positions renseignées sur 172 mesures** (31 soutient, 18 en partie, 28 s'oppose) ; les 95 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -12,7 +12,7 @@
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
-| Baisser les impôts de production des entreprises | **Soutient** | « Cotisation sur la valeur ajoutée des entreprises (CVAE) : suppression définitive » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
+| Baisser les impôts de production des entreprises | **Soutient** | « Cotisation sur la valeur ajoutée des entreprises (CVAE, 4,3 milliards d'euros) : suppression définitive » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
@@ -121,8 +121,8 @@
 | Maintenir l'ouverture à la concurrence des fournisseurs d'électricité | **Soutient** ⚠ | « La participation au mécanisme pourra conditionner l'obtention de la licence de fourniture » ([source](https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite)) |
 | Instaurer un moratoire sur les nouvelles éoliennes | **Soutient en partie** | « Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes et reporterons les projets déjà autorisés » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
 | Accélérer le développement de l'éolien et du solaire | **S'oppose** | « Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes » ([source](https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)) |
-| Autoriser la vente de voitures thermiques neuves après 2035 | · | — |
-| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | · | — |
+| Autoriser la vente de voitures thermiques neuves après 2035 | **Soutient** ⚠ | « en sortant d'un agenda qui impose une seule technologie pour la voiture à horizon 2035 » ([source](https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/)) |
+| Maintenir l'objectif de voitures neuves à zéro émission en 2035 | **S'oppose** ⚠ | « la règle même doit maintenant être entièrement remise à plat » ([source](https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/)) |
 
 ## 🚜 Agriculture et alimentation
 
@@ -233,7 +233,7 @@
 | Organiser un référendum sur la sortie de l'Union européenne | **S'oppose** | « Sinon, c'est un Frexit juridique, que je ne souhaite pas » ([source](https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/)) |
 | Sortir du commandement intégré de l'OTAN | · | — |
 | Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | · | — |
+| Porter le budget de la défense à 3 % du PIB | **Soutient** ⚠ | « nous devons respecter le chiffre cible selon lequel il nous faut consacrer 3,5 % de la richesse produite à la défense » ([source](https://www.senat.fr/seances/s202606/s20260602/s20260602021.html)) |
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** ⚠ | « Bruno Retailleau soutient l'aide militaire française pour l'Ukraine » ([source](https://www.20minutes.fr/diaporama/diaporama-4264443-images-guerre-ukraine-aider-aider-kiev-pensent-candidats-presidentielle-2027)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** ⚠ | « quand on veut la paix, il faut se préparer militairement » ([source](https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-quand-on-veut-la-paix-il-faut-se-preparer-militairement-explique-bruno-retailleau-candidat-lr-a-la-presidentielle-qui-maintient-l-aide-a-kiev_VN-202611030976.html)) |

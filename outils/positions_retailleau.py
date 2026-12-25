@@ -129,3 +129,15 @@ P.update({
     # « À confirmer » levé (citation qui nomme la mesure)
     'imm8': (-1, 'https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour', "Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail", False, 'site_officiel', '2026-11-28'),
 })
+
+# --- Relevé du 19/12/2026 (complément, vérifié le 25/12/2026, citations retrouvées mot pour mot) ---
+# ecl11/ecl12 : tribune du parti cosignée par le candidat, antérieure à sa candidature et non reprise depuis,
+# donc « à confirmer ». eu6 : explication de vote au Sénat (compte rendu intégral), assimilée à une interview.
+TR = "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/"
+P.update({
+    'ecl11': (1, TR, "en sortant d'un agenda qui impose une seule technologie pour la voiture à horizon 2035", True, 'site_officiel', '2025-07-02'),
+    'ecl12': (-1, TR, "la règle même doit maintenant être entièrement remise à plat", True, 'site_officiel', '2025-07-02'),
+    'eu6': (1, "https://www.senat.fr/seances/s202606/s20260602/s20260602021.html", "nous devons respecter le chiffre cible selon lequel il nous faut consacrer 3,5 % de la richesse produite à la défense", True, 'interview', '2026-06-02'),
+    # Citation rétablie mot pour mot (valeur inchangée)
+    'eco5': (1, "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf", "Cotisation sur la valeur ajoutée des entreprises (CVAE, 4,3 milliards d'euros) : suppression définitive", False),
+})

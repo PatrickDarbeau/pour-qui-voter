@@ -108,3 +108,24 @@ P.update({
     'agri6': (0.5, AGRI, "organiser des débouchés de souveraineté, cantines, hôpitaux, administrations, pour des produits agricoles français", False, S, '2026-02-25'),
     'imm3': (1, C6, "L'hospitalité, c'est l'identité profonde et universelle de notre nation, fondée sur le droit du sol", True, S, D),
 })
+
+# --- Relevé du 19/12/2026 (vérifié le 25/12/2026, citations retrouvées mot pour mot) ---
+# Écartées : soli3 (maintien du taux réduit, pas une baisse), eu1 (aucune compétence confiée à l'Union ; le même
+# discours accepte « un peu » moins d'unité). ecl10 reste à 0,5 : la chronique qui nomme l'éolien terrestre et le
+# solaire date d'août 2025 ; le programme, plus récent, ne nomme que l'éolien en mer. De nouveau écartées sans élément
+# nouveau : trav1, retr7, soli6, ecl11, ecl12 ; eco14 = 1 et ins4 = −1 maintenues (notes n°15 et n°16).
+# eco11/eco12 (−1/−1) : troisième option, l'ISF rétabli, comme Le Pen (R4).
+PSOC = FH + "articles/protection-sociale.html"
+CULT = FH + "articles/la-republique-culturelle.html"
+SORB = FH + "articles/le-moment-francais-sorbonne.html"
+P.update({
+    'eco11': (-1, "https://www.sudouest.fr/elections/presidentielle/presidentielle-dominique-de-villepin-a-la-taxe-zucman-je-prefere-retablir-l-impot-sur-la-fortune-31741005.php", "je privilégie non pas la taxe Zucman, mais de rétablir l'impôt sur la fortune", True, 'interview', '2026-12-01'),
+    'eco12': (-1, C1, "un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches", True, S, D),
+    'cult6': (0.5, CULT, "la réaffectation des crédits Pass Culturel individuel", True, S, '2026-07-23'),
+    'cult7': (-1, CULT, "le Pass Culture avec son chèque pour solde de tout compte culturel est le symbole", True, S, '2026-07-23'),
+    'log4': (-1, PSOC, "Le quota de logements sociaux doit être relevé dans les zones où les tensions sont les plus fortes", False, S, '2025-12-04'),
+    'log5': (1, PSOC, "les sanctions doivent devenir réellement dissuasives : non plus des amendes symboliques, mais la possibilité de préemption automatique", False, S, '2025-12-04'),
+    'num9': (0.5, SORB, "un cloud souverain et de confiance pour maitriser nos données, face aux trois géants américains", True, S, '2026-03-27'),
+    'eu11': (1, SORB, "grâce à un euro numérique fort, à une place financière de Paris consolidée", True, S, '2026-03-27'),
+    'ins14': (1, FH + "articles/la-grande-adaptation-du-territoire.html", "Il ne s'agit pas de concurrencer le Sénat, qui continuera de représenter le pouvoir législatif des territoires", True, S, '2025-08-21'),
+})

@@ -110,3 +110,40 @@ P.update({
     'sec1': (1, 'https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html', '60 000 postes de "policiers, gendarmes et douaniers" de proximité', True, 'presse', '2026-11-12'),
     'sec7': (1, 'https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html', '60 000 postes de "policiers, gendarmes et douaniers" de proximité', True, 'presse', '2026-11-12'),
 })
+
+# --- Relevé du 19/12/2026 (complément, vérifié le 25/12/2026, citations retrouvées mot pour mot) ---
+# Site de campagne restructuré : page « Nos propositions » (20 mesures) ; trois anciennes adresses (soli1, ecl7,
+# sec4/sec5) ont disparu et sont remplacées. ecl1 et ecl6 : miroirs de ecl2 et ecl5.
+FR = "https://www.fabienroussel2027.fr/"
+NP = FR + "pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+ELEC = FR + "pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite"
+NUC = FR + "pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050"
+PME = FR + "resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR"
+O = 'site_officiel'
+P.update({
+    # Positions nouvelles
+    'eco14': (-1, PME, "Garantir 60% de la commande publique aux entreprises françaises", True, 'programme_pdf', '2026-12-25'),
+    'san1': (1, NP, "un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois", False, O, '2026-11-30'),
+    'soli3': (0.5, ELEC, "afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie", False, O, '2026-11-20'),
+    'soli8': (0.5, FR + "posts?page=4", "L'État doit intervenir pour réguler les marges, notamment de la grande distribution", True, O, '2026-11-29'),
+    'cult3': (1, FR + "pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics", "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée", False, O, '2026-11-20'),
+    'ecl1': (-1, NUC, "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050", True, O, '2026-11-20'),
+    'ecl2': (1, NUC, "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050", False, O, '2026-11-20'),
+    'ecl5': (1, ELEC, "il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production", False, O, '2026-11-20'),
+    'ecl6': (-1, ELEC, "il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production", True, O, '2026-11-20'),
+    'ecl10': (1, "https://pcf21.fr?p=606", "Les énergies renouvelables seraient multipliées par cinq", True, O, '2026-12-14'),
+    'imm4': (1, "https://www.pcf.fr/resources/4MgWJ13g2bvBKAJgFcyaEv/files/3WUYHrS7cjJV6C41HDIaAs", "la régularisation des travailleuses et travailleurs sans papiers comme des familles dont les enfants sont scolarisés sur le sol français", False, 'programme_pdf', '2026-12-16'),
+    # Valeur corrigée (part chiffrée)
+    'eco13': (1, PME, "Garantir 60% de la commande publique aux entreprises françaises", False, 'programme_pdf', '2026-12-25'),
+    # « À confirmer » levés (sources du candidat ou du parti)
+    'trav1': (1, NP, "Porter le SMIC à 2 200€ brut, contre 1 867€", False, O, '2026-11-30'),
+    'trav6': (1, NP, "les salaires augmenteraient automatiquement au rythme de la hausse des prix", False, O, '2026-11-30'),
+    'retr2': (-1, NP, "le retour de la retraite à 60 ans à taux plein", False, O, '2026-11-30'),
+    'sec7': (1, NP, "Fabien Roussel propose de la rétablir avec des recrutements de policiers, gendarmes et douaniers de proximité", False, O, '2026-11-30'),
+    'eu5': (-1, NP, "Il propose donc que la France sorte de l'OTAN", False, O, '2026-11-30'),
+    'sec5': (1, "https://www.pcf.fr/posts/7IiU6gSXFw8Kz9hHwwHDnE/presomption-de-legitime-defense-une-remise-en-cause-dangereuse-de-l-etat-de-droit", "l'autorité judiciaire, seule garante d'une appréciation indépendante et impartiale des faits", False, O, '2026-07-08'),
+    # Adresses disparues, remplacées (valeurs inchangées)
+    'sec4': (-1, "https://www.pcf.fr/presomption_de_legitime_defense_une_dangereuse_regression_pour_letat_de_droit", "condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes", False, O, '2026-11-21'),
+    'soli1': (1, NP, "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre", False, O, '2026-11-30'),
+    'ecl7': (0.5, NP, "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie", False, O, '2026-11-30'),
+})

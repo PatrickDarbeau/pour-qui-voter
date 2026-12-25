@@ -60,3 +60,9 @@
 2026-12-19_positions-arthaud.md | 24/12/2026 | aucune nouveauté ; citation de log3 corrigée ; eco11 de nouveau écartée — note n°17
 2026-12-19_positions-asselineau.md | 24/12/2026 | aucune nouveauté — note n°17
 2026-12-19_positions-dupont-aignan.md | 24/12/2026 | soli4 retirée ; san1, san3 actualisées ; san2 écartée (arbitré le 25/12 : reste vide) ; cult9, log3 de nouveau écartées — note n°17
+2026-12-19_positions-philippot.md | 25/12/2026 | aucune nouveauté ; sources non revérifiées par nous (403) — note n°18
+2026-12-19_positions-riner.md | 25/12/2026 | eco5 ajoutée (1) — note n°18
+2026-12-19_positions-villepin.md | 25/12/2026 | 8 ajoutées (eco12, cult6, cult7, log4, log5, num9, eu11, ins14), eco11 (0,5 → −1) ; écartées : soli3, eu1, ecl10 à 1, et reprises trav1, retr7, soli6, ecl11, ecl12, eco14, ins4 — note n°18
+2026-12-19_positions-roussel.md | 25/12/2026 | 11 ajoutées, eco13 (0,5 → 1), 6 « à confirmer » levés, adresses de soli1, ecl7, sec4, sec5 remplacées — note n°18
+2026-12-19_positions-retailleau.md | 25/12/2026 | ecl11, ecl12, eu6 ajoutées ; citation d'eco5 rétablie — note n°18
+2026-12-19_positions-lisnard.md | 25/12/2026 | 6 ajoutées (eu4, eu5, eco13, san7, san8, trav5), eu6 (0,5 → 1), imm8 et edu8 actualisées ; écartées : jus2 à 1, retr7 — note n°18

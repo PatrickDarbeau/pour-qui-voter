@@ -3997,8 +3997,8 @@
       "valeur": 1,
       "source_url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "Un chèque-éducation : un financement public équivalent, que la famille choisisse l'enseignement public ou privé",
+      "source_date": "2026-12-25",
+      "citation": "crédit scolarité : un financement public équivalent, que la famille choisisse l'enseignement public ou privé",
       "a_confirmer": false
     },
     {
@@ -4435,10 +4435,10 @@
       "candidat": "lisnard",
       "mesure": "imm8",
       "valeur": -1,
-      "source_url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+      "source_url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
       "source_type": "site_officiel",
-      "source_date": "2026-11-28",
-      "citation": "Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans",
+      "source_date": "2026-12-18",
+      "citation": "conditionner l'accès aux prestations sociales non contributives à dix années de résidence régulière",
       "a_confirmer": false
     },
     {
@@ -4454,11 +4454,11 @@
     {
       "candidat": "lisnard",
       "mesure": "eu6",
-      "valeur": 0.5,
-      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+      "valeur": 1,
+      "source_url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
       "source_type": "site_officiel",
-      "source_date": "2026-04-01",
-      "citation": "il faut augmenter le budget de la défense en tout cas. Oui c'est incontournable",
+      "source_date": "2026-12-18",
+      "citation": "Le candidat a annoncé sa volonté de porter l'effort de défense à 3 % du PIB en trois ans",
       "a_confirmer": false
     },
     {
@@ -4479,6 +4479,66 @@
       "source_type": "site_officiel",
       "source_date": "2024-02-29",
       "citation": "l'intérêt de la France c'est que la Russie ne gagne pas cette guerre",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eu4",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+      "source_type": "interview",
+      "source_date": "2026-12-18",
+      "citation": "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eu5",
+      "valeur": 1,
+      "source_url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+      "source_type": "interview",
+      "source_date": "2026-12-18",
+      "citation": "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "eco13",
+      "valeur": 0.5,
+      "source_url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-04",
+      "citation": "la mise en place d'un équivalent européen du Buy American Act",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "san7",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "source_type": "interview",
+      "source_date": "2026-12-18",
+      "citation": "Je pense néanmoins que cette loi est mauvaise. Elle n'aurait jamais dû être votée",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "san8",
+      "valeur": 1,
+      "source_url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "source_type": "interview",
+      "source_date": "2026-12-18",
+      "citation": "La loi Claeys-Leonetti me paraît être un très bon équilibre. Je pense donc qu'il faudrait revenir à cette loi",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "lisnard",
+      "mesure": "trav5",
+      "valeur": -1,
+      "source_url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-27",
+      "citation": "David Lisnard ne conteste pas le principe de la réforme de l'assurance chômage",
       "a_confirmer": true
     },
     {
@@ -7408,7 +7468,7 @@
       "source_url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
       "source_type": "site_officiel",
       "source_date": "2026-11-12",
-      "citation": "Cotisation sur la valeur ajoutée des entreprises (CVAE) : suppression définitive",
+      "citation": "Cotisation sur la valeur ajoutée des entreprises (CVAE, 4,3 milliards d'euros) : suppression définitive",
       "a_confirmer": false
     },
     {
@@ -8142,6 +8202,36 @@
       "a_confirmer": true
     },
     {
+      "candidat": "retailleau",
+      "mesure": "ecl11",
+      "valeur": 1,
+      "source_url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+      "source_type": "site_officiel",
+      "source_date": "2025-07-02",
+      "citation": "en sortant d'un agenda qui impose une seule technologie pour la voiture à horizon 2035",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "ecl12",
+      "valeur": -1,
+      "source_url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+      "source_type": "site_officiel",
+      "source_date": "2025-07-02",
+      "citation": "la règle même doit maintenant être entièrement remise à plat",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "retailleau",
+      "mesure": "eu6",
+      "valeur": 1,
+      "source_url": "https://www.senat.fr/seances/s202606/s20260602/s20260602021.html",
+      "source_type": "interview",
+      "source_date": "2026-06-02",
+      "citation": "nous devons respecter le chiffre cible selon lequel il nous faut consacrer 3,5 % de la richesse produite à la défense",
+      "a_confirmer": true
+    },
+    {
       "candidat": "riner",
       "mesure": "eco10",
       "valeur": -1,
@@ -8252,6 +8342,16 @@
       "a_confirmer": true
     },
     {
+      "candidat": "riner",
+      "mesure": "eco5",
+      "valeur": 1,
+      "source_url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa",
+      "source_type": "presse",
+      "source_date": "2026-12-17",
+      "citation": "Il va y avoir la simplification des normes mais aussi moins d'impôts de production",
+      "a_confirmer": true
+    },
+    {
       "candidat": "roussel",
       "mesure": "edu1",
       "valeur": 1,
@@ -8315,20 +8415,20 @@
       "candidat": "roussel",
       "mesure": "soli1",
       "valeur": 1,
-      "source_url": "https://www.fabienroussel2027.fr/affiche_blocage_des_prix",
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "Blocage des prix",
+      "source_date": "2026-11-30",
+      "citation": "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre",
       "a_confirmer": false
     },
     {
       "candidat": "roussel",
       "mesure": "ecl7",
       "valeur": 0.5,
-      "source_url": "https://www.fabienroussel2027.fr/affiche_l_energie_est_notre_avenir_nationalisons_la",
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "L'énergie est notre avenir, nationalisons-la",
+      "source_date": "2026-11-30",
+      "citation": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie",
       "a_confirmer": false
     },
     {
@@ -8355,11 +8455,11 @@
       "candidat": "roussel",
       "mesure": "retr2",
       "valeur": -1,
-      "source_url": "https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf",
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
       "source_type": "site_officiel",
-      "source_date": "2026-11-12",
-      "citation": "La retraite à 60 ans, un impératif !",
-      "a_confirmer": true
+      "source_date": "2026-11-30",
+      "citation": "le retour de la retraite à 60 ans à taux plein",
+      "a_confirmer": false
     },
     {
       "candidat": "roussel",
@@ -8544,12 +8644,12 @@
     {
       "candidat": "roussel",
       "mesure": "eco13",
-      "valeur": 0.5,
-      "source_url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-au-salon-du-made-in-france-fabien-roussel-veut-booster-lemploi-et-lindustrie-par-la-commande-publique",
-      "source_type": "presse",
-      "source_date": "2026-11-15",
-      "citation": "Fabien Roussel veut booster l'emploi et l'industrie par la commande publique",
-      "a_confirmer": true
+      "valeur": 1,
+      "source_url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-25",
+      "citation": "Garantir 60% de la commande publique aux entreprises françaises",
+      "a_confirmer": false
     },
     {
       "candidat": "roussel",
@@ -8685,21 +8785,21 @@
       "candidat": "roussel",
       "mesure": "sec4",
       "valeur": -1,
-      "source_url": "https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense",
+      "source_url": "https://www.pcf.fr/presomption_de_legitime_defense_une_dangereuse_regression_pour_letat_de_droit",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "Non à la loi de présomption de légitime défense",
+      "source_date": "2026-11-21",
+      "citation": "condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes",
       "a_confirmer": false
     },
     {
       "candidat": "roussel",
       "mesure": "sec5",
       "valeur": 1,
-      "source_url": "https://www.fabienroussel2027.fr/non_la_loi_de_presomption_de_legitime_defense",
+      "source_url": "https://www.pcf.fr/posts/7IiU6gSXFw8Kz9hHwwHDnE/presomption-de-legitime-defense-une-remise-en-cause-dangereuse-de-l-etat-de-droit",
       "source_type": "site_officiel",
-      "source_date": "2026-11-15",
-      "citation": "Non à la loi de présomption de légitime défense",
-      "a_confirmer": true
+      "source_date": "2026-07-08",
+      "citation": "l'autorité judiciaire, seule garante d'une appréciation indépendante et impartiale des faits",
+      "a_confirmer": false
     },
     {
       "candidat": "roussel",
@@ -8725,11 +8825,11 @@
       "candidat": "roussel",
       "mesure": "eu5",
       "valeur": -1,
-      "source_url": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf",
-      "source_type": "programme_pdf",
-      "source_date": "2026-11-15",
-      "citation": "la sortie immédiate de l'OTAN, première étape vers sa dissolution",
-      "a_confirmer": true
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "Il propose donc que la France sorte de l'OTAN",
+      "a_confirmer": false
     },
     {
       "candidat": "roussel",
@@ -8765,21 +8865,21 @@
       "candidat": "roussel",
       "mesure": "trav1",
       "valeur": 1,
-      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-demandons-de-porter-le-smic-a-2-200-euros-brut-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070513.html",
-      "source_type": "presse",
-      "source_date": "2026-11-07",
-      "citation": "Nous demandons de porter le SMIC à 2.200 euros brut",
-      "a_confirmer": true
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "Porter le SMIC à 2 200€ brut, contre 1 867€",
+      "a_confirmer": false
     },
     {
       "candidat": "roussel",
       "mesure": "trav6",
       "valeur": 1,
-      "source_url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-coup-de-pouce-sur-le-smic-mais-en-meme-temps-une-indexation-des-salaires-declare-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202611070519.html",
-      "source_type": "presse",
-      "source_date": "2026-11-07",
-      "citation": "Il faut un coup de pouce sur le SMIC mais en même temps une indexation des salaires",
-      "a_confirmer": true
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "les salaires augmenteraient automatiquement au rythme de la hausse des prix",
+      "a_confirmer": false
     },
     {
       "candidat": "roussel",
@@ -8815,11 +8915,121 @@
       "candidat": "roussel",
       "mesure": "sec7",
       "valeur": 1,
-      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
-      "source_type": "presse",
-      "source_date": "2026-11-12",
-      "citation": "60 000 postes de \"policiers, gendarmes et douaniers\" de proximité",
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "Fabien Roussel propose de la rétablir avec des recrutements de policiers, gendarmes et douaniers de proximité",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "eco14",
+      "valeur": -1,
+      "source_url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-25",
+      "citation": "Garantir 60% de la commande publique aux entreprises françaises",
       "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "san1",
+      "valeur": 1,
+      "source_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-30",
+      "citation": "un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "soli3",
+      "valeur": 0.5,
+      "source_url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "soli8",
+      "valeur": 0.5,
+      "source_url": "https://www.fabienroussel2027.fr/posts?page=4",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-29",
+      "citation": "L'État doit intervenir pour réguler les marges, notamment de la grande distribution",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "cult3",
+      "valeur": 1,
+      "source_url": "https://www.fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "ecl1",
+      "valeur": -1,
+      "source_url": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "ecl2",
+      "valeur": 1,
+      "source_url": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "ecl5",
+      "valeur": 1,
+      "source_url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "ecl6",
+      "valeur": -1,
+      "source_url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "ecl10",
+      "valeur": 1,
+      "source_url": "https://pcf21.fr?p=606",
+      "source_type": "site_officiel",
+      "source_date": "2026-12-14",
+      "citation": "Les énergies renouvelables seraient multipliées par cinq",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "roussel",
+      "mesure": "imm4",
+      "valeur": 1,
+      "source_url": "https://www.pcf.fr/resources/4MgWJ13g2bvBKAJgFcyaEv/files/3WUYHrS7cjJV6C41HDIaAs",
+      "source_type": "programme_pdf",
+      "source_date": "2026-12-16",
+      "citation": "la régularisation des travailleuses et travailleurs sans papiers comme des familles dont les enfants sont scolarisés sur le sol français",
+      "a_confirmer": false
     },
     {
       "candidat": "ruffin",
@@ -10964,11 +11174,11 @@
     {
       "candidat": "villepin",
       "mesure": "eco11",
-      "valeur": 0.5,
-      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
-      "source_type": "site_officiel",
-      "source_date": "2026-11-20",
-      "citation": "un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches",
+      "valeur": -1,
+      "source_url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-dominique-de-villepin-a-la-taxe-zucman-je-prefere-retablir-l-impot-sur-la-fortune-31741005.php",
+      "source_type": "interview",
+      "source_date": "2026-12-01",
+      "citation": "je privilégie non pas la taxe Zucman, mais de rétablir l'impôt sur la fortune",
       "a_confirmer": true
     },
     {
@@ -11519,6 +11729,86 @@
       "source_type": "site_officiel",
       "source_date": "2026-11-20",
       "citation": "L'hospitalité, c'est l'identité profonde et universelle de notre nation, fondée sur le droit du sol",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eco12",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-11-20",
+      "citation": "un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "cult6",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/articles/la-republique-culturelle.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-07-23",
+      "citation": "la réaffectation des crédits Pass Culturel individuel",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "cult7",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/articles/la-republique-culturelle.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-07-23",
+      "citation": "le Pass Culture avec son chèque pour solde de tout compte culturel est le symbole",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "log4",
+      "valeur": -1,
+      "source_url": "https://lafrancehumaniste.fr/articles/protection-sociale.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-12-04",
+      "citation": "Le quota de logements sociaux doit être relevé dans les zones où les tensions sont les plus fortes",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "log5",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/articles/protection-sociale.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-12-04",
+      "citation": "les sanctions doivent devenir réellement dissuasives : non plus des amendes symboliques, mais la possibilité de préemption automatique",
+      "a_confirmer": false
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "num9",
+      "valeur": 0.5,
+      "source_url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-03-27",
+      "citation": "un cloud souverain et de confiance pour maitriser nos données, face aux trois géants américains",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "eu11",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
+      "source_type": "site_officiel",
+      "source_date": "2026-03-27",
+      "citation": "grâce à un euro numérique fort, à une place financière de Paris consolidée",
+      "a_confirmer": true
+    },
+    {
+      "candidat": "villepin",
+      "mesure": "ins14",
+      "valeur": 1,
+      "source_url": "https://lafrancehumaniste.fr/articles/la-grande-adaptation-du-territoire.html",
+      "source_type": "site_officiel",
+      "source_date": "2025-08-21",
+      "citation": "Il ne s'agit pas de concurrencer le Sénat, qui continuera de représenter le pouvoir législatif des territoires",
       "a_confirmer": true
     },
     {

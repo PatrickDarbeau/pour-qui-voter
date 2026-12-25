@@ -36,7 +36,10 @@ PAIRES_EXAMINEES = {("zemmour", "eco1"), ("tondelier", "eco3"), ("philippot", "j
                     # Troisième option (aucun âge légal, durée de cotisation seule), complément du 12/12 d'Attal ;
                     # position intermédiaire (soutien à l'Ukraine hors missiles longue portée, priorité à la
                     # diplomatie), complément du 05/12 de Mélenchon ; examinées le 15/12/2026 (note n°16)
-                    ("attal", "retr1"), ("melenchon", "eu8")}
+                    ("attal", "retr1"), ("melenchon", "eu8"),
+                    # Troisième option (ISF rétabli, sans taxe Zucman), relevé du 19/12 de Villepin,
+                    # examinée le 25/12/2026, à valider par l'éditeur (note n°18)
+                    ("villepin", "eco11")}
 
 
 def valider(pack):

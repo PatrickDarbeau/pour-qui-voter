@@ -36,3 +36,9 @@ P.update({
     'jus8': (0.5, R27, "affirmer l'autorité et donner à la justice les moyens de son efficacité", True, 'site_officiel', '2026-11-30'),
     'eu6': (0.5, R27, "pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture", True, 'site_officiel', '2026-11-30'),
 })
+
+# --- Relevé du 19/12/2026 (vérifié le 25/12/2026) ---
+# La citation nomme désormais les impôts de production ; propos rapportés par la presse, donc « à confirmer » (R5).
+P.update({
+    'eco5': (1, "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa", "Il va y avoir la simplification des normes mais aussi moins d'impôts de production", True, 'presse', '2026-12-17'),
+})

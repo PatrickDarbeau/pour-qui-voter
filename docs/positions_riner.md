@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_riner.py`. Sources consultées le 2026-11-14.*
 
-**11 positions renseignées sur 172 mesures** (0 soutient, 9 en partie, 2 s'oppose) ; les 161 autres valent « ne se prononce pas » (aucun passage trouvé). 11 position(s) marquée(s) « à confirmer » ⚠.
+**12 positions renseignées sur 172 mesures** (1 soutient, 9 en partie, 2 s'oppose) ; les 160 autres valent « ne se prononce pas » (aucun passage trouvé). 12 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -12,7 +12,7 @@
 | Conserver l'impôt sur la fortune immobilière (IFI) sans l'étendre au patrimoine financier | · | — |
 | Créer un impôt lié à la nationalité pour imposer en France les très hauts patrimoines partis à l'étranger | · | — |
 | Lutter contre l'exil fiscal par des conventions internationales plutôt que par un nouvel impôt | · | — |
-| Baisser les impôts de production des entreprises | · | — |
+| Baisser les impôts de production des entreprises | **Soutient** ⚠ | « Il va y avoir la simplification des normes mais aussi moins d'impôts de production » ([source](https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa)) |
 | Publier la liste et le montant des aides publiques reçues par chaque entreprise | · | — |
 | Conditionner les aides publiques aux entreprises à des engagements d'emploi et d'investissement | · | — |
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |

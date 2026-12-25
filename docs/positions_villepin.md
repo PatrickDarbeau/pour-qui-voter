@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_villepin.py`. Sources consultées le 2026-11-12.*
 
-**62 positions renseignées sur 172 mesures** (19 soutient, 28 en partie, 15 s'oppose) ; les 110 autres valent « ne se prononce pas » (aucun passage trouvé). 15 position(s) marquée(s) « à confirmer » ⚠.
+**70 positions renseignées sur 172 mesures** (22 soutient, 29 en partie, 19 s'oppose) ; les 102 autres valent « ne se prononce pas » (aucun passage trouvé). 21 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -18,8 +18,8 @@
 | Simplifier les aides aux entreprises sans leur ajouter de conditions | · | — |
 | Ramener le déficit public sous 3 % du PIB avant la fin du quinquennat | **Soutient** | « En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html)) |
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** ⚠ | « En fixant par loi organique une règle pluriannuelle pour les déficits » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html)) |
-| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **Soutient en partie** ⚠ | « un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html)) |
-| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | · | — |
+| Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « je privilégie non pas la taxe Zucman, mais de rétablir l'impôt sur la fortune » ([source](https://www.sudouest.fr/elections/presidentielle/presidentielle-dominique-de-villepin-a-la-taxe-zucman-je-prefere-retablir-l-impot-sur-la-fortune-31741005.php)) |
+| Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **S'oppose** ⚠ | « un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html)) |
 | Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « Défendre un « Buy European Act » pour permettre l'orientation de la commande publique en fonction de critères de souveraineté et de durabilité » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | **Soutient** ⚠ | « Défendre un « Buy European Act » pour permettre l'orientation de la commande publique en fonction de critères de souveraineté et de durabilité » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html)) |
 
@@ -102,8 +102,8 @@
 | Maintenir l'audiovisuel public entièrement public, avec un financement dédié | **Soutient** | « Allouer une fraction constante de 4 % de l'impôt sur le revenu au financement de l'audiovisuel public » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html)) |
 | Limiter à un seul grand média (télévision, radio ou presse nationale) le nombre de médias détenus par une même personne | **Soutient en partie** | « Contrôler les entreprises multimédia par la refonte des seuils de concentration sectoriels » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html)) |
 | Assouplir les règles anti-concentration pour renforcer les groupes de médias français | · | — |
-| Supprimer le pass Culture | · | — |
-| Maintenir et étendre le pass Culture | · | — |
+| Supprimer le pass Culture | **Soutient en partie** ⚠ | « la réaffectation des crédits Pass Culturel individuel » ([source](https://lafrancehumaniste.fr/articles/la-republique-culturelle.html)) |
+| Maintenir et étendre le pass Culture | **S'oppose** ⚠ | « le Pass Culture avec son chèque pour solde de tout compte culturel est le symbole » ([source](https://lafrancehumaniste.fr/articles/la-republique-culturelle.html)) |
 | Rendre gratuite l'entrée des musées nationaux | · | — |
 | Créer un régime de protection sociale propre aux artistes-auteurs | **Soutient en partie** | « Créer un statut des artistes assurant aux créateurs un revenu garanti de 1 000 euros par mois » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html)) |
 
@@ -145,8 +145,8 @@
 | Généraliser l'encadrement des loyers dans les zones tendues | · | — |
 | Supprimer l'encadrement des loyers | · | — |
 | Construire 150 000 logements sociaux par an | **Soutient en partie** | « lançant des chantiers nationaux de production de 100 000 logements sociaux par an » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html)) |
-| Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | · | — |
-| Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | · | — |
+| Supprimer l'obligation de 25 % de logements sociaux par commune (loi SRU) | **S'oppose** | « Le quota de logements sociaux doit être relevé dans les zones où les tensions sont les plus fortes » ([source](https://lafrancehumaniste.fr/articles/protection-sociale.html)) |
+| Renforcer les sanctions contre les communes qui ne respectent pas la loi SRU | **Soutient** | « les sanctions doivent devenir réellement dissuasives : non plus des amendes symboliques, mais la possibilité de préemption automatique » ([source](https://lafrancehumaniste.fr/articles/protection-sociale.html)) |
 | Faire revenir les autoroutes concédées dans le giron de l'État | **Soutient en partie** | « Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036 » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html)) |
 | Maintenir les concessions autoroutières jusqu'à leur terme en encadrant mieux les péages | · | — |
 | Garantir un service public de base à moins de 30 minutes de chaque habitant | **Soutient** | « assurer une infrastructure de services publics et citoyens essentiels dans un rayon de vingt minutes » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html)) |
@@ -178,7 +178,7 @@
 | Augmenter la taxe sur les grandes entreprises du numérique | · | — |
 | Privilégier les logiciels libres dans les administrations | · | — |
 | Interdire l'usage du téléphone portable au collège et au lycée | **Soutient** | « l'interdiction effective des téléphones portables dans l'enceinte des établissements » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html)) |
-| Héberger les données publiques sensibles uniquement chez des prestataires européens | · | — |
+| Héberger les données publiques sensibles uniquement chez des prestataires européens | **Soutient en partie** ⚠ | « un cloud souverain et de confiance pour maitriser nos données, face aux trois géants américains » ([source](https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html)) |
 
 ## 🛡️ Sécurité
 
@@ -238,7 +238,7 @@
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** | « une pérennisation de l'effort de soutien financier et de défense à l'Ukraine » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** | « une pérennisation de l'effort de soutien financier et de défense à l'Ukraine » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html)) |
 | Sortir de la zone euro et revenir à une monnaie nationale | · | — |
-| Rester dans la zone euro | · | — |
+| Rester dans la zone euro | **Soutient** ⚠ | « grâce à un euro numérique fort, à une place financière de Paris consolidée » ([source](https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html)) |
 
 ## 🏛️ Institutions et démocratie
 
@@ -257,6 +257,6 @@
 | Encadrer le pantouflage par un délai et un avis déontologique, sans l'interdire | **Soutient** | « Créer un pouvoir autonome de sanction administrative de la HATVP pour certaines mobilités irrégulières » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html)) |
 | Supprimer l'article 49.3 de la Constitution | · | — |
 | Supprimer le Sénat | · | — |
-| Conserver le Sénat | · | — |
+| Conserver le Sénat | **Soutient** ⚠ | « Il ne s'agit pas de concurrencer le Sénat, qui continuera de représenter le pouvoir législatif des territoires » ([source](https://lafrancehumaniste.fr/articles/la-grande-adaptation-du-territoire.html)) |
 | Changer de Constitution pour fonder une VIe République | **S'oppose** | « pas d'inventer des ordonnances imaginaires, des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html)) |
 | Conserver la Constitution de la Ve République, en la révisant si nécessaire | **Soutient** | « Les institutions de la Constitution de 1958 donnent justement les moyens au Président de la République » ([source](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html)) |

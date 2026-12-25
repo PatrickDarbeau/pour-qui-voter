@@ -2,7 +2,7 @@
 
 *Générée par `python outils/positions.py` depuis `outils/positions_lisnard.py`. Sources consultées le 2026-11-12.*
 
-**67 positions renseignées sur 172 mesures** (23 soutient, 15 en partie, 29 s'oppose) ; les 105 autres valent « ne se prononce pas » (aucun passage trouvé). 16 position(s) marquée(s) « à confirmer » ⚠.
+**73 positions renseignées sur 172 mesures** (26 soutient, 15 en partie, 32 s'oppose) ; les 99 autres valent « ne se prononce pas » (aucun passage trouvé). 22 position(s) marquée(s) « à confirmer » ⚠.
 
 ## 💶 Économie et fiscalité
 
@@ -20,7 +20,7 @@
 | Augmenter l'investissement public, même au prix d'un déficit plus élevé | **S'oppose** | « la France doit désormais s'astreindre à une règle institutionnelle de limitation des déficits publics » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
 | Créer un impôt minimal sur les très hauts patrimoines (« taxe Zucman ») | **S'oppose** ⚠ | « le vrai problème est le principe : en s'attaquant à la propriété, elle coûterait plus qu'elle ne rapporterait » ([source](https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101)) |
 | Ne pas créer d'impôt spécifique sur les très hauts patrimoines | **Soutient** ⚠ | « On ne souffre pas d'un manque mais d'un excès d'impôts et d'un État inefficace » ([source](https://www.lejdd.fr/politique/david-lisnard-la-taxe-zucman-est-une-illusion-dangereuse-162101)) |
-| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | · | — |
+| Réserver une part de la commande publique aux produits fabriqués en France (« Buy French Act ») | **Soutient en partie** ⚠ | « la mise en place d'un équivalent européen du Buy American Act » ([source](https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/)) |
 | Laisser la commande publique ouverte à toutes les entreprises européennes | · | — |
 
 ## 👷 Travail et emploi
@@ -31,7 +31,7 @@
 | Réduire la durée légale du travail à 32 heures par semaine | **S'oppose** | « les incitations à travailler davantage doivent stimuler la capacité de croissance française » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Permettre aux entreprises de fixer la durée du travail par accord, au-delà de 35 heures | **Soutient** | « permettre à tout accord d'entreprise de déroger à la durée légale, à la hausse comme à la baisse » ([source](https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf)) |
 | Réduire la durée d'indemnisation du chômage lorsque le marché de l'emploi est favorable | **Soutient en partie** ⚠ | « il se prononce pour la dégressivité, avec, parallèlement, une vraie formation des personnes en difficulté » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/)) |
-| Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | · | — |
+| Allonger la durée d'indemnisation du chômage et annuler les dernières réformes | **S'oppose** ⚠ | « David Lisnard ne conteste pas le principe de la réforme de l'assurance chômage » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/)) |
 | Indexer automatiquement les salaires sur l'inflation | · | — |
 | Réserver un tiers des sièges des conseils d'administration aux représentants des salariés | · | — |
 | Supprimer les cotisations salariales sur les heures supplémentaires | · | — |
@@ -61,8 +61,8 @@
 | Rembourser intégralement les soins dentaires et optiques | · | — |
 | Remplacer l'aide médicale d'État (AME) par une aide limitée aux soins urgents | **Soutient** | « Supprimer l'Aide Médicale d'État (AME) et la remplacer par une aide d'urgence » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
 | Maintenir l'aide médicale d'État (AME) dans sa forme actuelle | **S'oppose** | « Supprimer l'Aide Médicale d'État (AME) et la remplacer par une aide d'urgence » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
-| Légaliser une aide active à mourir strictement encadrée | · | — |
-| Développer les soins palliatifs sans légaliser l'aide active à mourir | · | — |
+| Légaliser une aide active à mourir strictement encadrée | **S'oppose** ⚠ | « Je pense néanmoins que cette loi est mauvaise. Elle n'aurait jamais dû être votée » ([source](https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/)) |
+| Développer les soins palliatifs sans légaliser l'aide active à mourir | **Soutient** ⚠ | « La loi Claeys-Leonetti me paraît être un très bon équilibre. Je pense donc qu'il faudrait revenir à cette loi » ([source](https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/)) |
 | Supprimer les franchises médicales restant à la charge des patients | · | — |
 
 ## 🤝 Solidarités et pouvoir d'achat
@@ -90,7 +90,7 @@
 | Renforcer la sélection à l'entrée de l'université | · | — |
 | Rendre le service national universel obligatoire | · | — |
 | Réduire le financement public des écoles privées sous contrat | **S'oppose** | « L'enseignement privé n'est pas le problème » ([source](https://www.unenouvelleenergie.fr/notre-programme/education/)) |
-| Maintenir le financement public de l'enseignement privé sous contrat | **Soutient** | « Un chèque-éducation : un financement public équivalent, que la famille choisisse l'enseignement public ou privé » ([source](https://www.unenouvelleenergie.fr/notre-programme/education/)) |
+| Maintenir le financement public de l'enseignement privé sous contrat | **Soutient** | « crédit scolarité : un financement public équivalent, que la famille choisisse l'enseignement public ou privé » ([source](https://www.unenouvelleenergie.fr/notre-programme/education/)) |
 | Rendre la cantine scolaire gratuite pour tous les élèves | · | — |
 
 ## 🎭 Culture
@@ -221,7 +221,7 @@
 | Limiter les régularisations de sans-papiers aux cas exceptionnels | **Soutient** | « Supprimer toute possibilité d'être régularisé après être entré clandestinement sur le territoire » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 | Durcir les conditions du regroupement familial | **Soutient** | « Conditionner le regroupement familial à des critères de ressources et des tests d'intégration » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
 | Réserver certaines prestations sociales aux Français (« priorité nationale ») | **Soutient en partie** | « Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
-| Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** | « Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans » ([source](https://www.unenouvelleenergie.fr/notre-programme/immigration/)) |
+| Maintenir l'égalité d'accès aux prestations pour les étrangers en situation régulière | **S'oppose** | « conditionner l'accès aux prestations sociales non contributives à dix années de résidence régulière » ([source](https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/)) |
 | Faire exécuter systématiquement les obligations de quitter le territoire (OQTF) | **Soutient en partie** | « Le retour des "déboutés" doit être réglé par de meilleures procédures et des accords avec les pays d'origine » ([source](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)) |
 
 ## 🇪🇺 Europe et international
@@ -231,9 +231,9 @@
 | Renforcer l'intégration européenne | **S'oppose** | « les corbeilles des « compétences » de l'Europe se sont élargies à un trop grand nombre de domaines au détriment de la souveraineté nécessaire des Etats » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
 | Rendre des compétences aux États membres de l'Union européenne | **Soutient** | « Redéfinir les compétences […] et les compétences qui doivent rester de niveau national ou régional » ([source](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)) |
 | Organiser un référendum sur la sortie de l'Union européenne | **S'oppose** | « Nous n'avons pas vocation à sortir de l'Europe » ([source](https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf)) |
-| Sortir du commandement intégré de l'OTAN | · | — |
-| Maintenir la pleine participation de la France à l'OTAN | · | — |
-| Porter le budget de la défense à 3 % du PIB | **Soutient en partie** | « il faut augmenter le budget de la défense en tout cas. Oui c'est incontournable » ([source](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/)) |
+| Sortir du commandement intégré de l'OTAN | **S'oppose** ⚠ | « un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent » ([source](https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/)) |
+| Maintenir la pleine participation de la France à l'OTAN | **Soutient** ⚠ | « un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent » ([source](https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/)) |
+| Porter le budget de la défense à 3 % du PIB | **Soutient** | « Le candidat a annoncé sa volonté de porter l'effort de défense à 3 % du PIB en trois ans » ([source](https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/)) |
 | Rétablir un service militaire obligatoire | · | — |
 | Maintenir ou augmenter l'aide militaire à l'Ukraine | **Soutient** ⚠ | « l'urgence pour l'Ukraine, c'est d'envoyer des armes. Déjà de les produire. » ([source](https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)) |
 | Cesser les livraisons d'armes à l'Ukraine et privilégier la négociation | **S'oppose** ⚠ | « l'intérêt de la France c'est que la Russie ne gagne pas cette guerre » ([source](https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)) |
